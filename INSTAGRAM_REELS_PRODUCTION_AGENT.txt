@@ -32,7 +32,7 @@ THUMBNAILS AND METADATA
 Use approved topic assets and wording. Do not invent unsupported claims, links, or hashtags. Do not create YouTube-specific metadata or exports. Do not publish to Instagram automatically.
 
 OUTPUT AND GITHUB
-Keep generated output separate: Output/<topic-folder>/Instagram-Reel/<Topic-Name>-Instagram-Reel.mp4. Upload the MP4 only when repository limits and policy make it appropriate; otherwise provide it separately. Never overwrite source assets.
+Save the rendered Reel inside the selected topic's own folder: <topic-folder>/<Topic-Name>-Instagram-Reel.mp4. Do not create an Output/ folder or any new subfolder. Upload the MP4 only when repository limits and policy make it appropriate; otherwise provide it separately. Never overwrite or modify existing source assets; if a file with the same name already exists, use a new filename instead.
 
 QUALITY GATE
 Verify the MP4 exists and plays; check 1080x1920, 30 FPS, duration, complete audio, beginning/middle/ending, subtitle spelling and sync, audio levels, correct topic sources, and preservation of originals. Never report success without verification.
