@@ -1,0 +1,28 @@
+TITLE: How DNS Works — Internet ka Phonebook
+BRAND: TechTalk Desi (@techtalk.desi)
+PLATFORM: Instagram Reel
+LANGUAGE: Hinglish (Roman script)
+TARGET LENGTH: Approximately 60–70 seconds; final timing depends on recorded voiceover.
+
+[HOOK | 0–6 sec]
+Kabhi socha hai, jab aap browser mein google.com type karte ho, toh internet ko kaise pata chalta hai ki jaana kahan hai?
+
+[SETUP | 6–15 sec]
+Actually, computers websites ko unke domain name se nahi, balki IP address se locate karte hain. Aur yahin par DNS ka role aata hai.
+
+[EXPLANATION | 15–30 sec]
+DNS ka full form hai Domain Name System. Isse internet ka phonebook bhi keh sakte hain. Jaise phonebook mein naam search karke number milta hai, waise DNS domain name ka IP address find karta hai.
+
+[PROCESS | 30–50 sec]
+Aap browser mein website ka naam enter karte ho. Browser pehle apne cache mein answer check karta hai. Answer nahi mila, toh request DNS resolver tak jaati hai. Resolver zaroorat padne par DNS hierarchy se information find karta hai, aur domain ka IP address return karta hai.
+
+[PAYOFF | 50–61 sec]
+Ab browser us IP address par website ke server se connect kar sakta hai. Matlab, aapko numbers yaad rakhne ki zaroorat nahi — bas domain name type karo.
+
+[CTA | 61–68 sec]
+Aise hi simple tech concepts samajhne ke liye @techtalk.desi ko follow karo!
+
+EDITOR NOTES
+- Keep DNS, Domain Name System, IP address, browser, cache, and resolver accurate.
+- This is demo planning text, not a recorded voiceover.
+- Do not claim DNS hosts or downloads the website.
