@@ -1,0 +1,17 @@
+INSTAGRAM REEL SOURCE CHECKLIST — HARD LINK VS SOFT LINK
+
+[READY] Topic README
+[READY] Hinglish Reel narration script
+[READY] Scene-by-scene Reel video prompt
+[READY] Instagram caption and hashtag draft
+[READY] Cover design direction
+
+[NOT PROVIDED] Approved voiceover audio binary
+[NOT CREATED] Final rendered Instagram Reel MP4
+[NOT VERIFIED] Playback, resolution, frame rate, audio sync, and subtitle sync
+
+PRODUCTION GATE
+Do not render or report a completed Reel until the approved voiceover audio is supplied, opened, and decoded successfully. Match the edit to the actual approved audio duration.
+
+SOURCE SAFETY
+This topic is independent. Do not use files from TechTalk Marathi or another topic folder. Do not overwrite existing source files.
