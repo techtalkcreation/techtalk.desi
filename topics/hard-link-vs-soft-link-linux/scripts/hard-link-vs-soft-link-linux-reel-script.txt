@@ -1,0 +1,33 @@
+TITLE: Hard Link vs Soft Link in Linux
+BRAND: TechTalk Desi (@techtalk.desi)
+PLATFORM: Instagram Reel
+LANGUAGE: Hinglish (Roman script)
+TARGET LENGTH: Approximately 60–75 seconds; final timing depends on the approved voiceover.
+
+[HOOK]
+Linux mein ek file ke multiple names ho sakte hain — but kya aap jaante ho Hard Link aur Soft Link mein actual difference kya hai?
+
+[HARD LINK]
+Hard Link ko samajhne ke liye inode samjho. Linux filesystem mein inode file ka metadata aur data blocks ke references rakhta hai. Hard link ek hi inode ke liye ek aur directory entry create karta hai. Isliye dono names same underlying file ko refer karte hain.
+
+[SOFT LINK]
+Soft Link, jise Symbolic Link bhi kehte hain, ek alag file hoti hai jo target ka path store karti hai. Ye shortcut ki tarah behave karti hai. Target move ya delete ho gaya, toh symlink broken ho sakti hai.
+
+[COMPARISON]
+Hard link generally same filesystem tak limited hota hai aur normally directories ke liye create nahi karte. Soft link different filesystems aur directories ko point kar sakti hai.
+
+[DEMO COMMANDS]
+Hard link: ln original.txt hardlink.txt
+Soft link: ln -s original.txt softlink.txt
+ls -li se inode numbers compare karo. Hard link ka inode same hoga; symlink ka inode alag hoga. readlink softlink.txt se uska stored target path dekh sakte ho.
+
+[CTA]
+Linux ke aise practical concepts simple way mein seekhne ke liye @techtalk.desi ko follow karo!
+
+EDITOR NOTES
+- A hard link is another directory entry for the same inode; it is not a copy.
+- A symbolic link is a separate filesystem object containing a target path.
+- Removing one hard-link name does not remove the underlying file while another hard link remains.
+- Removing or moving a symlink's target can leave the symlink dangling.
+- Do not imply hard links can normally cross filesystem boundaries or link directories.
+- Keep commands and technical terms exactly spelled.
