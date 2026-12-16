@@ -1,0 +1,62 @@
+INSTAGRAM REEL VIDEO PRODUCTION PROMPT
+Project: TechTalk Desi — Hard Link vs Soft Link in Linux
+Platform: Instagram Reels ONLY
+Aspect ratio: 9:16 vertical | Resolution: 1080 x 1920 | Frame rate: 30 FPS
+Container/codec: MP4 / H.264 | Audio: AAC
+Target duration: Match the complete approved voiceover; script estimate is approximately 60–75 seconds.
+
+CREATIVE DIRECTION
+Create a polished, minimal Linux explainer with a dark charcoal/deep-navy base, restrained cyan and warm-white accents, clean typography, subtle depth, and purposeful motion. Use accurate filesystem/inode visualizations. The visuals must teach the difference rather than becoming a generic terminal montage. Avoid excessive neon, clutter, fake terminal output presented as real, and unreadable labels.
+
+SCENE 1 — HOOK
+Visual: One file icon appears, then two different filename labels appear beside it. Hold the question: “One file. Two names?”
+Motion: Tight push-in; quick reveal of both names.
+
+SCENE 2 — HARD LINK / INODE
+Visual: Show two directory entries, original.txt and hardlink.txt, both connecting to the same inode node. From the inode, show metadata and data-block references.
+On-screen text: “Hard Link = Same inode”
+Important: Do not depict two separate file copies. Make it visually clear that both names refer to the same underlying file object.
+
+SCENE 3 — SOFT LINK / SYMBOLIC LINK
+Visual: Show softlink.txt as a separate link object containing the target path “original.txt”, with an arrow pointing to the target.
+On-screen text: “Soft Link = Stores target path”
+Motion: Draw the path arrow from the symbolic link to the target.
+
+SCENE 4 — WHAT HAPPENS IF THE TARGET NAME IS REMOVED?
+Visual: In the hard-link diagram, remove the original.txt directory entry while hardlink.txt still points to the inode. In the symlink diagram, remove the target path and show the symlink arrow ending at a clear “Target not found” marker.
+On-screen text: “Hard link remains” / “Symlink can become broken”
+Important: Explain visually that the underlying data remains accessible through another hard-link name. Do not suggest that deleting one name instantly destroys the shared inode.
+
+SCENE 5 — COMMAND DEMO
+Visual: A clean, legible terminal-style panel with commands:
+  ln original.txt hardlink.txt
+  ln -s original.txt softlink.txt
+  ls -li
+  readlink softlink.txt
+Show illustrative output only if clearly labeled as an example. For ls -li, highlight that original.txt and hardlink.txt share an inode number, while softlink.txt has its own inode.
+On-screen text: “Compare inode numbers”
+Do not present fabricated output as a real command execution.
+
+SCENE 6 — QUICK COMPARISON + CTA
+Visual: Compact split-screen comparison:
+  Hard link — same inode; normally same filesystem; directories generally not allowed.
+  Soft link — separate inode; stores path; can cross filesystems and point to directories.
+End card: “TechTalk Desi” and “@techtalk.desi”.
+On-screen text: “Follow @techtalk.desi for simple Linux explainers.”
+
+EDITING AND AUDIO
+Use the actual approved voiceover as the primary audio. Synchronize each scene, animation, caption, and transition to the real waveform and spoken words. Do not synthesize replacement narration if approved audio is missing. Add accurate Hinglish captions, preserve English technical spelling, and keep text within mobile safe areas. Optional music and SFX must remain below the voice. Use transitions that do not obscure the inode/path diagrams.
+
+TECHNICAL ACCURACY GUARDRAILS
+- Hard links are directory entries referring to the same inode.
+- A symbolic link is a separate filesystem object that stores a pathname to its target.
+- Hard links generally cannot cross filesystem boundaries; symbolic links can.
+- Hard links to directories are normally prohibited for ordinary users and are generally not created manually.
+- Removing one hard-link name leaves the file accessible through remaining links.
+- A symlink can become dangling if its target path is removed or no longer resolves.
+
+DELIVERY
+Export one Instagram Reel MP4 at 1080x1920, 30 FPS, H.264 video and AAC audio. Match duration to the complete approved voiceover. Verify playback, dimensions, frame rate, full narration, caption spelling, and synchronization.
+
+CURRENT SOURCE LIMITATION
+No approved voiceover audio is included in this topic source pack. Prepare the project only; do not claim a finished Reel exists.
