@@ -1,0 +1,24 @@
+INSTAGRAM REEL METADATA
+
+COVER TITLE
+Hard Link vs Soft Link
+
+CAPTION
+Linux mein Hard Link aur Soft Link dono file access karne ke alternate ways hain — but dono kaam alag tarike se karte hain.
+
+Hard Link same inode ko refer karta hai, jabki Soft Link target ka path store karta hai. 🔗
+
+Commands to try:
+ln original.txt hardlink.txt
+ln -s original.txt softlink.txt
+ls -li
+
+Follow @techtalk.desi for simple Linux concepts explained.
+
+HASHTAGS
+#TechTalkDesi #Linux #LinuxCommands #LinuxAdministration #HardLink #SoftLink #SymbolicLink #LinuxForBeginners #DevOps #LearnLinux
+
+COVER DESIGN DIRECTION
+Minimal and aesthetic. Dark charcoal background, two clean visual paths: two filenames connected to one inode for Hard Link, and a separate symlink arrow pointing to a target for Soft Link. Large readable title “Hard Link vs Soft Link”. Restrained cyan accent; no AI-looking faces, clutter, or excessive effects.
+
+Note: Review caption and hashtags against the final approved edit before publishing.
