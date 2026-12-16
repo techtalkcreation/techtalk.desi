@@ -1,0 +1,3 @@
+This repository contains the independent TechTalk Desi content workflow. Each requested topic is a standalone project stored in its own folder under topics/. There are no episode or series folders.
+
+See MASTER_INSTRUCTIONS/Technology_Content_Master_Prompt_HINGLISH_FILES_GITHUB_TOPIC_BASED.txt for the complete master instructions.
