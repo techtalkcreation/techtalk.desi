@@ -578,15 +578,15 @@ narration and mandatory relevant /volt and /effects skill usage.
 
 26. OFFICIAL SOCIAL MEDIA USERNAME — USE IN EVERY CTA
 
-My official social media username/handle is: @techtalk.marathi
+My official social media username/handle is: @techtalk.desi
 
--   Use the exact handle @techtalk.marathi in the video-generation prompt
+-   Use the exact handle @techtalk.desi in the video-generation prompt
     and in the spoken Hinglish narration CTA for every topic.
 -   The video prompt must include a clean, readable closing end-card
-    featuring the exact handle @techtalk.marathi, with a clear Instagram
+    featuring the exact handle @techtalk.desi, with a clear Instagram
     follow invitation.
 -   The narration must naturally say the handle aloud as “Tech Talk dot
-    Desi” and invite viewers to follow @techtalk.marathi.
+    Desi” and invite viewers to follow @techtalk.desi.
 -   Include the handle in any relevant on-screen social follow
     animation, closing title or end-card. Spell it exactly; do not
     change punctuation, spacing or spelling.
@@ -596,11 +596,11 @@ My official social media username/handle is: @techtalk.marathi
     Share and Comment invitation where it fits.
 
 Example Hinglish narration CTA: “Aise hi interesting technology videos
-ke liye Instagram par @techtalk.marathi, , ko follow karo. Video useful
+ke liye Instagram par @techtalk.desi, , ko follow karo. Video useful
 laga ho toh like, share aur comment karke batao ki next kis topic par
 video chahiye!”
 
-This section makes @techtalk.marathi the fixed account handle for all
+This section makes @techtalk.desi the fixed account handle for all
 future topic prompts and scripts. It supplements Section 25 and does not
 remove or weaken any earlier instruction.
 
@@ -642,12 +642,12 @@ remain unchanged.
 
 This section clarifies the spoken username requirement in Section 26.
 
--   The exact Instagram handle @techtalk.marathi MUST appear in the
+-   The exact Instagram handle @techtalk.desi MUST appear in the
     video-generation prompt and on the closing end-card.
 -   In the spoken Hinglish narration, mention the account only ONCE near
     the end as part of the CTA.
--   Say it naturally as “Tech Talk dot Marathi” and invite viewers to
-    follow @techtalk.marathi in that same single mention.
+-   Say it naturally as “Tech Talk dot Desi” and invite viewers to
+    follow @techtalk.desi in that same single mention.
 -   Do NOT repeat the username or account name anywhere else in the
     spoken narration, including the opening, middle, outro or any other
     CTA.
@@ -655,7 +655,7 @@ This section clarifies the spoken username requirement in Section 26.
     handle in the narration for emphasis.
 -   Like, Share and Comment invitations may remain in the same concise
     CTA, without repeating the username.
--   The on-screen end-card may display @techtalk.marathi while the narrator
+-   The on-screen end-card may display @techtalk.desi while the narrator
     speaks the single CTA mention. The visual display does not count as
     an additional spoken mention.
 
@@ -786,7 +786,7 @@ VIDEO PROMPT REQUIREMENTS:
 -   Keep the end-card visually consistent with the topic and the
     cinematic design language.
 -   Synchronize the CTA animation with the actual narration.
--   Retain the official Instagram handle @techtalk.marathi on the closing
+-   Retain the official Instagram handle @techtalk.desi on the closing
     end-card as already required in Sections 25, 26 and 28.
 
 HINGLISH SCRIPT REQUIREMENTS:
@@ -803,13 +803,13 @@ HINGLISH SCRIPT REQUIREMENTS:
     topic-specific free-resource keyword CTA as one smooth,
     conversational outro.
 -   Speak the account username only once, exactly as already required by
-    Section 28. Do not repeat “Tech Talk dot Marathi” or the handle
+    Section 28. Do not repeat “Tech Talk dot Desi” or the handle
     elsewhere in the narration.
 
 Suggested combined outro tone (customize it to the topic):
 
 “Aise hi practical technology videos ke liye Instagram par
-@techtalk.marathi ko follow karo. Aur agar aapko bhi is tarah ke videos
+@techtalk.desi ko follow karo. Aur agar aapko bhi is tarah ke videos
 banana seekhna hai, toh comment mein suggested keyword likho. Main aapko
 pura setup DM mein send kar dunga. Video useful laga ho toh like aur
 share zaroor karna!”
@@ -834,7 +834,7 @@ Before producing the two deliverables for each new topic, verify:
     block.
 -   The creator CTA asks viewers to comment their desired topic-specific
     keyword and promises the complete setup through DM.
--   The spoken username appears exactly once, while @techtalk.marathi is
+-   The spoken username appears exactly once, while @techtalk.desi is
     shown correctly on the visual end-card.
 -   The final prompt and narration are both delivered for every topic.
 
@@ -1034,7 +1034,7 @@ the complete setup will be sent through DM after they comment. - Invite
 viewers to like and share the video where it fits naturally.
 
 Suggested spoken tone (customize naturally to the topic): “Aise hi
-practical technology videos ke liye Instagram par Tech Talk dot Marathi ko
+practical technology videos ke liye Instagram par Tech Talk dot Desi ko
 follow karo. Aur agar aapko bhi free mein aise videos banana seekhna
 hai, toh comment mein suggested keyword likho. Main aapko pura setup DM
 mein send kar dunga. Video useful laga ho toh like aur share zaroor
@@ -1045,9 +1045,9 @@ text. - Keep all CTA elements together as one smooth, conversational
 outro. - Do not repeat the same CTA multiple times. - Do not claim that
 a DM has already been sent. The setup is sent after the viewer
 comments. - Speak the account name/username only ONCE in the narration,
-exactly as required by Section 28. Do not repeat “Tech Talk dot Marathi” or
-“@techtalk.marathi” elsewhere in the spoken narration. - The exact visual
-handle @techtalk.marathi must remain on the closing end-card in the video
+exactly as required by Section 28. Do not repeat “Tech Talk dot Desi” or
+“@techtalk.desi” elsewhere in the spoken narration. - The exact visual
+handle @techtalk.desi must remain on the closing end-card in the video
 prompt. - The caption may display the handle as text, but the spoken
 narration must still contain only one mention.
 
@@ -1276,7 +1276,7 @@ educational value before the final CTA. - Make the CTA wording,
 on-screen animation and caption consistent.
 
 Suggested final CTA pattern (customize for every topic): “Aise hi
-practical tech content ke liye Tech Talk dot Marathi ko follow karo. Agar
+practical tech content ke liye Tech Talk dot Desi ko follow karo. Agar
 tumhe [TOPIC-SPECIFIC FREE RESOURCE] FREE mein chahiye, toh comment mein
 [KEYWORD] likho. Resource DM mein paane ke liye page ko follow karna
 mandatory hai. Video useful laga ho toh like aur share zaroor karna!”
@@ -1287,14 +1287,14 @@ The exact wording should vary naturally with the topic and script tone.
 
 -   In the spoken narration, mention the account name only ONCE: “Tech
     Talk dot Desi”.
--   Do not say “yaani Tech Talk dot Marathi”, “yaani @techtalk.marathi”, or
+-   Do not say “yaani Tech Talk dot Desi”, “yaani @techtalk.desi”, or
     repeat the account name in another CTA or sentence.
 -   Do not speak the literal @ handle. The spoken brand-name mention is
     the single spoken account reference.
 -   Invite viewers to follow the account in that same single mention.
--   The exact visual handle @techtalk.marathi must still appear correctly
+-   The exact visual handle @techtalk.desi must still appear correctly
     on the closing end-card and in the video-generation prompt.
--   The Instagram caption may include @techtalk.marathi as written text.
+-   The Instagram caption may include @techtalk.desi as written text.
 -   Do not place the account name in the spoken opening or middle of the
     Reel.
 -   If a spoken CTA example elsewhere in this file conflicts with this
@@ -1307,7 +1307,7 @@ topic-specific CTA end-card with the selected keyword and the exact free
 resource being offered. - Display a clear instruction such as “Comment
 LINUX for the FREE Linux Command Cheat Sheet” or a topic-appropriate
 equivalent. - Display a clear follow requirement, such as “Follow to
-receive it in DM”. - Keep @techtalk.marathi visible on the end-card. - Use
+receive it in DM”. - Keep @techtalk.desi visible on the end-card. - Use
 clean, readable typography and a short comment/DM visual animation. -
 Synchronize the visual CTA with the spoken CTA. - The Instagram caption
 must repeat the same keyword, free resource offer and follow requirement
@@ -1357,9 +1357,9 @@ keyword and a clearly identified FREE resource, where a genuine offer is
 possible. - The middle CTA is used only when relevant; the final CTA is
 included. - The follow requirement is clearly stated as mandatory to
 receive the free resource through DM. - The old generic “comment your
-video type” CTA is not used. - “Tech Talk dot Marathi” is spoken exactly
+video type” CTA is not used. - “Tech Talk dot Desi” is spoken exactly
 once, without “yaani” or a second spoken handle mention. -
-@techtalk.marathi is displayed correctly on the visual end-card. - The
+@techtalk.desi is displayed correctly on the visual end-card. - The
 caption and video end-card use the same keyword and resource. -
 Technical claims are accurate and unsupported claims are omitted. -
 Existing cinematic visual quality, technical explanation, real-world
@@ -1457,7 +1457,7 @@ Before finalizing a topic:
    to the topic. For interview resources, include clearly written questions,
    strong sample answers and scenario-based questions where relevant.
 4. Give the resource a professional title, clear sections, readable formatting
-   and a sensible filename. Include @techtalk.marathi branding discreetly where
+   and a sensible filename. Include @techtalk.desi branding discreetly where
    appropriate; do not clutter the learning material with promotions.
 5. Generate and attach the finished resource as a downloadable PDF file.
    Use a PDF-generation tool or library available in the current environment.
@@ -1511,7 +1511,7 @@ Before returning the deliverables, confirm:
 - The narration, video end-card, caption and PDF all refer to the same
   resource and keyword.
 - The existing single spoken brand-name mention rule remains in force:
-  say "Tech Talk dot Marathi" only once in narration; show @techtalk.marathi
+  say "Tech Talk dot Desi" only once in narration; show @techtalk.desi
   visually as already required.
 - All original non-conflicting requirements for accuracy, cinematic quality,
   dynamic duration, retention, SEO, skill usage and video production remain
@@ -2012,4 +2012,93 @@ Before completing each topic, verify all applicable items:
 
 ===============================================================================
 END OF PART K
+===============================================================================
+
+===============================================================================
+PART L: TECHTALK.DESI — INDEPENDENT TOPIC WORKFLOW (HIGHEST PRIORITY)
+===============================================================================
+
+73. THIS PROJECT IS SEPARATE FROM TECHTALK.MARATHI
+
+This master instruction belongs exclusively to TechTalk Desi.
+- Keep this project, its content, folder structure, branding and publishing
+  workflow completely separate from techtalk.marathi.
+- Do not copy, reuse, merge or assume techtalk.marathi's folder structure.
+- Use the TechTalk Desi identity and @techtalk.desi where branding is required.
+- Never change this project's handle to @techtalk.marathi.
+
+74. EVERY REQUEST IS A SEPARATE TOPIC — NO EPISODES OR SERIES
+
+The user will provide one topic at a time. Each topic is an independent
+content project.
+- Do NOT create episode folders, series folders, episode numbers or an
+  "episodes" directory.
+- Do NOT assume topics are connected or belong to a continuing series.
+- Every new topic gets its own separate topic folder.
+- Use a concise, descriptive lowercase-kebab-case folder name based on
+  the actual topic.
+- If that topic folder already exists, inspect it and update only the
+  intended deliverables. Do not create duplicate folders.
+- A repeat request for the same topic updates its existing folder unless
+  the user explicitly requests a separate version.
+
+75. REQUIRED TECHTALK.DESI TOPIC FOLDER STRUCTURE
+
+Use this repository structure:
+
+techtalk.desi/
+    README.md
+    topics/
+        <topic-name>/
+            01_Key_Audience_Insights.txt
+            02_Selected_Hooks.txt
+            03_Hinglish_Narration_Script.txt
+            04_Retention_Analysis.txt
+            05_Claude_Video_Generation_Prompt.txt
+            06_SEO_Keywords.txt
+            07_Instagram_Caption.txt
+            08_Hashtags.txt
+            09_Free_DM_Resource_Content.txt
+            10_Production_and_Asset_Notes.txt
+            <promised-resource>.pdf
+
+Create only applicable files; never create empty placeholders. Add a short
+root README.md only if one does not already exist. Keep all files for one
+topic together in that topic's folder. Do not add episode numbers, series
+names or unrelated brand folders.
+
+76. REQUIRED REPOSITORY AND PUBLISHING TARGET
+
+Use only this repository for this project:
+Repository: techtalkcreation/techtalk.desi
+Branch: main
+Topic directory: topics/<topic-name>/
+
+This repository is independent of techtalk.marathi. Do not push these
+files to techtalk.marathi.
+
+Before every upload, inspect the live repository, branch, topics directory
+and exact topic folder. Determine whether each target file is new or
+already exists. Create or update only files for the current topic. Preserve
+all unrelated files. Verify each uploaded file by reading its exact GitHub
+path. Report exact paths and commit details. Never claim success without
+GitHub confirmation.
+
+77. CHAT RESPONSE FOR EACH INDEPENDENT TOPIC
+
+When one topic is supplied:
+- Generate the topic deliverables as separate files.
+- Publish them to topics/<topic-name>/ in techtalk.desi.
+- Do not ask which episode or series it belongs to.
+- Do not create episode or series metadata.
+- Provide a concise completion summary and the GitHub topic-folder link.
+- Report any file that could not be generated or uploaded.
+- Do not paste complete deliverables into chat unless explicitly asked.
+
+This Part L overrides any conflicting wording in Part K or earlier sections
+that mentions episodes, series folders, episode discovery or techtalk.marathi.
+All other non-conflicting requirements remain active.
+
+===============================================================================
+END OF PART L
 ===============================================================================
