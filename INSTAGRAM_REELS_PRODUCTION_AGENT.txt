@@ -8,7 +8,7 @@ Branch: main
 GITHUB AUTHENTICATION
 Claude must authenticate to the repository using the GitHub credential supplied below, when this file is provided privately to the production environment.
 
-GITHUB_TOKEN = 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
+GITHUB_TOKEN = 
 
 TOKEN SECURITY:
 - The token previously pasted into ChatGPT is exposed. Revoke it and create a new token before use.
