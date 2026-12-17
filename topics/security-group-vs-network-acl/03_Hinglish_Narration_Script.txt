@@ -1,0 +1,15 @@
+Your EC2 Security Group allows HTTPS on port 443, but your website can still fail. Why? Because AWS has another network filter working at the subnet level.
+
+First, Security Group is attached to supported resources through their network interfaces. It controls which inbound and outbound traffic is allowed. It is stateful, which means if an allowed connection comes in, its response traffic is automatically allowed back.
+
+Network ACL, or NACL, works at the subnet boundary. It applies to traffic entering or leaving that subnet. Unlike Security Groups, it supports both Allow and Deny rules, and it is stateless.
+
+Here’s the real difference. A user sends an HTTPS request to your EC2 server on TCP port 443. The NACL checks the inbound traffic, then the Security Group checks the instance’s network interface. If both allow it, the request reaches your server.
+
+But the response is evaluated separately by the NACL. You must allow the required outbound return traffic, often to the client’s ephemeral port range. Otherwise, the request may enter, but the response gets blocked.
+
+And remember: NACL rules are checked in ascending rule-number order; the first matching rule decides.
+
+Interview shortcut: Security Group equals resource-level, stateful, Allow rules. NACL equals subnet-level, stateless, Allow and Deny.
+
+For more practical cloud explanations, follow Tech Talk dot Desi. Comment AWS to get the FREE Security Group vs NACL interview cheat sheet. Follow the page to receive it in DM. Like and share if this helped!
