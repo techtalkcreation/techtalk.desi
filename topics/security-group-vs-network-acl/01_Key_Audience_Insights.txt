@@ -1,0 +1,19 @@
+TECHTALK DESI — KEY AUDIENCE INSIGHTS
+Topic: AWS Security Group vs Network ACL
+
+Likely audience:
+- Beginners preparing for AWS Cloud / DevOps interviews.
+- Junior cloud engineers who understand ports and EC2 but confuse subnet-level and instance-level filtering.
+- IT professionals who need a clear explanation of stateful vs stateless traffic filtering.
+
+Strongest misconception:
+Both Security Groups and Network ACLs look like firewalls, so learners assume they work the same way.
+
+Core lesson:
+Security Groups protect supported resources/network interfaces and are stateful; Network ACLs filter at the subnet boundary and are stateless.
+
+Practical pain point:
+A request may be allowed inbound but still fail because a custom NACL does not permit the return traffic.
+
+Useful interview angle:
+Explain the difference through one HTTP request to an EC2 web server, then describe what each layer checks.
