@@ -1,0 +1,34 @@
+TECHTALK DESI — PRODUCTION AND ASSET NOTES
+Topic: Security Group vs Network ACL
+Repository: techtalkcreation/techtalk.desi
+Branch: main
+Target folder: topics/security-group-vs-network-acl/
+
+SOURCE CHECK
+- Read the current master instruction file from the GitHub main branch before creating this topic.
+- Inspected the live repository root and topics directory.
+- Confirmed the topic folder did not exist before this creation.
+- Existing topic structure was reviewed for naming and file conventions.
+- This topic is independent; no episode number or series folder is used.
+
+TECHNICAL VERIFICATION
+- Primary source: AWS VPC User Guide, Infrastructure security in Amazon VPC.
+- Supporting source: AWS VPC User Guide, Example: Control access to instances in a subnet.
+- Key verified distinctions: SG resource/instance level and stateful; NACL subnet level and stateless; SG Allow only; NACL Allow and Deny; NACL ascending rule-number evaluation; NACL return traffic must independently satisfy outbound rules.
+- Ephemeral port explanation is qualified: the required range depends on the client and network design.
+
+PRODUCTION INPUT STATUS
+- Narration script: prepared.
+- Claude Code video-generation prompt: prepared.
+- Caption, SEO keywords and hashtags: prepared.
+- Free interview cheat-sheet content: prepared; PDF generated separately.
+- Approved voiceover audio for this topic: NOT PROVIDED in the current topic folder.
+- Audio effects.zip: not verified in this environment. Claude Code must search the configured project/skills directories as directed by the master instruction.
+- Instagram reference Reels: not inspected in this environment. Claude Code must attempt access and request uploads if blocked.
+- Installed Claude skills (/effects, /glass, /ledger, /pop, /sketch, /terminal, /volt): not inspectable from this ChatGPT session. The prompt requires Claude Code to inspect and invoke relevant available skills honestly.
+
+RENDER STATUS
+No final MP4 rendered. The topic-specific approved voiceover audio is required before rendering and syncing the video. Do not use audio from another topic. Do not claim a finished Reel until the complete export is watched and checked.
+
+FORMAT TARGET
+Vertical 9:16, 1080x1920, 30 fps, H.264. Expected editorial duration approximately 75–90 seconds, adjusted to the actual approved narration.
