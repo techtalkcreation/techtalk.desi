@@ -1,0 +1,11 @@
+TECHTALK DESI — SELECTED HOOKS
+Topic: AWS Security Group vs Network ACL
+
+Selected text hook:
+ONE REQUEST. TWO FIREWALL LAYERS. VERY DIFFERENT RULES.
+
+Selected verbal hook:
+“Your EC2 Security Group allows port 443, but your website can still fail. Why? Because AWS has another network filter working at the subnet level.”
+
+Core promise:
+Understand where each control applies, why stateful vs stateless matters, and how return traffic can get blocked.
