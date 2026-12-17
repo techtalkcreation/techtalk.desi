@@ -21,6 +21,6 @@
 - `ASSET_CHECKLIST.txt` — source and production readiness.
 
 ## Production status
-The script and visual prompt are prepared. No approved voiceover audio has been supplied in this topic folder. Do not render or claim a completed Reel until the approved audio is provided, opened, and decoded successfully.
+The script and visual prompt are prepared. The approved voiceover audio is now in this topic folder at audio/hard-link-vs-soft-link-linux-reel-script.mp3 (READY). Do not render or claim a completed Reel until the approved audio is provided, opened, and decoded successfully.
 
 This is an independent topic, not an episode.

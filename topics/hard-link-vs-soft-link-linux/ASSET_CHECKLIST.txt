@@ -6,7 +6,7 @@ INSTAGRAM REEL SOURCE CHECKLIST — HARD LINK VS SOFT LINK
 [READY] Instagram caption and hashtag draft
 [READY] Cover design direction
 
-[NOT PROVIDED] Approved voiceover audio binary
+[READY] Approved voiceover audio binary: audio/hard-link-vs-soft-link-linux-reel-script.mp3
 [NOT CREATED] Final rendered Instagram Reel MP4
 [NOT VERIFIED] Playback, resolution, frame rate, audio sync, and subtitle sync
 
