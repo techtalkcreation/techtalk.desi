@@ -2102,3 +2102,71 @@ All other non-conflicting requirements remain active.
 ===============================================================================
 END OF PART L
 ===============================================================================
+
+
+===============================================================================
+PART M: HARD LANGUAGE GUARD — HIGHEST PRIORITY (OVERRIDES ALL CONFLICTING LANGUAGE WORDING)
+===============================================================================
+
+78. NARRATION MUST BE REAL HINGLISH — ENGLISH-ONLY IS A FAILURE
+
+This part overrides every earlier line about narration language. That includes
+"Do not force a fixed Hindi-to-English percentage" in section 44, and any
+wording such as "Hindi script", "Hindi narration" or "Hindi voiceover" in
+earlier sections. Where those lines conflict with this section, this section
+wins.
+
+(1) LANGUAGE RULE
+- The narration must be Roman-script Hinglish: Roman Hindi sentences mixed
+  with English sentences.
+- The narration must never be entirely English.
+- The narration must never be entirely Hindi.
+- The narration must never use Devanagari script. Every word is written in
+  Latin letters.
+
+(2) APPLIES TO EVERY TOPIC
+- This rule applies to technical topics too: AWS, cloud, Linux, networking,
+  security, DevOps, databases and every other subject.
+- Technical terms stay in English (for example Security Group, NACL, subnet,
+  stateful, TCP port 443). The sentences around those terms must still be
+  Roman Hindi.
+- An English explanation with a few Hindi words sprinkled in does not pass.
+  The sentence itself must carry Roman Hindi.
+
+(3) MEASURABLE MINIMUM
+- At least 40 percent of the narration sentences must be Roman Hindi or
+  Hindi-English blended sentences.
+- A sentence counts as Roman Hindi or blended if it contains at least one
+  common Roman Hindi word, such as hai, hain, ka, ki, ke, ko, se, mein, aur,
+  nahi, karo, kar, ho, hota, toh, jab, agar, ye, woh, lagta, samjho or dekho.
+  A sentence with none of these words is pure English.
+- Every paragraph must contain at least one Roman Hindi or blended sentence.
+- The explanation and the real-world example must be mostly Roman Hindi.
+- Only the hook and a few key lines may be pure English.
+- The call to action (CTA) must be Hinglish.
+
+(4) CHECK BEFORE SAVING OR PUBLISHING
+- Before saving or publishing 03_Hinglish_Narration_Script.txt, count the
+  narration sentences and count the Roman Hindi or blended sentences.
+- If fewer than 40 percent are Roman Hindi or blended, or any paragraph has
+  no Roman Hindi or blended sentence, rewrite the narration before publishing.
+- An English-only narration must never be published, saved as final or sent
+  to text-to-speech.
+
+(5) OTHER FILES AND THE HOOK
+- The selected verbal hook, captions and CTA in other files may be Hinglish
+  too. This rule does not limit them.
+- The narration must still start with the approved verbal hook.
+
+EXAMPLE OF A GOOD MIXED PARAGRAPH FOR A TECHNICAL TOPIC (NEUTRAL EXAMPLE)
+
+"Load balancer ek traffic police jaisa hai. Jab bahut saare users ek hi website par aate hain, toh load balancer unhe alag-alag servers mein distribute kar deta hai. Isse ek server par load nahi aata. Aur agar ek server down ho jaye, toh traffic baaki healthy servers par chala jata hai. Simple lagta hai, but production systems ka yahi backbone hai."
+
+FINAL CHECKLIST LINE (add to the section 72 checklist for every narration)
+- The narration passed the 40 percent Roman Hindi check: at least 40 percent
+  of sentences are Roman Hindi or blended, and every paragraph has at least
+  one Roman Hindi or blended sentence.
+
+===============================================================================
+END OF PART M
+===============================================================================
