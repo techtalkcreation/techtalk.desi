@@ -1,0 +1,56 @@
+TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
+Topic: HTTP vs HTTPS
+Brand: TechTalk Desi | Instagram: @techtalk.desi
+Platform: Instagram Reels ONLY
+Format: Vertical 9:16, 1080x1920, 30 FPS
+Target duration: Match the supplied narration audio; estimated 60–75 seconds.
+Output requested from Claude: Create the complete video using the supplied narration audio and available assets. Do not generate or replace the voiceover.
+
+ROLE
+Act as a senior technology documentary filmmaker, 3D motion-graphics artist, networking educator and professional short-form video editor. Create a visually premium, technically accurate Instagram Reel. This is not a static slideshow.
+
+SOURCE OF TRUTH
+Use the supplied narration audio as the primary voiceover. Preserve it unchanged. Match every visual beat to the actual spoken words. If the narration audio is not supplied, stop before final rendering and report the missing input; do not invent a replacement voice.
+
+CORE TECHNICAL ACCURACY
+Explain visually:
+- HTTP is an application-layer protocol used for request/response communication. Plain HTTP does not itself provide TLS encryption.
+- HTTPS is HTTP carried over TLS.
+- TLS provides confidentiality through encryption, authentication of the server identity through certificate validation, and integrity protection for data in transit.
+- A simplified TLS handshake: ClientHello; server response and certificate; certificate validation; key establishment; protected application data. Do not portray the certificate as containing the session's private key. Do not suggest that the certificate alone encrypts all traffic.
+- Default ports: HTTP TCP 80 and HTTPS TCP 443. Explain that these are defaults, not the protocol definitions.
+- HTTPS protects data in transit but does not guarantee that a website is honest, malware-free, or secure at the application/device level.
+
+VISUAL STORYBOARD — ADAPT TIMING TO THE AUDIO
+1. Hook: A browser URL bar transforms from http:// to https://. Split-screen network traffic visualization: plain readable payload versus encrypted-looking ciphertext. Text: “WHAT CHANGES?”
+2. HTTP: Show browser request travelling to a web server through a network path. Represent unprotected application data as readable text. Avoid claiming every network observer can always intercept traffic; depict the risk on an untrusted/compromised network.
+3. HTTPS: The same request enters a TLS-protected tunnel. Outside the tunnel show encrypted data; inside the endpoints show the browser and server processing the request.
+4. TLS handshake: Build a clean animated sequence: ClientHello → ServerHello + Certificate → Browser validates certificate → Shared session keys established → Encrypted HTTP data. Use accurate labels and avoid displaying real secrets/private keys.
+5. Port comparison: Minimal technical graphic showing HTTP :80 and HTTPS :443 as common defaults. Keep port labels legible.
+6. Real-world example: A user submits a login form to a banking website. Show credentials protected in transit by TLS, then show a caution label: “HTTPS ≠ phishing protection”.
+7. End card: Premium, uncluttered closing frame with @techtalk.desi. Display “Comment HTTPS”, “FREE HTTP vs HTTPS Interview Cheat Sheet”, and “Follow to receive it in DM”. Clearly communicate that following is required to receive the resource.
+
+VISUAL LANGUAGE
+- Premium 3D browser, server and network environments.
+- Crisp motion graphics and animated protocol diagrams.
+- Restrained cinematic lighting, depth, parallax and controlled camera movement.
+- Kinetic typography for HTTP, HTTPS, TLS, ENCRYPTION, AUTHENTICATION, INTEGRITY, :80 and :443.
+- Use a consistent visual distinction between readable plain application data and protected TLS traffic.
+- Keep all on-screen text correctly spelled and readable on a phone.
+- Avoid generic stock sequences, clutter, excessive glitch effects and decorative animations that obscure the explanation.
+
+EDITING AND AUDIO
+- Cut and transition on narration beats.
+- Use restrained whooshes for major transitions, subtle UI clicks for browser interactions and a light riser for the TLS handshake reveal, only if suitable supplied SFX are available and verified.
+- Narration must remain clear and unchanged. Music and SFX must sit below speech.
+- Do not claim to have used any supplied sound library unless it is present and actually used.
+- Inspect the available /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt skills in Claude Code. Read their actual instructions, invoke only relevant available skills using their exact documented names, and report unavailable skills honestly. Do not invent skill capabilities.
+
+QUALITY CHECKS
+- Verify the handshake sequence and security claims.
+- Verify port labels 80 and 443.
+- Ensure the visual distinction does not imply HTTPS hides the destination IP address or all metadata.
+- Ensure narration is synchronized, unchanged and fully audible.
+- Check 9:16 safe areas, typography, pacing, transitions and final duration.
+- Watch the complete rendered Reel before exporting.
+- Export the final MP4 only after quality checks. Do not create a thumbnail unless separately requested.
