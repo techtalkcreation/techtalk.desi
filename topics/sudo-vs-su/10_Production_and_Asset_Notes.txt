@@ -1,0 +1,49 @@
+TECHTALK DESI — PRODUCTION AND ASSET NOTES
+Topic: sudo vs su
+Repository: techtalkcreation/techtalk.desi
+Branch: main
+Target folder: topics/sudo-vs-su/
+
+SOURCE AND STRUCTURE CHECK
+- Read the current master instruction file from the GitHub main branch.
+- Inspected the live topics directory and existing topic folders.
+- Confirmed sudo-vs-su does not already exist as a topic folder.
+- Used the independent-topic convention: no episode numbers, no series folder, and no TechTalk Marathi assets.
+
+DELIVERABLES CREATED
+- Key audience insights and misconceptions.
+- Selected hook options and primary hook.
+- One continuous Roman-script Hinglish narration.
+- Retention timeline aligned to the narration.
+- Topic-specific Claude video-generation prompt.
+- SEO keywords, Instagram caption and hashtags.
+- Complete sudo vs su Linux Admin Interview Cheat Sheet source content.
+- Actual companion PDF resource.
+
+NARRATION QUALITY
+- Roman-script Hinglish; no Devanagari.
+- Single narrator and conversational creator tone.
+- Includes practical command examples, production scenario and an interviewer-style question.
+- 27 narration sentences; 25 contain Roman Hindi/Hinglish markers (above the required 40% threshold).
+- Approximately 345 whitespace-separated words; estimated spoken duration is around 2.5–3 minutes depending on delivery pace.
+- Brand is spoken once as “Tech Talk dot Desi”.
+- CTA keyword is SUDO; resource title is “sudo vs su Linux Admin Interview Cheat Sheet”; following @techtalk.desi is required to receive it.
+
+TECHNICAL ACCURACY REVIEW
+- sudo runs a command as another user, root by default, subject to sudoers and authentication policy.
+- su switches to another user account; root is the default target when no username is supplied.
+- Qualified common authentication behavior: sudo generally authenticates the invoking user; su generally authenticates the target account. PAM and local policy can change behavior.
+- su - starts a login-style shell; sudo -i starts a login shell through sudo; sudo -u runs a command as a specified user.
+- sudo is not described as inherently secure. Broad sudoers permissions can grant full root access; least privilege is emphasized.
+
+PRODUCTION STATUS
+- Text deliverables and educational PDF resource created.
+- No narration audio was supplied in this task, so no audio was added or generated.
+- No final video or thumbnail was generated.
+- Claude prompt instructs downstream production to use supplied narration audio unchanged and to inspect actual available skills/assets.
+- The configured SFX ZIP and actual Claude /volt skill availability were not independently verified in this environment; do not claim those assets or skills were used.
+
+PDF VALIDATION
+- PDF file: sudo-vs-su-linux-admin-interview-cheat-sheet.pdf
+- Created as a usable interview cheat sheet, not a narration-only PDF.
+- File existence and non-zero size verified locally.
