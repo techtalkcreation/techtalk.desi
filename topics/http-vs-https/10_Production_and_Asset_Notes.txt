@@ -6,13 +6,25 @@ Target folder: topics/http-vs-https/
 
 Source check:
 - Read the current master instruction file from the GitHub main branch.
-- Topic folder search returned no existing http-vs-https folder match.
-- This is an independent topic; no episode or series numbering is used.
+- Confirmed the topic is an independent topic; no episode or series numbering is used.
+- Existing HTTP vs HTTPS topic folder was inspected before replacement.
+
+Narration replacement:
+- Replaced the earlier English-heavy narration with a complete Roman-script Hinglish narration.
+- The new script mixes Roman Hindi sentences, blended Hinglish and English technical terminology.
+- It covers HTTP request/response, the lack of TLS protection in plain HTTP, HTTPS over TLS, confidentiality/authentication/integrity, a simplified TLS handshake, common default ports, a banking example and the limitation that HTTPS does not guarantee a trustworthy website.
+- The narration is one continuous TTS-ready script and is approximately 382 words (about 2.5–3 minutes depending on pace).
+- The selected verbal hook, retention timing and Claude prompt were aligned with the new narration.
 
 Production scope:
-- Deliver text assets and a Claude video-generation prompt only.
-- Do not render a video, generate narration audio, or create a thumbnail in this workflow.
-- The Claude prompt instructs the downstream production tool to use the supplied narration audio unchanged.
+- Text assets and a Claude video-generation prompt only.
+- No video, narration audio or thumbnail was generated in this workflow.
+- The Claude prompt instructs the downstream production tool to use supplied narration audio unchanged.
+
+Free resource:
+- FREE HTTP vs HTTPS Interview Cheat Sheet.
+- Primary comment keyword: HTTPS.
+- Following @techtalk.desi is required to receive the resource through DM.
 
 Technical review:
 - HTTPS is HTTP over TLS.
@@ -20,13 +32,8 @@ Technical review:
 - Common default ports are TCP 80 for HTTP and TCP 443 for HTTPS.
 - HTTPS does not guarantee that the destination website or endpoint is safe.
 
-Free resource:
-- FREE HTTP vs HTTPS Interview Cheat Sheet.
-- Primary comment keyword: HTTPS.
-- Following @techtalk.desi is required to receive the resource through DM.
-
 Limitations:
 - No supplied narration audio or SFX archive was available in this task context.
 - No final video or audio synchronization could be verified here.
 - Claude skill availability must be checked in the actual Claude Code environment.
-- The companion PDF was generated and verified locally, but could not be published through the available UTF-8 text-file publishing action; the complete resource TXT is published.
+- The companion PDF remains locally available; this update replaces the narration and aligned text files only.
