@@ -29,3 +29,4 @@ Limitations:
 - No supplied narration audio or SFX archive was available in this task context.
 - No final video or audio synchronization could be verified here.
 - Claude skill availability must be checked in the actual Claude Code environment.
+- The companion PDF was generated and verified locally, but could not be published through the available UTF-8 text-file publishing action; the complete resource TXT is published.
