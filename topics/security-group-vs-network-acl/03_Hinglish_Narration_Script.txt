@@ -1,15 +1,15 @@
-Your EC2 Security Group allows HTTPS on port 443, but your website can still fail. Why? Because AWS has another network filter working at the subnet level.
+Your EC2 Security Group allows HTTPS on port 443, but your website can still fail. Why? Because AWS has another network filter working at the subnet level. Chalo, samajhte hain.
 
-First, Security Group is attached to supported resources through their network interfaces. It controls which inbound and outbound traffic is allowed. It is stateful, which means if an allowed connection comes in, its response traffic is automatically allowed back.
+Security Group supported resources ke network interface par attach hota hai, jaise EC2 instance. Ye decide karta hai ki kaunsa inbound aur outbound traffic allowed hai. Security Group is stateful. Matlab agar allowed connection andar aaya, toh uska response apne aap allow ho jaata hai.
 
-Network ACL, or NACL, works at the subnet boundary. It applies to traffic entering or leaving that subnet. Unlike Security Groups, it supports both Allow and Deny rules, and it is stateless.
+Network ACL, ya NACL, subnet ke boundary par kaam karta hai, aur us subnet mein aane-jaane wale traffic ko check karta hai. Security Group se alag, NACL mein Allow aur Deny dono rules hote hain. Aur ye stateless hai, yaani response ke liye bhi alag rule sochna padta hai.
 
-Here’s the real difference. A user sends an HTTPS request to your EC2 server on TCP port 443. The NACL checks the inbound traffic, then the Security Group checks the instance’s network interface. If both allow it, the request reaches your server.
+Real difference dekho. Maan lo ek user aapke EC2 server par TCP port 443 pe HTTPS request bhejta hai. Pehle NACL inbound traffic check karta hai, phir Security Group network interface par. Dono allow karein, tabhi request server tak pahunchti hai.
 
-But the response is evaluated separately by the NACL. You must allow the required outbound return traffic, often to the client’s ephemeral port range. Otherwise, the request may enter, but the response gets blocked.
+Lekin response ko NACL alag se evaluate karta hai. Isliye outbound return traffic bhi allow karna padta hai, aksar client ki ephemeral port range tak. Warna request andar aa jaati hai, but response block ho jaata hai.
 
-And remember: NACL rules are checked in ascending rule-number order; the first matching rule decides.
+Ek aur baat: NACL rules ascending rule-number order mein check hote hain, aur pehla matching rule decide karta hai.
 
-Interview shortcut: Security Group equals resource-level, stateful, Allow rules. NACL equals subnet-level, stateless, Allow and Deny.
+Interview shortcut yaad rakho. Security Group matlab resource-level, stateful, aur Allow rules. NACL matlab subnet-level, stateless, Allow aur Deny dono.
 
-For more practical cloud explanations, follow Tech Talk dot Desi. Comment AWS to get the FREE Security Group vs NACL interview cheat sheet. Follow the page to receive it in DM. Like and share if this helped!
+Practical cloud explanations ke liye Tech Talk dot Desi ko follow karo. Comment karo AWS, aur FREE Security Group vs NACL interview cheat sheet paao. Page follow karo, taaki cheat sheet DM mein mil jaaye. Agar helpful laga, toh like aur share karna!
