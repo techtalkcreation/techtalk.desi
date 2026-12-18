@@ -1,18 +1,21 @@
 TECHTALK DESI — RETENTION ANALYSIS
 Topic: HTTP vs HTTPS
-Estimated duration: 60–75 seconds, depending on narration pace.
+Estimated duration: Approximately 2 minutes 30 seconds to 3 minutes, depending on narration pace.
 
 Chosen structure:
-Hook → Misconception → Protocol difference → TLS handshake → Real-world example → Security limitation → CTA.
+Curiosity hook → HTTP request/response → Plain HTTP risk → HTTPS over TLS → Three TLS protections → Handshake sequence → Default ports → Banking example → HTTPS limitation → CTA.
 
 Opening curiosity:
-Challenges the idea that HTTPS is merely a padlock icon.
+Challenges the idea that HTTPS is only a browser padlock and promises to explain what changes in the way data travels.
 
 Value progression:
-Defines HTTP, explains why plain HTTP lacks TLS protection, then introduces the three key TLS protections.
+Explains HTTP in familiar browser/server terms, then introduces the absence of TLS protection in plain HTTP. The narration builds to HTTPS and its three core TLS protections: confidentiality, authentication and integrity.
 
 Middle retention moment:
-The TLS handshake reveal explains what actually happens after a user opens an HTTPS URL.
+The TLS handshake sequence reveals what the browser and server actually do before protected application data is exchanged.
 
-Payoff:
-A banking-login example makes the security benefit concrete, followed by an important limitation: HTTPS does not make a malicious website trustworthy or secure a compromised endpoint.
+Practical payoff:
+A banking login example connects TLS protection to a familiar use case. The phishing limitation prevents the common misconception that HTTPS guarantees a trustworthy website.
+
+CTA:
+Offers the FREE HTTP vs HTTPS interview cheat sheet using the comment keyword HTTPS. Following @techtalk.desi is mandatory to receive it by DM.
