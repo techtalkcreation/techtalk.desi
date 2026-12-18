@@ -1,0 +1,15 @@
+sudo vs su — dono root access de sakte hain, but dono same nahi hain.
+
+sudo: command ko another user's privileges ke saath run karta hai.
+su: aapko another user account par switch karta hai.
+su - login-style shell start karta hai.
+sudo -u kisi specific user ke context mein command run kar sakta hai.
+
+Password behavior bhi different hota hai — sudo generally invoking user ko authenticate karta hai, while su generally target account ko. System policy aur PAM configuration matter karte hain.
+
+Comment SUDO to get the FREE sudo vs su Linux Admin Interview Cheat Sheet.
+Follow @techtalk.desi to receive the resource in DM. Following is required.
+
+Save this for your next Linux interview.
+
+#Linux #LinuxCommands #DevOps #SysAdmin #LinuxInterview
