@@ -1,0 +1,14 @@
+TECHTALK DESI — KEY AUDIENCE INSIGHTS
+Topic: HTTP vs HTTPS
+
+Likely audience insights:
+- Beginners often know the padlock icon but do not understand what HTTPS actually protects.
+- Students commonly memorize port 80 and 443 without understanding the protocol difference.
+- Interview candidates may confuse encryption, authentication and data integrity.
+- Working IT professionals benefit from understanding the TLS handshake at a practical level.
+
+Strongest misconception:
+HTTPS is not a different version of the website. It is HTTP communication protected by TLS.
+
+Central lesson:
+HTTP sends application data without TLS protection; HTTPS uses TLS to provide encryption, server authentication and integrity protection in transit.
