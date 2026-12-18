@@ -1,13 +1,17 @@
-Ever wondered what actually changes when a website switches from HTTP to HTTPS? It’s not just a padlock icon — it changes how your data travels across the network.
+HTTP aur HTTPS mein actual difference kya hai? Sirf browser ke paas dikhne wale lock icon ka nahi, balki aapka data internet par travel kaise karta hai, uska difference hai.
 
-HTTP stands for Hypertext Transfer Protocol. It is used by browsers and web servers to exchange requests and responses. But plain HTTP does not encrypt that application data. So, on an untrusted network, someone who can observe the traffic may be able to read or modify it.
+HTTP ka full form hai Hypertext Transfer Protocol. Jab aap browser mein website open karte ho, toh browser server ko request bhejta hai aur server response return karta hai. Ye communication HTTP ke through hoti hai. Lekin plain HTTP khud data ko encrypt nahi karta. Iska matlab, agar traffic kisi untrusted ya compromised network par observe ho raha hai, toh application data read ya modify kiya ja sakta hai.
 
-HTTPS means HTTP over TLS. Here, TLS helps provide three important protections: encryption, server authentication and data integrity.
+Ab HTTPS samjho. HTTPS ka matlab hai HTTP over TLS, yaani Transport Layer Security. TLS connection ko teen important protections deta hai: confidentiality, authentication aur integrity.
 
-When you open an HTTPS website, your browser and the server perform a TLS handshake. The server presents its digital certificate, the browser validates it, and both sides establish shared session keys. After that, HTTP data travels inside the protected TLS connection.
+Confidentiality ka matlab data encrypted rehta hai, taaki beech mein traffic dekhne wala easily usse read na kar sake. Authentication mein browser server ka digital certificate validate karta hai, jisse browser ko verify karne mein help milti hai ki woh intended domain se connect ho raha hai. Integrity ensure karti hai ki transit ke dauraan data secretly modify na hua ho.
 
-That’s why HTTP commonly uses port 80, while HTTPS commonly uses port 443. These are default ports, not the protocols themselves.
+Jab aap HTTPS website open karte ho, browser aur server TLS handshake perform karte hain. Browser ClientHello bhejta hai, server apne parameters aur certificate ke saath respond karta hai. Browser certificate aur hostname validate karta hai, phir dono sides shared session keys establish karte hain. Uske baad HTTP data encrypted TLS connection ke andar travel karta hai.
 
-For example, when you log in to a banking website, HTTPS helps protect your credentials while they travel between your browser and the server. But remember, HTTPS cannot protect you from phishing websites, malware on your device or an insecure server.
+Isi liye HTTP ka common default port TCP 80 hai, aur HTTPS ka common default port TCP 443. Yaad rakho, ports defaults hain; protocol ki definition nahi.
 
-Aise practical networking explanations ke liye Tech Talk dot Desi ko follow karo. FREE HTTP vs HTTPS interview cheat sheet chahiye toh comment mein HTTPS likho. Resource DM mein paane ke liye page follow karna mandatory hai. Video useful laga toh like aur share karo!
+Example ke liye, jab aap banking website par login karte ho, HTTPS aapke credentials ko browser se server tak travel karte waqt protect karta hai. Lekin ek important baat: HTTPS hone ka matlab website automatically genuine ya safe hai, aisa nahi. Phishing website bhi HTTPS use kar sakti hai, isliye domain check karna zaroori hai.
+
+Simple words mein, HTTP request-response communication deta hai; HTTPS usi HTTP communication ko TLS ke through secure karta hai.
+
+Aise practical tech concepts ke liye Tech Talk dot Desi ko follow karo. FREE HTTP vs HTTPS interview cheat sheet chahiye toh comment mein HTTPS likho. DM par resource receive karne ke liye page follow karna mandatory hai.
