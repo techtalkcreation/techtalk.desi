@@ -1,0 +1,34 @@
+TECHTALK DESI — RETENTION ANALYSIS
+Topic: sudo vs su
+Target duration: Approximately 2:20–2:45; final edit must follow actual supplied narration audio.
+
+0:00–0:12 — HOOK / OPEN LOOP
+Ask why two commands that can provide root access behave differently. Tease the password difference.
+On-screen text: “sudo vs su — SAME?”
+
+0:12–0:38 — SUDO REVEAL
+Explain command-level privilege elevation with sudo systemctl restart nginx.
+Show normal shell identity remaining unchanged after the command.
+
+0:38–1:05 — SU REVEAL
+Show user identity switching and a persistent root shell. Contrast su and su username.
+
+1:05–1:30 — PASSWORD DIFFERENCE
+Split-screen: sudo checks invoking-user authentication under policy; su authenticates the target account under system policy. Keep wording qualified because PAM and configuration can vary.
+On-screen text: “sudo → invoking user” / “su → target user”
+
+1:30–1:52 — LOGIN SHELL COMPARISON
+Animate su -, sudo -i, and sudo -u deploy whoami. Highlight environment and target-user context.
+
+1:52–2:18 — PRODUCTION SCENARIO
+Show administrator restarting Nginx on a production server. Recommend the narrow command for a single task; mention full shell only when needed and permitted.
+
+2:18–2:38 — INTERVIEW ANSWER + CTA
+Answer which is preferred for routine admin work: sudo often supports least-privilege control, but policy quality matters. Display the free cheat sheet CTA.
+
+RETENTION CHECKS
+- Keep the authentication distinction qualified, not absolute.
+- Do not claim sudo is inherently secure or su inherently insecure.
+- Use visual command outputs only when they are accurate.
+- Avoid long terminal shots; pair commands with clear user/root identity labels.
+- CTA keyword and resource title must match the narration and PDF.
