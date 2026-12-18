@@ -1,0 +1,1 @@
+HTTP vs HTTPS, HTTP meaning, HTTPS meaning, HTTP vs HTTPS difference, TLS handshake explained, SSL TLS, HTTPS encryption, web security basics, port 80, port 443, networking interview questions, web protocols, browser server communication, data encryption in transit
