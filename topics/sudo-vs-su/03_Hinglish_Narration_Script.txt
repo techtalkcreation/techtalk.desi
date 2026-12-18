@@ -1,0 +1,17 @@
+Linux mein sudo aur su dono root access de sakte hain, but dono same nahi hain. Aur password wala difference interviews mein bhi important hai.
+
+sudo se aap kisi command ko doosre user ke privileges ke saath run kar sakte ho. By default target root hota hai. Example: sudo systemctl restart nginx. Sirf ye command elevated privileges se chalti hai; aapka normal shell root shell nahi banta.
+
+su ka meaning hai substitute user. su run karne par default target root hota hai. Authentication ke baad aapko root shell milta hai, jahan multiple commands execute kar sakte ho. su deploy se deploy user par switch kar sakte ho.
+
+Password difference samjho: common configuration mein sudo invoking user ko authenticate karta hai, jabki su target account ka password verify karta hai. Lekin sudoers policy aur PAM configuration ke according behavior change ho sakta hai.
+
+su - login-style shell start karta hai aur target user ka login environment load karta hai. Plain su generally current environment ka zyada hissa preserve karta hai. sudo -i root ka login shell open karta hai, while sudo -u deploy whoami command ko deploy user ke context mein run karta hai.
+
+Real-world scenario dekho. Production server par Nginx restart karna hai. Administrator sudo systemctl restart nginx use kar sakta hai. Isse sirf required task elevated permission se hota hai, without keeping an unnecessary root shell open. Multiple maintenance commands ke liye approved policy ke according sudo -i ya su - use ho sakta hai.
+
+Interviewer pooche, “Which is safer?” Toh answer: routine administration mein sudo often preferred hota hai, because sudoers policy command-level access control de sakti hai. But broad sudo rules full root access de sakte hain, so least privilege zaroori hai.
+
+Quick recap: sudo runs a command with another user's privileges; su switches to another user. Use only the access you need.
+
+Aise practical Linux concepts ke liye Tech Talk dot Desi ko follow karo. FREE sudo vs su Linux Admin Interview Cheat Sheet chahiye toh comment mein SUDO likho. DM resource receive karne ke liye page follow karna mandatory hai.
