@@ -1,0 +1,12 @@
+TECHTALK DESI — SELECTED HOOKS
+Topic: sudo vs su
+
+PRIMARY HOOK:
+"Linux mein sudo aur su dono root access dete hain… but dono kaam karne ka tareeka completely different hai. Aur password wala difference interviews mein bhi important hai."
+
+ALTERNATE HOOKS:
+1. "Aap sudo use karte ho ya su? Dono mein password kis user ka lagta hai, pata hai?"
+2. "Ek command ke liye root banna hai, ya poora root shell chahiye? Yahin sudo aur su ka difference samajh aata hai."
+
+SELECTED RETENTION PROMISE:
+By the end, viewers will know which command to use for a single admin task, a full login shell and running a command as another user.
