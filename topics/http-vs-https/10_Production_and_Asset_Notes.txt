@@ -1,0 +1,31 @@
+TECHTALK DESI — PRODUCTION AND ASSET NOTES
+Topic: HTTP vs HTTPS
+Repository: techtalkcreation/techtalk.desi
+Branch: main
+Target folder: topics/http-vs-https/
+
+Source check:
+- Read the current master instruction file from the GitHub main branch.
+- Topic folder search returned no existing http-vs-https folder match.
+- This is an independent topic; no episode or series numbering is used.
+
+Production scope:
+- Deliver text assets and a Claude video-generation prompt only.
+- Do not render a video, generate narration audio, or create a thumbnail in this workflow.
+- The Claude prompt instructs the downstream production tool to use the supplied narration audio unchanged.
+
+Technical review:
+- HTTPS is HTTP over TLS.
+- TLS provides confidentiality, authentication and integrity protections in transit.
+- Common default ports are TCP 80 for HTTP and TCP 443 for HTTPS.
+- HTTPS does not guarantee that the destination website or endpoint is safe.
+
+Free resource:
+- FREE HTTP vs HTTPS Interview Cheat Sheet.
+- Primary comment keyword: HTTPS.
+- Following @techtalk.desi is required to receive the resource through DM.
+
+Limitations:
+- No supplied narration audio or SFX archive was available in this task context.
+- No final video or audio synchronization could be verified here.
+- Claude skill availability must be checked in the actual Claude Code environment.
