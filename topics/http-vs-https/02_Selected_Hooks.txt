@@ -1,0 +1,8 @@
+TECHTALK DESI — SELECTED HOOKS
+Topic: HTTP vs HTTPS
+
+Selected text hook:
+HTTP vs HTTPS — Your Data Is Visible vs Encrypted!
+
+Selected verbal hook:
+“Ever wondered what actually changes when a website switches from HTTP to HTTPS? It’s not just a padlock icon — it changes how your data travels across the network.”
