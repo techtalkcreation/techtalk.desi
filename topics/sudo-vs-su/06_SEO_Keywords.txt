@@ -1,0 +1,15 @@
+sudo vs su
+difference between sudo and su
+Linux sudo command explained
+Linux su command explained
+sudo vs su interview question
+Linux root access
+Linux privilege escalation
+Linux system administrator interview
+sudoers file
+su - command
+sudo -i
+sudo -u
+Linux commands for beginners
+Linux administration
+DevOps Linux interview preparation
