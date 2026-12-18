@@ -1,0 +1,64 @@
+TECHTALK DESI — FREE HTTP vs HTTPS INTERVIEW CHEAT SHEET
+
+1. QUICK DEFINITIONS
+HTTP: Hypertext Transfer Protocol. An application-layer protocol used for communication between clients and servers.
+HTTPS: HTTP carried over TLS (Transport Layer Security).
+
+2. CORE DIFFERENCES
+HTTP:
+- Does not provide TLS encryption by itself.
+- Application data is not protected by TLS.
+- Common default port: TCP 80.
+
+HTTPS:
+- Uses TLS to protect HTTP communication in transit.
+- Provides confidentiality, server authentication and integrity protection.
+- Common default port: TCP 443.
+
+3. WHAT TLS PROVIDES
+Confidentiality: Helps prevent network observers from reading protected application data.
+Authentication: The browser validates the server's certificate and hostname according to its trust rules.
+Integrity: Helps detect modification of protected data in transit.
+
+4. SIMPLIFIED TLS HANDSHAKE
+1. Browser sends ClientHello with supported TLS parameters.
+2. Server responds with its selected parameters and certificate.
+3. Browser validates the certificate, including trust chain and hostname.
+4. Client and server establish shared session keys using the negotiated key exchange.
+5. Application data is exchanged inside the protected TLS connection.
+
+Note: This is a simplified overview. Exact handshake messages vary by TLS version and configuration. In TLS 1.3, the handshake is streamlined compared with older versions.
+
+5. INTERVIEW QUESTIONS
+Q1. What is HTTP?
+A. An application-layer request/response protocol used by clients and servers to exchange web resources.
+
+Q2. What is HTTPS?
+A. HTTP communication protected by TLS.
+
+Q3. What is the default port for HTTP?
+A. TCP port 80.
+
+Q4. What is the default port for HTTPS?
+A. TCP port 443.
+
+Q5. Does HTTPS use encryption?
+A. Yes. TLS encrypts application data in transit after the handshake establishes traffic keys.
+
+Q6. What is the role of a TLS certificate?
+A. It helps authenticate the server's identity by binding a public key to an identity, subject to certificate validation.
+
+Q7. Does HTTPS guarantee that a website is safe?
+A. No. It protects the connection, but a phishing website can also use HTTPS. It does not guarantee secure application code or a clean endpoint.
+
+Q8. Is HTTPS a completely different application protocol from HTTP?
+A. No. It is HTTP carried over TLS.
+
+6. IMPORTANT MISCONCEPTIONS
+- A padlock does not mean the website is trustworthy; check the domain.
+- HTTPS does not hide every piece of metadata, such as the destination IP address.
+- Port numbers are defaults, not what define HTTP or HTTPS.
+- Modern deployments use TLS; SSL is obsolete and should not be recommended for new configurations.
+
+7. ONE-LINE INTERVIEW ANSWER
+HTTP transfers web requests and responses without TLS protection by itself, while HTTPS carries HTTP over TLS to provide encryption, server authentication and integrity protection in transit.
