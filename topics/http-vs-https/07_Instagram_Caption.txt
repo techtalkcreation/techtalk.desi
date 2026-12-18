@@ -1,0 +1,13 @@
+HTTP vs HTTPS — the difference is much bigger than a padlock icon. 🔐
+
+HTTP does not provide TLS protection by itself. HTTPS carries HTTP over TLS, helping protect data in transit through encryption, server authentication and integrity.
+
+Quick interview points:
+• HTTP: commonly TCP port 80
+• HTTPS: commonly TCP port 443
+• HTTPS = HTTP over TLS
+• HTTPS does not automatically make a phishing or compromised website safe.
+
+Want the FREE HTTP vs HTTPS Interview Cheat Sheet? Comment **HTTPS** below. Follow @techtalk.desi to receive the resource through DM.
+
+Save this for your networking revision and share it with someone preparing for interviews!
