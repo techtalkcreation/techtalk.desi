@@ -1,0 +1,63 @@
+TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
+Topic: sudo vs su
+Brand: TechTalk Desi | Instagram: @techtalk.desi
+Platform: Instagram Reels ONLY
+Format: Vertical 9:16, 1080x1920, 30 FPS
+Target duration: Approximately 2 minutes 20 seconds to 2 minutes 45 seconds. Match the supplied narration audio exactly.
+Output requested: Complete rendered Instagram Reel using the supplied narration audio. Do not generate or replace voiceover.
+
+ROLE
+Act as a senior Linux systems educator, technology documentary filmmaker, cinematic 3D motion-graphics artist and professional short-form video editor. Build a premium, technically accurate visual explanation, not a static slideshow.
+
+SOURCE OF TRUTH
+Use the final narration audio supplied by the creator as the primary voiceover. Preserve it unchanged. Do not invent, regenerate or replace narration. If audio is missing, prepare the project assets and report the missing input; do not claim a finished synchronized video.
+
+TECHNICAL ACCURACY — MUST FOLLOW
+- sudo runs a command as another user, normally root by default, subject to sudoers policy and system authentication configuration. It does not automatically turn the caller's current shell into a persistent root shell.
+- sudo systemctl restart nginx is an example of a single elevated command.
+- su switches to another user account; with no username, the target is root by default. A successful su starts a shell as the target account.
+- su username switches to the named account.
+- Authentication: sudo generally authenticates the invoking user, subject to policy/PAM; su generally authenticates the target account, subject to PAM/system configuration. Do not state this as an exceptionless rule.
+- su - starts a login-style shell and loads the target user's login environment. Plain su generally preserves more of the caller's environment.
+- sudo -i starts a login shell as the target user (root by default).
+- sudo -u deploy whoami demonstrates running a command as the deploy user.
+- sudo is often preferred for routine administration because permissions can be scoped through sudoers policy. Incorrect or overly broad rules can still grant full root power. Emphasize least privilege.
+- Do not imply sudo and su are interchangeable, or that either is universally secure/insecure.
+
+SCENE-BY-SCENE VISUAL DIRECTION — FOLLOW NARRATION
+1. HOOK: Cinematic Linux server room. Two command panels appear: sudo and su. A root-access symbol branches into two different workflows. Text: “BOTH CAN GIVE ROOT ACCESS. HOW?”
+2. SUDO: Close-up of terminal. User kartik enters sudo systemctl restart nginx. Visualize only the Nginx service restart receiving elevated permission; keep the user's normal shell identity unchanged. Label: “ONE COMMAND — ELEVATED PRIVILEGES”.
+3. SU: Terminal runs su. Show a clear user identity transition from kartik to root, then multiple commands running inside the root shell. Label: “SWITCH USER — ROOT SHELL”.
+4. TARGET USER: Show su deploy and a user-context switch to deploy, not root. Make the target account explicit.
+5. PASSWORD COMPARISON: Split screen. On sudo side show authentication of the invoking user, subject to sudoers/PAM. On su side show authentication of the target account, subject to PAM/system configuration. Avoid showing real passwords. Text: “USUALLY: CALLER vs TARGET”.
+6. LOGIN ENVIRONMENT: Show su - loading root's login environment, contrasted with plain su. Then show sudo -i and sudo -u deploy whoami. Use accurate terminal labels and do not imply identical environment behavior across all distributions/configurations.
+7. PRODUCTION EXAMPLE: Show a production Linux server dashboard and Nginx service. Administrator runs sudo systemctl restart nginx; service restarts, while a persistent root shell is not left open. Then show a brief maintenance case where a full login shell may be intentionally needed.
+8. INTERVIEW MOMENT: Display question “Which is preferred for routine admin work?” Reveal: “sudo + least privilege (when correctly configured)”. Include caution: “Broad sudo rules can still mean full root access.”
+9. CTA END CARD: Show exact text: “Comment SUDO”, “FREE sudo vs su Linux Admin Interview Cheat Sheet”, “Follow @techtalk.desi to receive it in DM”. Following is required to receive the resource. Keep branding discreet and do not say the handle aloud if the narration already mentions the spoken brand name.
+
+VISUAL LANGUAGE
+- Photorealistic 3D Linux server environment, terminal glass panels and controlled camera moves.
+- High-quality command-line typography, readable on a phone.
+- Use a consistent visual identity for the invoking user, target user and root identity.
+- Animate privilege elevation as a scoped permission path; animate su as a user-context transition.
+- Use a clean comparison graphic for authentication and login-shell behavior.
+- Use cinematic lighting, depth of field, restrained particles and transitions. Flashy effects must never obscure commands or labels.
+- Avoid generic stock footage, repetitive terminal screens, fake command output, excessive glitch effects and crowded text.
+
+AUDIO / EDITING
+- Supplied narration remains unchanged and primary.
+- Synchronize scene changes, command highlights and transitions to the spoken explanation.
+- Use subtle terminal clicks, restrained whooshes and low-level cinematic ambience only if suitable audio assets are actually available and auditioned.
+- Do not claim use of a sound library unless the files are present and used.
+- Music and SFX must never overpower narration.
+
+SKILLS / WORKFLOW
+- Inspect the actual Claude Code skill list and relevant /effects and /volt skills. Invoke only skills that exist, using their exact exposed names. Do not invent skill names or capabilities.
+- Build an editing blueprint with narration beat, scene action, camera treatment, transition, on-screen text and verified SFX choice.
+- Implement the blueprint in the actual editing timeline/code, not just as a storyboard.
+- Inspect the project for the supplied Audio effects.zip and extracted SFX assets; report absence honestly.
+- Render the complete video, then watch the full output and check synchronization, technical labels, safe areas, legibility, frame pacing and audio mix.
+- Export MP4 only after quality checks. Do not create a thumbnail unless separately requested.
+
+FINAL TECHNICAL CHECK
+Confirm all command examples are valid, the password distinction is appropriately qualified, su - and sudo -i are described as login shells, and sudoers least-privilege caveat is visible. Never imply sudo permanently changes the current shell.
