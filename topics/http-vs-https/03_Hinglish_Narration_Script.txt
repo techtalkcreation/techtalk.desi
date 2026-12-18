@@ -1,0 +1,13 @@
+Ever wondered what actually changes when a website switches from HTTP to HTTPS? It’s not just a padlock icon — it changes how your data travels across the network.
+
+HTTP stands for Hypertext Transfer Protocol. It is used by browsers and web servers to exchange requests and responses. But plain HTTP does not encrypt that application data. So, on an untrusted network, someone who can observe the traffic may be able to read or modify it.
+
+HTTPS means HTTP over TLS. Here, TLS helps provide three important protections: encryption, server authentication and data integrity.
+
+When you open an HTTPS website, your browser and the server perform a TLS handshake. The server presents its digital certificate, the browser validates it, and both sides establish shared session keys. After that, HTTP data travels inside the protected TLS connection.
+
+That’s why HTTP commonly uses port 80, while HTTPS commonly uses port 443. These are default ports, not the protocols themselves.
+
+For example, when you log in to a banking website, HTTPS helps protect your credentials while they travel between your browser and the server. But remember, HTTPS cannot protect you from phishing websites, malware on your device or an insecure server.
+
+Aise practical networking explanations ke liye Tech Talk dot Desi ko follow karo. FREE HTTP vs HTTPS interview cheat sheet chahiye toh comment mein HTTPS likho. Resource DM mein paane ke liye page follow karna mandatory hai. Video useful laga toh like aur share karo!
