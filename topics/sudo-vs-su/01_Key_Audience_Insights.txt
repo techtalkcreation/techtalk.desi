@@ -1,0 +1,27 @@
+TECHTALK DESI — KEY AUDIENCE INSIGHTS
+Topic: sudo vs su
+Brand: TechTalk Desi | @techtalk.desi
+Platform: Instagram Reels ONLY
+Audience: Linux beginners, junior system administrators, DevOps learners and interview candidates
+Technical level: Beginner to intermediate
+
+CORE AUDIENCE QUESTIONS
+1. What is the actual difference between sudo and su?
+2. Why does sudo usually ask for my own password while su asks for the target user's password?
+3. What does su - change compared with su?
+4. When should an administrator use sudo -i or sudo -u?
+5. Why is sudo preferred for routine administrative work?
+
+KEY MISCONCEPTIONS TO CORRECT
+- sudo and su are not identical ways to become root.
+- sudo does not always mean switching permanently to root; it can run one command as another user.
+- sudo normally authenticates the invoking user, subject to sudoers/PAM policy; it does not universally ask for the root password.
+- su normally authenticates as the target account, subject to PAM and system configuration.
+- su - starts a login-style shell; plain su generally retains more of the caller's environment.
+- sudo is not automatically safe: broad sudoers permissions can grant extensive control.
+
+VIEWER VALUE
+A practical command comparison, a safe real-world admin scenario, interview-ready answers and a compact cheat sheet viewers can save.
+
+RETENTION ANGLE
+Open with the password misconception, reveal the authentication difference, compare command behavior, then resolve a production-server scenario.
