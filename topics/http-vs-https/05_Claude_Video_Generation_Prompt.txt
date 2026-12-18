@@ -3,7 +3,7 @@ Topic: HTTP vs HTTPS
 Brand: TechTalk Desi | Instagram: @techtalk.desi
 Platform: Instagram Reels ONLY
 Format: Vertical 9:16, 1080x1920, 30 FPS
-Target duration: Match the supplied narration audio; estimated 60–75 seconds.
+Target duration: Approximately 2 minutes 30 seconds to 3 minutes. Match the supplied narration audio exactly.
 Output requested from Claude: Create the complete video using the supplied narration audio and available assets. Do not generate or replace the voiceover.
 
 ROLE
@@ -21,14 +21,15 @@ Explain visually:
 - Default ports: HTTP TCP 80 and HTTPS TCP 443. Explain that these are defaults, not the protocol definitions.
 - HTTPS protects data in transit but does not guarantee that a website is honest, malware-free, or secure at the application/device level.
 
-VISUAL STORYBOARD — ADAPT TIMING TO THE AUDIO
+VISUAL STORYBOARD — FOLLOW THE COMPLETE NARRATION IN ORDER
 1. Hook: A browser URL bar transforms from http:// to https://. Split-screen network traffic visualization: plain readable payload versus encrypted-looking ciphertext. Text: “WHAT CHANGES?”
 2. HTTP: Show browser request travelling to a web server through a network path. Represent unprotected application data as readable text. Avoid claiming every network observer can always intercept traffic; depict the risk on an untrusted/compromised network.
 3. HTTPS: The same request enters a TLS-protected tunnel. Outside the tunnel show encrypted data; inside the endpoints show the browser and server processing the request.
-4. TLS handshake: Build a clean animated sequence: ClientHello → ServerHello + Certificate → Browser validates certificate → Shared session keys established → Encrypted HTTP data. Use accurate labels and avoid displaying real secrets/private keys.
-5. Port comparison: Minimal technical graphic showing HTTP :80 and HTTPS :443 as common defaults. Keep port labels legible.
-6. Real-world example: A user submits a login form to a banking website. Show credentials protected in transit by TLS, then show a caution label: “HTTPS ≠ phishing protection”.
-7. End card: Premium, uncluttered closing frame with @techtalk.desi. Display “Comment HTTPS”, “FREE HTTP vs HTTPS Interview Cheat Sheet”, and “Follow to receive it in DM”. Clearly communicate that following is required to receive the resource.
+4. TLS protections: Explain confidentiality, authentication and integrity with three separate, easy-to-read visual moments. Show certificate and hostname validation as part of server authentication.
+5. TLS handshake: Build a clean animated sequence: ClientHello → ServerHello + Certificate → Browser validates certificate/hostname → Shared session keys established → Encrypted HTTP data. Use accurate labels and avoid displaying real secrets/private keys.
+6. Port comparison: Minimal technical graphic showing HTTP :80 and HTTPS :443 as common defaults. Keep port labels legible and state visually that these are default ports.
+7. Real-world example: A user submits a login form to a banking website. Show credentials protected in transit by TLS, then show a caution label: “HTTPS ≠ phishing protection”.
+8. Conclusion and CTA: Recap “HTTP = request/response” and “HTTPS = HTTP over TLS”. End card must display @techtalk.desi, “Comment HTTPS”, “FREE HTTP vs HTTPS Interview Cheat Sheet”, and “Follow to receive it in DM”. Clearly communicate that following is required to receive the resource.
 
 VISUAL LANGUAGE
 - Premium 3D browser, server and network environments.
