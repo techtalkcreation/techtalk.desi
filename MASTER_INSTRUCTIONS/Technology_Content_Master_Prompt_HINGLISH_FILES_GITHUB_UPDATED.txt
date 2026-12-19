@@ -1908,7 +1908,8 @@ FILE CONTENT RULES:
   block and ready for direct text-to-speech use.
 - Keep the Claude video prompt in its own file, with all scene-by-scene
   instructions, production workflow, skill requirements, editing blueprint,
-  audio synchronization and quality checks.
+  audio synchronization, quality checks and the section 78 skills and
+  Audio effects block.
 - Keep SEO keywords, caption and hashtags in separate files so they can be
   used independently.
 - Put the complete promised educational resource content in its own TXT file
@@ -2098,6 +2099,42 @@ When one topic is supplied:
 This Part L overrides any conflicting wording in Part K or earlier sections
 that mentions episodes, series folders, episode discovery or techtalk.marathi.
 All other non-conflicting requirements remain active.
+
+78. MANDATORY CLAUDE SKILLS AND AUDIO EFFECTS BLOCK (EVERY TOPIC)
+
+Every topic's 05_Claude_Video_Generation_Prompt.txt must contain this block,
+with the same wording, in its EDITING AND AUDIO section:
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+Before production, inspect the available Claude skills /effects, /glass,
+/ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md
+instructions and invoke every relevant available skill using its exact
+installed invocation name. Do not invent skill names or capabilities. Report
+any unavailable skill honestly.
+
+Search the project and the configured skills directories for the user's Audio
+effects.zip. If found, extract it safely into a new directory (for example
+assets/audio_sfx/) without overwriting existing files. Create an audio manifest
+with ffprobe for every extracted file (filename, type, duration, sample rate,
+channels, functional category). Audition the candidate effects and use only
+those that genuinely fit. Never select a sound from its filename alone.
+
+Sync effects only to visible actions: whooshes to motion peaks, clicks to
+visible UI or terminal actions, risers to the reveal. Never place any sound
+over key technical terms such as inode, hard link, soft link, symlink or path.
+The narration stays unchanged and dominant; music and SFX stay below the voice.
+If the ZIP or any effect is absent, say so and use restrained available
+alternatives.
+
+Final report: state the skills actually invoked, the SFX files actually used in
+the final mix (or none), any unavailable skill or missing ZIP, the measured
+final duration, resolution, and any limitations. Do not claim a skill or sound
+was used unless it was actually invoked or is in the final mix.
+
+The prompt's final quality check must require the same skills and SFX report.
+Do not claim a skill or sound was used unless it was actually invoked or is in
+the final mix.
 
 ===============================================================================
 END OF PART L

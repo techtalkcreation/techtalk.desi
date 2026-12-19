@@ -45,6 +45,7 @@ EDITING AND AUDIO
 - Use restrained whooshes for major transitions, subtle UI clicks for browser interactions and a light riser for the TLS handshake reveal, only if suitable supplied SFX are available and verified.
 - Narration must remain clear and unchanged. Music and SFX must sit below speech.
 - Do not claim to have used any supplied sound library unless it is present and actually used.
+- Search the project and the configured skills directories for the supplied Audio effects.zip. If found, extract it safely into a new directory, create an ffprobe manifest (filename, type, duration, sample rate, channels, functional category), audition the candidates and use only sounds that genuinely fit. Never select a sound from its filename alone. Sync effects only to visible actions and never place a sound over key technical terms. If the ZIP is absent, say so.
 - Inspect the available /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt skills in Claude Code. Read their actual instructions, invoke only relevant available skills using their exact documented names, and report unavailable skills honestly. Do not invent skill capabilities.
 
 QUALITY CHECKS
@@ -54,4 +55,5 @@ QUALITY CHECKS
 - Ensure narration is synchronized, unchanged and fully audible.
 - Check 9:16 safe areas, typography, pacing, transitions and final duration.
 - Watch the complete rendered Reel before exporting.
+- Final report: state the skills actually invoked, the SFX files actually used in the final mix (or none), any unavailable skill or missing ZIP, final duration, resolution, and any limitations. Do not claim a skill or sound was used unless it was actually invoked or is in the final mix.
 - Export the final MP4 only after quality checks. Do not create a thumbnail unless separately requested.

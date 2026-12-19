@@ -52,11 +52,12 @@ AUDIO / EDITING
 - Music and SFX must never overpower narration.
 
 SKILLS / WORKFLOW
-- Inspect the actual Claude Code skill list and relevant /effects and /volt skills. Invoke only skills that exist, using their exact exposed names. Do not invent skill names or capabilities.
+- Inspect the available /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt skills in Claude Code. Read their actual SKILL.md instructions, invoke every relevant available skill using its exact exposed name, and report unavailable skills honestly. Do not invent skill names or capabilities.
 - Build an editing blueprint with narration beat, scene action, camera treatment, transition, on-screen text and verified SFX choice.
 - Implement the blueprint in the actual editing timeline/code, not just as a storyboard.
-- Inspect the project for the supplied Audio effects.zip and extracted SFX assets; report absence honestly.
+- Search the project and the configured skills directories for the supplied Audio effects.zip and any extracted SFX assets. If found, extract it safely into a new directory, create an ffprobe manifest (filename, type, duration, sample rate, channels, functional category), audition the candidates and use only sounds that genuinely fit. Never select a sound from its filename alone. If absent, report that honestly.
 - Render the complete video, then watch the full output and check synchronization, technical labels, safe areas, legibility, frame pacing and audio mix.
+- Final report: state the skills actually invoked, the SFX files actually used in the final mix (or none), any unavailable skill or missing ZIP, final duration, resolution, and any limitations. Do not claim a skill or sound was used unless it was actually invoked or is in the final mix.
 - Export MP4 only after quality checks. Do not create a thumbnail unless separately requested.
 
 FINAL TECHNICAL CHECK

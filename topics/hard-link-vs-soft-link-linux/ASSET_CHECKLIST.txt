@@ -11,7 +11,7 @@ INSTAGRAM REEL SOURCE CHECKLIST — HARD LINK VS SOFT LINK
 [NOT VERIFIED] Playback, resolution, frame rate, audio sync, and subtitle sync
 
 PRODUCTION GATE
-Do not render or report a completed Reel until the approved voiceover audio is supplied, opened, and decoded successfully. Match the edit to the actual approved audio duration.
+Open and decode the approved voiceover audio before rendering. Match the edit to the actual approved audio duration. Do not report a completed Reel until the export is checked.
 
 SOURCE SAFETY
 This topic is independent. Do not use files from TechTalk Marathi or another topic folder. Do not overwrite existing source files.
