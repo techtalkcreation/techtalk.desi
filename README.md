@@ -1,5 +1,7 @@
 # TechTalk Desi: Progress Checklist
 
+**Tick progress here (clickable): https://github.com/techtalkcreation/techtalk.desi/issues/1**
+
 TechTalk Desi makes short Hinglish tech explainers for Instagram Reels, one topic per folder.
 
 **How to use:** when a topic is fully done, change `[ ]` to `[x]` in the last column by editing this README.
