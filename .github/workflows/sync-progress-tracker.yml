@@ -45,6 +45,7 @@ jobs:
           #     (empty files, .gitkeep and README files do not count);
           #   - a folder that is not in the issue yet gets a new section at the end;
           #   - ticks are never removed, and no line a person wrote is deleted.
+          #     The one exception: the retired "Thumbnail/Cover" checklist line is removed once (RETIRED_LINES).
           # Only the part of the issue between the <!-- auto-start --> and
           # <!-- auto-end --> markers is managed. Text outside the markers is kept.
           # The issue is edited only when its text really changes, so repeated runs
@@ -96,11 +97,13 @@ jobs:
           DESI_ITEMS = [
               ("Script", lambda r: under(r, "scripts") or name_has(r, r"script"), False),
               ("Audio", lambda r: under(r, "audio"), False),
-              ("Thumbnail/Cover", lambda r: under(r, "thumbnails", "cover") or name_has(r, r"thumbnail|cover"), False),
               ("Reel video", lambda r: r.lower().endswith(".mp4"), False),
               ("Metadata", lambda r: under(r, "metadata") or name_has(r, r"seo|caption|hashtag|metadata"), False),
               ("PDF resource", lambda r: r.lower().endswith(".pdf"), True),  # shown only when a PDF exists
           ]
+          # Desi items that were dropped. A checklist line whose text is exactly one of these is removed
+          # from the managed part of the issue (one-time migration). No other line is removed.
+          RETIRED_LINES = {"thumbnail/cover"}
 
 
           def is_real_file(name, size):
@@ -225,7 +228,18 @@ jobs:
               return (0, val, "") if kind == "ep" else (1, 0, val)
 
 
+          def drop_retired(region):
+              out = []
+              for line in region:
+                  m = CHECK_RE.match(line)
+                  if m and m.group(2).lower() in RETIRED_LINES:
+                      continue
+                  out.append(line)
+              return out
+
+
           def update_region(region, units):
+              region = drop_retired(region)
               preamble, sections = [], []
               for line in region:
                   if HEADING_RE.match(line):
