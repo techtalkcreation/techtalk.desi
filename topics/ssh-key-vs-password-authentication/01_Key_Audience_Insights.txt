@@ -1,0 +1,23 @@
+TECHTALK DESI — KEY AUDIENCE INSIGHTS
+Topic: SSH Key vs Password Authentication
+
+Primary audience: Linux beginners, aspiring system administrators, cloud/DevOps learners and junior engineers who connect to Linux servers.
+
+Audience knowledge: Understands SSH at a basic level but may not know how authentication is verified or why key-based login is preferred in production.
+
+Core problem: Learners often use password-based SSH because it is familiar, without understanding the operational and security trade-offs.
+
+Learning promise: Explain both authentication methods, the SSH key pair workflow, practical setup, common mistakes and a sensible production approach.
+
+Key misconceptions to address:
+- SSH keys are not the same as encrypting the entire SSH session; SSH transport encryption and user authentication are related but distinct.
+- The private key must remain secret; the public key is installed on the server.
+- A key without a passphrase can still be stolen and abused if the private key file is exposed.
+- Disabling password authentication before verifying key access can lock an administrator out.
+- SSH keys reduce password-guessing exposure but do not eliminate all SSH risks.
+
+Practical context: A DevOps engineer accessing an AWS EC2 Linux instance, managing multiple servers, and automating deployments.
+
+Retention angle: Open with the familiar password prompt, then reveal how a server can verify possession of a private key without receiving that private key.
+
+CTA direction: Ask viewers to comment whether they still use passwords or have switched to SSH keys.
