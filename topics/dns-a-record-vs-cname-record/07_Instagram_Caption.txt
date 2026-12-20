@@ -1,0 +1,14 @@
+DNS mein A Record aur CNAME Record dono hostname ko destination tak resolve karne mein help karte hain — but dono same nahi hain. 👀
+
+🔹 A Record: Hostname → IPv4 address
+🔹 CNAME: Alias hostname → Canonical hostname
+
+Example:
+app.example.com → 203.0.113.10 (A)
+www.example.com → app.example.com (CNAME)
+
+Remember: CNAME is a DNS alias, not an HTTP redirect.
+
+Save this Reel for your next DNS or cloud configuration. Follow @techtalk.desi for practical Linux, networking, cloud and DevOps concepts.
+
+#TechTalkDesi #DNS #ARecord #CNAME #DNSRecords #Networking #CloudComputing #AWS #Route53 #Cloudflare #DevOps #Linux #ITLearning
