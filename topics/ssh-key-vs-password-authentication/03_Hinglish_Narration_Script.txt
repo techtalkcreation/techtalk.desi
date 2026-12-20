@@ -1,0 +1,19 @@
+Har baar jab aap SSH se server mein login karte ho, kya aap sirf password par depend kar rahe ho, ya prove kar rahe ho ki private key aapke paas hai?
+
+SSH, yaani Secure Shell, remote Linux server ko securely access karne ke liye use hota hai. Ismein authentication ke do common methods hain: password authentication aur public-key authentication.
+
+Password authentication mein client username aur password server ko bhejta hai through the encrypted SSH connection. Server configured authentication rules ke according password verify karta hai. Agar password correct hai, toh login allow hota hai. Lekin weak ya reused passwords brute-force attempts aur credential leaks ka risk badha sakte hain.
+
+Ab samjho SSH key authentication. Ismein do mathematically related keys hoti hain: public key aur private key. Public key server par store hoti hai, usually user ke ~/.ssh/authorized_keys file mein. Private key client machine par rehti hai. Is private key ko kisi ke saath share nahi karna chahiye.
+
+Jab aap connect karte ho, SSH server client ko ek authentication challenge deta hai. Client apni private key se us challenge ke liye valid digital signature create karta hai. Server installed public key se signature verify karta hai. Private key server ko send nahi hoti. Verification successful hone par server login allow kar sakta hai.
+
+Practical example lete hain. Maan lo aap AWS EC2 par Ubuntu server manage kar rahe ho. Aap apne laptop par ssh-keygen se key pair generate karte ho. Public key ko EC2 user account ke authorized_keys mein add karte ho, aur private key ko safely apne laptop par rakhte ho. Phir ssh command se connect karte waqt correct private key specify kar sakte ho.
+
+Password login setup karna simple lagta hai, lekin multiple servers par passwords manage karna difficult ho sakta hai. SSH keys automation, CI/CD deployment aur server administration mein useful hoti hain. Private key par passphrase lagana aur ssh-agent use karna extra protection de sakta hai.
+
+Lekin ek important baat: SSH keys automatically perfect security guarantee nahi karti. Agar private key leak ho gayi, ya server par permissions galat hain, toh risk ho sakta hai. Isliye private key ko secure rakho, access rotate karo, aur authorized_keys ko regularly review karo.
+
+Production server par password authentication disable karne se pehle key-based login ko test karo, ek working session open rakho, aur recovery access confirm karo. Galat configuration aapko server se lock out kar sakti hai.
+
+Toh simple difference ye hai: password authentication mein aap secret password prove karte ho, aur SSH key authentication mein aap private key ke possession ko cryptographically prove karte ho. Aap abhi bhi SSH password use karte ho, ya SSH keys par switch kar chuke ho? Comment karo, aur aise practical Linux aur DevOps explainers ke liye TechTalk Desi ko follow karo.
