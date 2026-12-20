@@ -1,0 +1,12 @@
+TECHTALK DESI — SELECTED HOOKS
+Topic: SSH Key vs Password Authentication
+
+PRIMARY HOOK:
+“Every time you SSH into a server, are you trusting a password… or proving that you own a private key?”
+
+ALTERNATE HOOKS:
+1. “One weak SSH password can put your Linux server at risk. So why do DevOps engineers prefer SSH keys?”
+2. “Password authentication aur SSH key authentication mein actual security difference kya hai?”
+3. “Your server never needs to receive your private SSH key. Then how does it know it’s really you?”
+
+Recommended hook: Primary. It creates curiosity while introducing the key technical distinction without overstating security.
