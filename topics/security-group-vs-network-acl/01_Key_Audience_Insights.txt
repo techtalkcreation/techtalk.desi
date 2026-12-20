@@ -1,0 +1,25 @@
+TECHTALK DESI — KEY AUDIENCE INSIGHTS
+Topic: AWS Security Group vs Network ACL
+Brand: TechTalk Desi | @techtalk.desi
+Audience: Beginners, AWS learners, cloud support / DevOps engineers, interview candidates
+
+LIKELY AUDIENCE PROBLEMS
+- Learners often remember “Security Group is stateful, NACL is stateless” but cannot explain what happens to response traffic.
+- They confuse the attachment scope: Security Groups apply to network interfaces/resources; NACLs apply at subnet boundaries.
+- They may assume a NACL deny rule overrides every Security Group allow rule without understanding that both layers must permit the flow.
+- They struggle to troubleshoot a connection that reaches an EC2 instance but cannot return to the client.
+
+CORE MISCONCEPTION TO CORRECT
+A Security Group and a Network ACL are not two interchangeable firewalls. They protect different boundaries and evaluate traffic differently.
+
+CENTRAL LESSON
+Use Security Groups for fine-grained, stateful resource access. Use NACLs for coarse subnet-level guardrails, including explicit deny rules. A connection must pass the relevant network controls and routing path.
+
+USEFUL PRACTICAL SCENARIO
+An internet client connects to an EC2 web server on TCP 443. The subnet NACL must permit the inbound request and the outbound return traffic (including the applicable ephemeral destination port range). The EC2 network interface's Security Group allows HTTPS; its stateful connection tracking automatically permits response traffic for that allowed connection.
+
+INTERVIEW VALUE
+Be ready to explain stateful vs stateless filtering, rule evaluation, explicit deny, ephemeral ports, and why a route table or another network control can still block a connection.
+
+EDITORIAL NOTE
+These are likely audience insights inferred from the topic, not survey findings or verified audience statistics.
