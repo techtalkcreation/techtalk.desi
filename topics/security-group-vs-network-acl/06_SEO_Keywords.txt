@@ -1,0 +1,1 @@
+AWS Security Group, AWS Network ACL, NACL vs Security Group, Security Group vs NACL, AWS VPC security, stateful vs stateless firewall, AWS inbound rules, AWS outbound rules, subnet security, EC2 network security, NACL rule priority, ephemeral ports AWS, AWS networking interview questions, cloud security basics, DevOps networking, AWS troubleshooting
