@@ -1,0 +1,15 @@
+Website ka naam same ho sakta hai, lekin DNS mein usse destination tak pahunchane ke do alag tareeke hote hain. A Record aur CNAME Record. Dono ka difference samajhna zaroori hai, especially jab aap domain ko cloud server ya website hosting se connect kar rahe ho.
+
+Sabse pehle A Record. A Record kisi hostname ko directly IPv4 address ke saath map karta hai. For example, app.example.com ka A Record 203.0.113.10 ho sakta hai. Jab user app.example.com open karta hai, DNS resolver A Record query karta hai aur usse IPv4 address milta hai. Phir browser us IP address par server se connection establish karta hai. Simple words mein, A Record hostname ka address batata hai.
+
+Ab CNAME Record. CNAME ka full form hai Canonical Name. Ye hostname ko directly IP address nahi deta. Instead, ye ek hostname ko doosre canonical hostname ka alias banata hai. Example ke liye, www.example.com ka CNAME app.example.com ho sakta hai. Jab resolver www.example.com ke liye query karta hai, use CNAME target milta hai. Phir resolver app.example.com ke DNS records resolve karta hai, aur ultimately IP address tak pahunchta hai.
+
+Yahan ek important point: CNAME HTTP redirect nahi hota. Browser ko automatically doosre URL par redirect nahi karta. Ye DNS resolution ke level par alias create karta hai.
+
+Toh real-world mein kaunsa use karein? Suppose aapka application ek cloud server ke IPv4 address par hosted hai. Aap app.example.com ke liye A Record configure kar sakte ho. Lekin agar aap www.example.com ko app.example.com ka alias banana chahte ho, toh CNAME useful hai. Isse target hostname ka address change hone par alias ko alag se IP update karne ki zaroorat nahi padti.
+
+Ek limitation bhi yaad rakho. Zone apex, jaise example.com, par traditional CNAME generally use nahi kar sakte, kyunki wahan SOA aur NS jaise required DNS records bhi present hote hain. Kuch DNS providers ALIAS, ANAME ya CNAME flattening jaise features dete hain, lekin ye provider-specific hote hain.
+
+Quick recap: A Record hostname ko IPv4 address se map karta hai. CNAME ek hostname ko doosre hostname ka alias banata hai. IPv6 ke liye AAAA Record use hota hai.
+
+Aise practical DNS, Linux aur DevOps concepts simple Hinglish mein seekhne ke liye @techtalk.desi ko follow karo!
