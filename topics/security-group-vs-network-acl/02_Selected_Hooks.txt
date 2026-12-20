@@ -1,0 +1,11 @@
+TECHTALK DESI — SELECTED HOOKS
+Topic: Security Group vs Network ACL
+
+SELECTED TEXT HOOK
+ONE ALLOWS THE REPLY. THE OTHER NEEDS A RULE.
+
+SELECTED VERBAL HOOK
+“Your EC2 inbound rule is correct, phir bhi connection fail ho raha hai? Ho sakta hai problem Security Group mein nahi, NACL ke return-traffic rule mein ho.”
+
+CONTENT ANGLE
+Explain the practical stateful-versus-stateless difference through one HTTPS request to an EC2 web server. Avoid turning the Reel into a long list of AWS networking features.
