@@ -1,0 +1,21 @@
+TECHTALK DESI — SELECTED HOOKS
+TOPIC: DNS A Record vs CNAME Record
+
+PRIMARY HOOK
+“Website same hai, destination alag ho sakta hai! DNS mein A Record aur CNAME Record ka actual difference pata hai?”
+
+ALTERNATE HOOK 1
+“www aur root domain ko same server par point karna hai? A Record aur CNAME ka difference samjho.”
+
+ALTERNATE HOOK 2
+“DNS mein ek record IP address store karta hai, aur doosra ek aur domain name. Which one should you use?”
+
+SELECTED ANGLE
+Use the primary hook. It creates curiosity and introduces the key distinction without claiming that both records behave identically.
+
+VISUAL REVEAL
+Show A Record as hostname -> IPv4 address.
+Show CNAME as alias hostname -> canonical hostname -> address lookup.
+
+HOOK DELIVERY
+Keep the first line fast and direct. Reveal the A-versus-name distinction within the opening few seconds.
