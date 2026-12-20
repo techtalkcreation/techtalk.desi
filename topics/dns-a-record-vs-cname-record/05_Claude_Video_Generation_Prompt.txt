@@ -1,0 +1,77 @@
+TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
+TOPIC: DNS A Record vs CNAME Record
+BRAND: TechTalk Desi (@techtalk.desi)
+FORMAT: Vertical 9:16, 1080x1920, H.264 MP4, 30 FPS.
+DURATION: Minimum 120 seconds. Build to the complete approved narration duration; do not shorten narration to fit an edit.
+AUDIO: Use the separately supplied approved narration unchanged as the primary voiceover. If no approved audio is present, do not invent or synthesize a replacement; report the missing source and prepare the project only.
+
+OBJECTIVE
+Create a premium, technically accurate technology documentary explaining DNS A Record versus CNAME Record. Use cinematic 3D environments, clean network diagrams, motion graphics, terminal/browser visuals and readable kinetic typography. The video must teach the DNS resolution flow, not merely show decorative server imagery.
+
+TECHNICAL STORY
+A Record: maps a hostname to an IPv4 address.
+CNAME: maps an alias hostname to a canonical hostname. Resolution then continues using the canonical name's DNS records.
+Example:
+app.example.com A 203.0.113.10
+www.example.com CNAME app.example.com
+203.0.113.10 is reserved for documentation and must be labelled as an illustrative example, never as a real server.
+Explain that CNAME is a DNS alias, not an HTTP redirect. Explain the zone-apex limitation: a traditional CNAME generally cannot coexist with required records such as SOA and NS at the zone apex. Provider-specific ALIAS, ANAME or flattening features may provide alternatives. Briefly distinguish A (IPv4) from AAAA (IPv6).
+
+SCENE-BY-SCENE DIRECTION
+SCENE 1 — THE QUESTION
+Open on a cinematic global network map. A user enters www.example.com. Show two DNS record cards and pose the question: “A Record or CNAME?”
+Use a fast camera push-in and a restrained data pulse.
+
+SCENE 2 — DNS CONTEXT
+Show a browser, recursive resolver and authoritative DNS zone. Animate the query from the client to the resolver and authoritative DNS. Keep labels simple: “Hostname”, “DNS Resolver”, “Authoritative DNS”.
+Explain that DNS provides records used to locate the destination; do not depict DNS as carrying the website page itself.
+
+SCENE 3 — A RECORD
+Display app.example.com -> 203.0.113.10. Animate a single direct mapping from hostname to IPv4 address. Show four octets clearly.
+Label: “A = Hostname to IPv4”.
+Then show the resolver returning the address and the browser initiating a connection to the server. Mark the address as an illustrative documentation IP.
+
+SCENE 4 — CNAME RECORD
+Display www.example.com -> app.example.com. Show the alias pointing to the canonical hostname, followed by a second DNS resolution step that obtains the target's address.
+Label: “CNAME = Hostname to hostname”.
+Make it visually unmistakable that the CNAME record does not directly contain an IP address.
+
+SCENE 5 — NOT AN HTTP REDIRECT
+Keep www.example.com visible in the browser address bar. Animate DNS resolution behind the scenes while the URL remains unchanged. Contrast this with a separate HTTP redirect only as a small labelled comparison. Do not imply the CNAME changes the browser URL.
+
+SCENE 6 — REAL-WORLD CLOUD SCENARIO
+Show a company application hosted behind a cloud endpoint. app.example.com has an A record in the simplified example; www.example.com is a CNAME alias to app.example.com. Explain that a hostname alias can follow the target's DNS changes without editing the alias to a new IP. Do not suggest that every cloud load balancer uses a fixed IP or that all providers require an A record; provider-specific DNS target types vary.
+
+SCENE 7 — ZONE APEX LIMITATION
+Show example.com at the zone apex alongside required SOA and NS records. Explain why a traditional CNAME generally cannot be used there. Show ALIAS/ANAME or CNAME flattening as provider-specific alternatives, not universal DNS record types.
+
+SCENE 8 — RECAP AND CTA
+Use a clean split-screen:
+A Record — hostname -> IPv4 address.
+CNAME — alias hostname -> canonical hostname.
+Add a small AAAA note: IPv6 address.
+End with TechTalk Desi and @techtalk.desi.
+
+VISUAL DESIGN
+Use a minimal premium dark charcoal/deep-navy palette with restrained cyan and warm-white accents. Use realistic server/network objects, crisp 3D labels, subtle depth of field, precise arrows and clean typography. Avoid generic AI-looking stock sequences, excessive neon, clutter, repeated server-room shots, unreadable text and static slides. Maintain vertical mobile-safe composition.
+
+ANIMATION AND ACCURACY
+- Animate DNS query and response directions correctly.
+- Show A as direct IPv4 mapping.
+- Show CNAME as alias-to-name, then target-name resolution.
+- Keep the browser URL unchanged in the CNAME explanation.
+- Never show a CNAME record value as an IP address.
+- Use illustrative example labels wherever documentation IPs appear.
+- Use accurate zone apex terminology.
+
+EDITING AND AUDIO
+Use the approved narration audio unchanged. Align scene changes, labels and transitions to the actual spoken words and waveform. Captions must be accurate Hinglish in Roman script; preserve technical spelling: DNS, A Record, CNAME, Canonical Name, IPv4, IPv6, SOA, NS, ALIAS, ANAME. Music and SFX must remain below narration and must not mask technical terms. Do not add narration that is not in the approved script.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+Before production, inspect the available Claude skills /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md instructions and invoke every relevant available skill using its exact installed invocation name. Do not invent skill names or capabilities. Report any unavailable skill honestly.
+Search the project and the configured skills directories for the user's Audio effects.zip. If found, extract it safely into a new directory (for example assets/audio_sfx/) without overwriting existing files. Create an audio manifest with ffprobe for every extracted file (filename, type, duration, sample rate, channels, functional category). Audition the candidate effects and use only those that genuinely fit. Never select a sound from its filename alone.
+Sync effects only to visible actions: whooshes to motion peaks, clicks to visible UI or terminal actions, risers to the reveal. Never place any sound over key technical terms such as DNS, A Record, CNAME, Canonical Name, hostname or IP address. The narration stays unchanged and dominant; music and SFX stay below the voice. If the ZIP or any effect is absent, say so and use restrained available alternatives.
+Final report: state the skills actually invoked, the SFX files actually used in the final mix (or none), any unavailable skill or missing ZIP, the measured final duration, resolution, and any limitations. Do not claim a skill or sound was used unless it was actually invoked or is in the final mix.
+
+QUALITY CHECKS
+Verify final duration is at least 120 seconds, resolution 1080x1920, frame rate 30 FPS, H.264/AAC playback, complete narration, caption spelling, safe margins, diagram correctness and audio synchronization. Watch/listen to the full export. Correct issues and rerender. Do not claim final video completion unless the MP4 has been rendered and checked.
