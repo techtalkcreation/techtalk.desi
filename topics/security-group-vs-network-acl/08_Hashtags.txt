@@ -1,1 +1,0 @@
-#AWS #AWSSecurityGroup #NetworkACL #NACL #SecurityGroupVsNACL #AWSVPC #AmazonEC2 #AWSNetworking #CloudSecurity #CloudComputing #DevOps #CloudEngineer #AWSInterview #LearnAWS #TechTalkDesi
