@@ -2,6 +2,7 @@ TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
 TOPIC: DNS A Record vs CNAME Record
 BRAND: TechTalk Desi (@techtalk.desi)
 FORMAT: Vertical 9:16, 1080x1920, H.264 MP4, 30 FPS.
+REEL FILE: DNS-A-Record-vs-CNAME-Record-Instagram-Reel.mp4 at the topic root (topics/dns-a-record-vs-cname-record/).
 DURATION: Minimum 120 seconds. Build to the complete approved narration duration; do not shorten narration to fit an edit.
 AUDIO: Use the separately supplied approved narration unchanged as the primary voiceover. If no approved audio is present, do not invent or synthesize a replacement; report the missing source and prepare the project only.
 
