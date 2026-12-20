@@ -1,0 +1,40 @@
+TECHTALK DESI — PRODUCTION AND ASSET NOTES
+Topic folder: topics/security-group-vs-network-acl/
+Repository: techtalkcreation/techtalk.desi
+Branch: main
+Platform: Instagram Reel only
+
+SOURCE AND RESEARCH
+- Mandatory TechTalk Desi master instruction checked from the live main branch.
+- AWS official documentation checked for SG/NACL scope, statefulness, rule types and NACL rule ordering.
+- Core sources:
+  https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html
+  https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html
+- The four Instagram reference Reels could not be opened in this environment. User must upload the four Reel videos or screen recordings before reference-specific editing can be claimed.
+
+CONTENT DECISIONS
+- Selected hook: EC2 inbound rule looks correct, but connection still fails.
+- Selected keyword: NACL.
+- Promised resource: FREE Security Group vs NACL Cheat Sheet.
+- Resource PDF and source TXT are included in this topic package.
+- Estimated narration duration: approximately 85–100 seconds; measure the actual voiceover before editing.
+- No episode number or series folder is used. This is an independent topic.
+
+CLAUDE / PRODUCTION LIMITATIONS
+- This response creates the production prompt and educational files; it does not render a video.
+- Claude skills /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt were not invoked in this environment. Claude Code must inspect their installed SKILL.md files and report actual availability and invocations.
+- No Audio effects.zip was available among the files supplied to this response. Claude must search the project and configured skills directories and report the exact result.
+- The four reference Instagram Reels were inaccessible through the available browser. Do not claim they were watched.
+- No SFX were auditioned or added; no final video render exists.
+- Final MP4 duration, resolution, frame rate and audio sync remain unverified until Claude completes the render.
+
+TECHNICAL GUARDRAILS
+- SG is stateful, attached to network interfaces/resources and allow-only.
+- NACL is stateless, subnet-associated, supports allow/deny, and uses ascending rule numbers with first-match behaviour.
+- NACL inbound and outbound rules must allow the relevant request and response traffic; ephemeral ports vary by client/environment.
+- Do not present SG/NACL rules as a replacement for route-table, host firewall or application checks.
+
+PUBLISHING
+- Keep all deliverables in topics/security-group-vs-network-acl/.
+- Do not touch TechTalk Marathi.
+- Verify every GitHub path after upload and report the resulting commit SHA.
