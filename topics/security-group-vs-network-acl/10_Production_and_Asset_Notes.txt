@@ -16,7 +16,8 @@ CONTENT DECISIONS
 - Selected hook: EC2 inbound rule looks correct, but connection still fails.
 - Selected keyword: NACL.
 - Promised resource: FREE Security Group vs NACL Cheat Sheet.
-- Resource PDF and source TXT are included in this topic package.
+- Resource PDF and source TXT were created and verified locally; the PDF is attached with the chat deliverables.
+- The GitHub connector used in this workflow supports UTF-8 text-file writes, not binary PDF uploads. Therefore the PDF is NOT present in GitHub; it is available in the attached deliverables ZIP and as a separate PDF download.
 - Estimated narration duration: approximately 85–100 seconds; measure the actual voiceover before editing.
 - No episode number or series folder is used. This is an independent topic.
 
@@ -37,4 +38,5 @@ TECHNICAL GUARDRAILS
 PUBLISHING
 - Keep all deliverables in topics/security-group-vs-network-acl/.
 - Do not touch TechTalk Marathi.
-- Verify every GitHub path after upload and report the resulting commit SHA.
+- All 10 topic TXT files were fetched back from GitHub main and verified non-empty.
+- PDF is locally attached but not uploaded to GitHub because the available GitHub text-file action does not support binary PDF content.
