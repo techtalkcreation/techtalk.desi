@@ -1,0 +1,13 @@
+Your EC2 inbound rule is correct, phir bhi website connection fail ho raha hai? The issue might be your Network ACL.
+
+AWS mein Security Group aur Network ACL dono virtual firewalls ki tarah kaam karte hain, but their scope and behaviour are different.
+
+Security Group resource ke network interface par apply hota hai. It is stateful, which means agar inbound HTTPS request port 443 par allow ho gayi, toh us connection ka response automatically allow hota hai. Security Groups mein only allow rules hote hain; explicit deny rule nahi hota.
+
+Network ACL, yaani NACL, subnet level par apply hota hai. Ye stateless hai. Iska matlab inbound aur outbound traffic separately check hota hai. NACL mein Allow aur Deny dono rules hote hain, aur rules lowest number se evaluate hote hain. First matching rule decides the action.
+
+Ab real scenario dekho. A user opens your EC2-hosted website on HTTPS port 443. NACL inbound rule request ko allow karta hai. Security Group bhi port 443 allow karta hai. Lekin response bhejte waqt NACL ko outbound ephemeral port traffic bhi allow karna padega. Agar woh rule missing hai, connection fail ho sakta hai—even when the Security Group looks correct.
+
+So remember: Security Group is your resource-level stateful control, while NACL is your subnet-level stateless guardrail. Dono ek saath defense in depth provide karte hain.
+
+Aise practical AWS explanations ke liye Instagram par Tech Talk dot Desi ko follow karo. FREE Security Group vs NACL cheat sheet chahiye toh comment mein NACL likho. Resource DM mein paane ke liye page follow karna mandatory hai. Video useful laga toh like aur share zaroor karna!
