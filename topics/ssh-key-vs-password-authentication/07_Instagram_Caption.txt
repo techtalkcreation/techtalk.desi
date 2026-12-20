@@ -1,0 +1,16 @@
+Password se SSH login karna easy hai… but production servers par SSH keys itni popular kyun hain? 🔐
+
+Is breakdown mein samjho:
+• Password authentication kaise work karta hai
+• Public key vs private key
+• SSH challenge-signature verification
+• Linux server aur AWS EC2 ka practical example
+• Private key ko secure kaise rakhein
+
+Important: private key kabhi share mat karo — aur password login disable karne se pehle key access test zaroor karo.
+
+Aap password use karte ho ya SSH keys? Comment below.
+
+Follow @techtalk.desi for practical Linux, Cloud & DevOps content.
+
+#SSH #Linux #DevOps #AWS #CyberSecurity #SystemAdministrator #CloudComputing #OpenSSH #LinuxSecurity #TechTalkDesi
