@@ -1,0 +1,15 @@
+#TechTalkDesi
+#DNS
+#ARecord
+#CNAME
+#DNSRecords
+#Networking
+#ComputerNetworks
+#CloudComputing
+#AWS
+#Route53
+#Cloudflare
+#DevOps
+#Linux
+#SystemAdministration
+#ITLearning
