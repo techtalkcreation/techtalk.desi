@@ -1,0 +1,40 @@
+TECHTALK DESI — PRODUCTION AND ASSET NOTES
+TOPIC: DNS A Record vs CNAME Record
+TOPIC FOLDER: topics/dns-a-record-vs-cname-record/
+BRAND: @techtalk.desi
+
+DELIVERABLES PREPARED
+- Audience insights
+- Selected hooks
+- Hinglish narration script
+- Retention analysis
+- Claude video-generation prompt
+- SEO keywords
+- Instagram caption
+- Hashtags
+
+NOT CREATED
+- Free DM resource/PDF: no downloadable resource is promised in the current CTA.
+- Final MP4: video rendering has not been performed in this workflow.
+- Voiceover audio: no approved audio asset was supplied with this topic request.
+
+PRODUCTION REQUIREMENTS
+- Vertical 9:16, 1080x1920, 30 FPS.
+- Minimum 120 seconds per the current master prompt.
+- Use the approved narration audio unchanged when supplied.
+- Use Roman-script Hinglish captions.
+- Verify the complete render before claiming completion.
+
+TECHNICAL REVIEW
+- A record maps a hostname to an IPv4 address.
+- CNAME maps an alias to a canonical hostname; resolution continues using the target's DNS records.
+- CNAME is not an HTTP redirect.
+- Traditional CNAME generally cannot coexist with other data at the zone apex; provider-specific ALIAS/ANAME/flattening features vary.
+- AAAA is the record type for IPv6 addresses.
+- Documentation IP 203.0.113.10 is illustrative only.
+
+SKILLS AND SFX
+Claude skills and Audio effects.zip have not been inspected or used in this deliverables-preparation step. The video prompt instructs the production environment to inspect and report them honestly. Do not claim skill invocation or SFX usage without evidence.
+
+PUBLISHING
+Publish only these applicable text files to techtalkcreation/techtalk.desi, branch main, under this independent topic folder. Do not upload unrelated assets, credentials, temporary files or unrendered binaries.
