@@ -10,7 +10,7 @@ SOURCE AND WORKFLOW
 1. Read all files in this topic folder before production.
 2. Use the narration verbatim. Do not rewrite, shorten, replace or generate another voice.
 3. Verify technical claims against authoritative SSH/OpenSSH documentation where necessary.
-4. Inspect available production tools and skills before rendering. Inspect /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt; read each available SKILL.md and invoke relevant skills by their exact installed names. Do not invent skill names or claim unavailable tools were used.
+4. Inspect available production tools and skills before rendering. Inspect audio-effect-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt; read each available SKILL.md and invoke relevant skills by their exact installed names. Do not invent skill names or claim unavailable tools were used.
 5. Inspect project assets for the user's Audio effects.zip. If present, safely extract to a new directory without overwriting, create an ffprobe manifest, audition candidates and use only suitable sounds. If absent, record that limitation and use restrained available alternatives.
 6. Inspect the four Instagram reference Reels configured for this project. If inaccessible, report that and request supplied video files rather than pretending to have inspected them.
 7. Plan scenes to match the actual narration waveform and spoken words. Render the complete video, not merely a storyboard or sample.
@@ -47,9 +47,10 @@ Use the supplied narration as the primary and unchanged voice track. Sync every 
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
-Before production, inspect the available Claude skills /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md instructions and invoke every relevant available skill using its exact installed invocation name. Do not invent skill names or capabilities. Report any unavailable skill honestly.
+Before production, inspect the available Claude skills audio-effect-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md instructions and invoke every relevant available skill using its exact installed invocation name. Do not invent skill names or capabilities. Report any unavailable skill honestly.
 
 Search the project and the configured skills directories for the user's Audio effects.zip. If found, extract it safely into a new directory (for example assets/audio_sfx/) without overwriting existing files. Create an audio manifest with ffprobe for every extracted file (filename, type, duration, sample rate, channels, functional category). Audition the candidate effects and use only those that genuinely fit. Never select a sound from its filename alone.
+The skill named audio-effect-for-video is mandatory for every video. Invoke it by that exact name and use its sound-effect library and instructions for all sound effects; use Audio effects.zip only as a fallback if the skill provides no library. If the skill is not installed, say so honestly and do not claim it was used. The final report must list audio-effect-for-video among the skills actually invoked.
 
 Sync effects only to visible actions: whooshes to motion peaks, clicks to visible UI or terminal actions, risers to the reveal. Never place any sound over key technical terms such as inode, hard link, soft link, symlink or path. The narration stays unchanged and dominant; music and SFX stay below the voice. If the ZIP or any effect is absent, say so and use restrained available alternatives.
 

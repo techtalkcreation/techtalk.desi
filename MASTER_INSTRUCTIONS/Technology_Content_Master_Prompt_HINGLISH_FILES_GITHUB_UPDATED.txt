@@ -163,7 +163,7 @@ the actual spoken words.
 
 8.  CLAUDE EFFECTS SKILLS
 
-Inspect available /effects skills and use relevant skills when
+Inspect the mandatory audio-effect-for-video skill and the available /effects skills and use relevant skills when
 beneficial.
 
 However, DO NOT depend entirely on predefined effects.
@@ -681,6 +681,7 @@ Before planning or producing every video in Claude Code, inspect the
 installed skills and their SKILL.md instructions for ALL of the
 following skill names:
 
+-   audio-effect-for-video (mandatory for every video)
 -   /effects
 -   /glass
 -   /ledger
@@ -711,7 +712,7 @@ IMPORTANT SKILL-USAGE RULES:
     implementation: assets, 3D scenes, visual effects, motion graphics,
     typography, diagrams, transitions, editing, rendering or production
     workflow, as applicable.
--   Use /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt as
+-   Use audio-effect-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt as
     complementary tools where their documented capabilities fit the
     topic. Do not assume what a skill does from its name; determine that
     from its actual SKILL.md.
@@ -1539,6 +1540,11 @@ I may place a ZIP archive named "Audio effects.zip" inside the installed
 Claude skills directory, the project directory, or another location I
 explicitly provide. This archive is my preferred sound-effects library.
 
+MANDATORY SKILL: Claude must always use the skill named
+audio-effect-for-video (exact name) for sound effects in every video. Its
+library and instructions come first; Audio effects.zip is only a fallback if
+the skill provides no library.
+
 MANDATORY DISCOVERY AND SETUP:
 - Before editing, search the current project and configured Claude skills
   directories for "Audio effects.zip" and for already-extracted audio assets.
@@ -2119,6 +2125,8 @@ assets/audio_sfx/) without overwriting existing files. Create an audio manifest
 with ffprobe for every extracted file (filename, type, duration, sample rate,
 channels, functional category). Audition the candidate effects and use only
 those that genuinely fit. Never select a sound from its filename alone.
+
+The skill named audio-effect-for-video is mandatory for every video. Invoke it by that exact name and use its sound-effect library and instructions for all sound effects; use Audio effects.zip only as a fallback if the skill provides no library. If the skill is not installed, say so honestly and do not claim it was used. The final report must list audio-effect-for-video among the skills actually invoked.
 
 Sync effects only to visible actions: whooshes to motion peaks, clicks to
 visible UI or terminal actions, risers to the reveal. Never place any sound
