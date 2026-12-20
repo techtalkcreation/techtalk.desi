@@ -1,0 +1,33 @@
+TECHTALK DESI — RETENTION ANALYSIS
+Topic: SSH Key vs Password Authentication
+
+Narrative progression:
+1. Curiosity hook: password prompt versus proving private-key possession.
+2. Establish context: SSH is remote secure administration; distinguish authentication methods.
+3. Familiar baseline: explain password login and its operational risks.
+4. Curiosity payoff: explain public/private key pair and challenge-signature verification.
+5. Practical payoff: EC2/Linux setup scenario and where keys help.
+6. Nuance: passphrases, private-key protection, permissions and key rotation.
+7. Safety close: verify key access before disabling password login.
+8. Engagement CTA: ask viewers which method they use.
+
+Retention devices:
+- Open with a close-up terminal password prompt.
+- Reveal public/private key pair as two visually distinct objects.
+- Animate challenge → signature → public-key verification as a clear sequence.
+- Use a concise side-by-side comparison only after both methods are explained.
+- Reintroduce the EC2 scenario to connect theory with real operations.
+
+Avoid:
+- Claiming SSH sends the private key to the server.
+- Claiming public-key authentication makes brute-force or compromise impossible.
+- Suggesting password authentication is always insecure in every configuration.
+- Overloading viewers with cryptographic mathematics.
+- Disabling password login without a lockout warning.
+
+Accuracy checkpoints:
+- SSH transport is encrypted; password authentication occurs within that protected SSH connection.
+- The public key is placed in the target account's authorized_keys file.
+- The client proves possession of the private key by signing data associated with the authentication exchange.
+- The server verifies using the corresponding public key.
+- A passphrase protects the private key at rest; it is not the server account password.
