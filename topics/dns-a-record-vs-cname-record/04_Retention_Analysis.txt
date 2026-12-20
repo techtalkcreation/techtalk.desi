@@ -1,0 +1,29 @@
+RETENTION ANALYSIS — DNS A RECORD VS CNAME RECORD
+
+CORE PROMISE
+Explain the difference between mapping a hostname to an IPv4 address and aliasing one hostname to another.
+
+RETENTION STRUCTURE
+1. Hook: challenge the assumption that both DNS records do the same thing.
+2. A Record reveal: animate hostname directly to an IPv4 address.
+3. CNAME reveal: animate alias hostname to canonical hostname, then resolve the target.
+4. Myth-busting: clearly state that CNAME is not an HTTP redirect.
+5. Real-world use: app.example.com uses A; www.example.com aliases app.example.com with CNAME.
+6. Important limitation: traditional CNAME at the zone apex conflicts with required DNS data.
+7. Recap: address vs hostname, then follow CTA.
+
+VISUAL PATTERN INTERRUPTS
+- Switch from a direct IP route to a two-step alias route.
+- Use a compact DNS resolver flow diagram.
+- Highlight “IPv4 address” and “another hostname” as contrasting labels.
+- Show the browser URL staying the same to reinforce that CNAME is not an HTTP redirect.
+
+TECHNICAL TRUST CHECK
+- Do not label documentation IP 203.0.113.10 as a live server.
+- Do not claim CNAME stores an IP address.
+- Do not imply that a CNAME is a redirect.
+- Mention that the resolver follows the canonical target's DNS records.
+- Qualify zone-apex behavior and provider-specific ALIAS/ANAME/flattening features.
+
+CTA
+Follow @techtalk.desi for practical networking, Linux, cloud and DevOps explainers.
