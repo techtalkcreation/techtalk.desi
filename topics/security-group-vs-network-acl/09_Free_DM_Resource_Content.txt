@@ -1,0 +1,96 @@
+TECHTALK DESI — FREE LEARNING RESOURCE
+AWS SECURITY GROUP VS NETWORK ACL CHEAT SHEET
+Comment keyword: NACL
+Brand: @techtalk.desi
+
+1. QUICK DEFINITIONS
+Security Group (SG): A stateful set of allow rules associated with a resource's network interface. It controls inbound and outbound traffic for the associated network interface.
+Network ACL (NACL): A stateless set of allow/deny rules associated with a subnet. It evaluates inbound and outbound traffic separately.
+
+2. SIDE-BY-SIDE COMPARISON
+- Scope: SG = network interface/resource; NACL = subnet.
+- State: SG = stateful; NACL = stateless.
+- Rules: SG = allow only; NACL = allow and deny.
+- Evaluation: SG = all applicable rules are evaluated together; NACL = ascending rule number, first matching rule wins.
+- Return traffic: SG automatically permits response traffic for an allowed connection; NACL needs matching permission in the opposite direction.
+- Association: Multiple SGs can be associated with a network interface; each subnet is associated with one NACL at a time, and one NACL can be associated with multiple subnets.
+
+3. STATEFUL VS STATELESS
+Stateful means the control tracks an allowed connection. If an inbound HTTPS connection is permitted by the Security Group, its response traffic is automatically permitted by that Security Group's connection tracking.
+Stateless means each direction is evaluated independently. An inbound NACL allow does not automatically permit the outbound response.
+
+4. HTTPS TO EC2 — PRACTICAL FLOW
+Example: A browser connects to an EC2 web server using HTTPS.
+A. The route must exist for the request and response path.
+B. The subnet's inbound NACL must permit the incoming HTTPS request.
+C. The EC2 network interface's Security Group must permit inbound TCP 443 from the intended source.
+D. The application must be listening and host-level controls must permit the traffic.
+E. The Security Group's stateful behavior permits response traffic for that allowed connection.
+F. The subnet's outbound NACL must permit the response traffic to the client's ephemeral destination port.
+If the outbound NACL rule is missing, the connection may fail even though the SG's inbound HTTPS rule is correct.
+Important: Client ephemeral port ranges depend on the client operating system and environment. Configure the range required by your architecture; do not assume one universal range.
+
+5. RULE EVALUATION
+Security Group:
+- Only allow rules are supported.
+- Applicable rules are evaluated together; there is no numbered first-match sequence.
+- If no applicable rule allows the traffic, it is not permitted.
+
+Network ACL:
+- Rules are numbered.
+- AWS evaluates from the lowest rule number upward.
+- The first matching rule is applied; later rules are not evaluated.
+- Both inbound and outbound rules must be considered.
+- Custom NACLs deny traffic by default until rules are added. The default NACL is commonly configured to allow all traffic.
+
+6. WHEN TO USE WHICH
+Use Security Groups for primary, fine-grained resource-level access control, such as allowing an application tier to reach a database tier on a specific port.
+Use NACLs for coarse subnet-level guardrails, including explicit deny rules for selected CIDR ranges and defense in depth.
+They are complementary, not replacements.
+
+7. COMMON INTERVIEW QUESTIONS
+Q1. What is the main difference between a Security Group and a NACL?
+A. A Security Group is stateful and applies at the network-interface/resource level. A NACL is stateless and applies at the subnet level.
+
+Q2. Why is a Security Group called stateful?
+A. It tracks allowed connections, so response traffic for an allowed connection is automatically permitted by the Security Group.
+
+Q3. Why must NACL return traffic be configured?
+A. NACLs are stateless. Inbound and outbound packets are evaluated separately, so the response direction needs its own matching allow rule.
+
+Q4. Can a Security Group deny a specific IP address?
+A. Security Groups support allow rules, not explicit deny rules. A NACL or another suitable network control can implement explicit deny behaviour.
+
+Q5. How are NACL rules evaluated?
+A. In ascending rule-number order. The first matching rule determines the action.
+
+Q6. A web server SG allows HTTPS, but users still cannot connect. What would you check?
+A. Check route tables, subnet NACL inbound and outbound rules (including return ephemeral ports), Security Group source/port, host firewall, application listener, and VPC Flow Logs or Reachability Analyzer where appropriate.
+
+8. TROUBLESHOOTING CHECKLIST
+[ ] Is the route table correct for the intended path?
+[ ] Is the subnet associated with the expected NACL?
+[ ] Does the inbound NACL permit the request?
+[ ] Does the outbound NACL permit the response and applicable ephemeral destination port?
+[ ] Does the EC2 network interface have the expected Security Group?
+[ ] Does the SG allow the correct protocol, port and source?
+[ ] Is the service listening on the expected port?
+[ ] Are host firewall rules correct?
+[ ] Can VPC Flow Logs or Reachability Analyzer narrow down the blocked path?
+
+9. MEMORY TRICK
+Security Group = Stateful + Resource/ENI + Allow only.
+NACL = Stateless + Subnet + Allow/Deny + Numbered rules.
+
+10. IMPORTANT ACCURACY NOTES
+- NACLs do not filter traffic routed within the same subnet.
+- NACLs cannot reference Security Groups as rule sources or destinations.
+- A permitted SG/NACL rule does not guarantee connectivity if routing, gateways, host firewall, DNS, application health or another control blocks the flow.
+- Do not open SSH (TCP 22) to 0.0.0.0/0 unless there is a specific, justified requirement. Restrict administrative access to trusted sources or use managed access solutions.
+- This cheat sheet is a learning aid. Validate exact rules against your VPC architecture and current AWS documentation.
+
+OFFICIAL REFERENCES
+AWS VPC infrastructure security:
+https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html
+AWS Network ACLs:
+https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html
