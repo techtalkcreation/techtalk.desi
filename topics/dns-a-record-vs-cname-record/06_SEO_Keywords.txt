@@ -1,0 +1,32 @@
+SEO KEYWORDS — DNS A RECORD VS CNAME RECORD
+
+Primary:
+DNS A Record vs CNAME Record
+A Record explained
+CNAME Record explained
+DNS records explained
+DNS hostname to IP address
+
+Secondary:
+What is an A record
+What is a CNAME record
+A record vs CNAME
+DNS alias record
+Canonical Name DNS
+DNS resolution explained
+DNS for beginners
+DNS records for DevOps
+Route 53 DNS records
+Cloudflare DNS A record
+Cloudflare CNAME record
+DNS zone apex
+A record vs AAAA record
+
+Search phrases:
+Difference between A Record and CNAME Record
+When to use A Record or CNAME
+How CNAME DNS resolution works
+Is CNAME an HTTP redirect
+Can CNAME be used for root domain
+
+Use naturally in title, caption, on-screen text and description. Avoid keyword stuffing.
