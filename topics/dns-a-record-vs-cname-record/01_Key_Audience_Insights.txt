@@ -1,0 +1,31 @@
+TECHTALK DESI — AUDIENCE INSIGHTS
+TOPIC: DNS A Record vs CNAME Record
+
+PRIMARY AUDIENCE
+Beginners and early-career IT, Linux, networking, cloud and DevOps learners who understand domains and IP addresses but are unsure how DNS records connect names to destinations.
+
+AUDIENCE KNOWLEDGE
+- Knows that DNS translates domain names into information computers can use.
+- May have configured a domain in Route 53, Cloudflare, cPanel or a hosting dashboard.
+- Often confuses an A record with a CNAME because both can make a hostname reach a website.
+
+CORE CONFUSION
+An A record maps a hostname directly to an IPv4 address. A CNAME record makes one hostname an alias of another canonical hostname. A CNAME does not directly contain an IP address.
+
+LEARNING OUTCOME
+By the end, viewers should be able to choose the right record for a root domain, a subdomain, and a service whose destination hostname may change.
+
+PRACTICAL EXAMPLE
+A record: app.example.com -> 203.0.113.10
+CNAME: www.example.com -> app.example.com
+The example IP is documentation-only and not a real production endpoint.
+
+RETENTION ANGLE
+Open with the misconception that both records point to websites, then reveal that they point to different kinds of destinations: an address versus another name.
+
+COMMON MISCONCEPTIONS TO PREVENT
+- CNAME is not an HTTP redirect.
+- DNS resolution of a CNAME ultimately follows the target name to its address records.
+- A CNAME is generally not allowed at a zone apex when other required DNS records must coexist there; provider-specific ALIAS/ANAME or flattening features may offer alternatives.
+- An A record stores an IPv4 address; an AAAA record stores an IPv6 address.
+- A CNAME cannot normally coexist with other data at the same owner name, subject to DNS standards and special provider features.
