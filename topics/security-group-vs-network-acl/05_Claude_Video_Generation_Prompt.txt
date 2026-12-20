@@ -1,0 +1,102 @@
+TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
+TOPIC: AWS SECURITY GROUP VS NETWORK ACL
+BRAND: TechTalk Desi | Instagram: @techtalk.desi
+PLATFORM: Instagram Reel only
+FORMAT: Vertical 9:16, 1080x1920, 30 FPS target
+ESTIMATED DURATION: 85–100 seconds, aligned to the supplied narration audio
+LANGUAGE: Natural Roman-script Hinglish narration supplied separately
+AUDIENCE: AWS beginners through working cloud / DevOps engineers
+
+ROLE
+Act as a premium technology documentary filmmaker, AWS networking educator, 3D motion designer, VFX artist and editor. Create a visually rich, technically accurate vertical Reel using the supplied narration audio as the single source of spoken content. Do not generate, rewrite, replace or modify the narration. Do not create a YouTube or long-form video.
+
+CORE TECHNICAL MESSAGE
+Security Groups and Network ACLs are complementary VPC traffic controls:
+- Security Group: associated with a resource's network interface; stateful; allow rules only; all applicable rules are evaluated together.
+- Network ACL: associated with a subnet; stateless; inbound and outbound evaluated separately; supports allow and deny; rules evaluated in ascending rule-number order and stop at the first match.
+- A restrictive NACL must permit both the inbound request and the required outbound response traffic. For a client HTTPS connection to TCP 443, the return path commonly involves the client's ephemeral port range. Do not hardcode one universal ephemeral range; show it as configurable / environment-dependent and tell viewers to use the range required by their clients and architecture.
+- A flow must also have valid routing and pass every relevant control. Do not imply that SG/NACL permission alone guarantees connectivity.
+- Use AWS terminology accurately: NACL is subnet-associated; Security Groups are associated with network interfaces, not a whole subnet.
+
+SCENE-BY-SCENE VISUAL PLAN
+1. HOOK — FAILED CONNECTION (0–8s, adjust to narration)
+   Show a cinematic AWS-style cloud network, an EC2 web server and an HTTPS request that reaches a boundary but fails to return. On-screen text: “SG inbound rule is correct… so why is it failing?” Use a fast but readable punch-in and a visual return-packet freeze. Do not depict an actual AWS console unless recreated accurately.
+
+2. INTRODUCE THE TWO CONTROLS
+   Reveal two distinct transparent security layers: a resource/network-interface shield labelled “Security Group” and a subnet perimeter labelled “Network ACL”. Use a clean VPC / public subnet / EC2 architecture diagram. Keep the scope distinction unmistakable.
+
+3. SECURITY GROUP — STATEFUL
+   Animate an inbound TCP 443 request passing the Security Group to the EC2 web server. Then animate the response returning through the same SG boundary with a subtle “connection tracked / response allowed” label. Show “ALLOW rules only”. Do not suggest an explicit deny rule exists in Security Groups.
+
+4. NETWORK ACL — STATELESS
+   Pull the camera back to the subnet boundary. Animate inbound and outbound directions as separate checks. Show numbered NACL rules in ascending order; the first matching rule decides allow or deny. Show both “ALLOW” and “DENY” examples. Do not suggest NACLs track the connection.
+
+5. PRACTICAL HTTPS TROUBLESHOOTING
+   Show a client → subnet NACL → EC2 network interface Security Group → web server path. The inbound request targets TCP 443. The response travels back toward the client and must pass the outbound NACL rule for the applicable client ephemeral destination port. Highlight a missing outbound NACL rule as the failure point. Keep the port-range depiction labelled “client ephemeral range — configure for your environment”; do not invent a universal range.
+
+6. TAKEAWAY / COMPARISON
+   Use a concise split-screen:
+   Security Group = resource/ENI | stateful | allow only
+   NACL = subnet | stateless | allow + deny | ordered rules
+   Then show both layers working together as defense in depth.
+
+7. CTA END CARD
+   Display exact handle “@techtalk.desi”.
+   Text: “Comment NACL for the FREE Security Group vs NACL Cheat Sheet”
+   Text: “Follow to receive it in DM”
+   Add a tasteful comment-to-DM animation. Keep the end card readable on a phone and synchronize with the spoken CTA. Do not show any other username.
+
+VISUAL LANGUAGE
+- Premium, photorealistic 3D cloud infrastructure, server hardware, network packets, subnet boundaries and layered security shields.
+- Combine cinematic 3D shots with clean technical diagrams and restrained HUD elements.
+- Use kinetic typography for STATEFUL, STATELESS, ENI, SUBNET, TCP 443 and EPHEMERAL PORTS.
+- Use contrasting visual treatments for connection tracking versus independent packet checks.
+- Maintain high contrast, clean labels, safe margins and legibility at phone size.
+- Avoid generic AI-looking stock sequences, static slides, unnecessary glitch effects and excessive screen text.
+- Do not display real account IDs, credentials or private infrastructure.
+
+TECHNICAL ACCURACY GUARDRAILS
+- Security Groups are stateful and allow-only; do not draw a deny rule inside a Security Group.
+- NACLs are stateless and support allow/deny rules. Rule numbers are evaluated lowest first; the first matching rule is applied.
+- NACLs operate at subnet boundaries and do not filter traffic routed within the same subnet.
+- The default NACL typically allows all traffic; a custom NACL denies traffic by default until rules are added. Avoid implying every NACL starts with identical rules.
+- Return traffic for a restrictive NACL must be explicitly permitted in the opposite direction, including applicable ephemeral ports.
+- Security Group rules can reference other Security Groups where supported; NACL rules use network traffic criteria such as CIDRs and ports, not Security Group references.
+- Route tables, gateways, host firewalls and other controls can also affect reachability. Do not attribute every failed connection to SG/NACL.
+- Never claim that NACLs are always required or that they replace Security Groups.
+
+EDITING AND AUDIO
+Use the supplied narration audio unchanged. Build scene durations from the actual audio waveform and spoken phrases. Narration remains dominant; music and SFX stay below it. Do not place loud effects over technical terms such as stateful, stateless, ephemeral port, Security Group or Network ACL.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+Before production, inspect the available Claude skills /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md instructions and invoke every relevant available skill using its exact installed invocation name. Do not invent skill names or capabilities. Report any unavailable skill honestly.
+
+Search the project and the configured skills directories for the user's Audio effects.zip. If found, extract it safely into a new directory (for example assets/audio_sfx/) without overwriting existing files. Create an audio manifest with ffprobe for every extracted file (filename, type, duration, sample rate, channels, functional category). Audition the candidate effects and use only those that genuinely fit. Never select a sound from its filename alone.
+
+Sync effects only to visible actions: whooshes to motion peaks, clicks to visible UI or terminal actions, risers to the reveal. Never place any sound over key technical terms such as inode, hard link, soft link, symlink or path. The narration stays unchanged and dominant; music and SFX stay below the voice. If the ZIP or any effect is absent, say so and use restrained available alternatives.
+
+Final report: state the skills actually invoked, the SFX files actually used in the final mix (or none), any unavailable skill or missing ZIP, the measured final duration, resolution, and any limitations. Do not claim a skill or sound was used unless it was actually invoked or is in the final mix.
+
+The prompt's final quality check must require the same skills and SFX report. Do not claim a skill or sound was used unless it was actually invoked or is in the final mix.
+
+EDITING BLUEPRINT REQUIREMENT
+Before rendering, create a scene/time-range blueprint containing: narration phrase, visual action, camera/motion treatment, transition, on-screen text, actual SFX filename or “none”, SFX timing/level, music treatment and rationale. Implement the blueprint in the actual timeline/code.
+
+REFERENCE REEL REQUIREMENT
+The four reference Instagram Reels supplied in the project instructions could not be opened in this environment. Do not claim they were inspected or imitate unobserved editing details. Ask the user to upload the four Reel videos or screen recordings before claiming reference-based editing. Until then, use original editing choices and the general visual requirements above.
+
+PRODUCTION WORKFLOW
+1. Read the supplied narration and verify the AWS networking facts.
+2. Inspect all seven named Claude skills and their SKILL.md files; record availability and exact invocation names.
+3. Search for Audio effects.zip and extracted SFX; report what is actually present.
+4. Build the VPC / subnet / ENI / EC2 diagram and the packet-flow animation.
+5. Create scene timing from the actual narration audio.
+6. Implement the editing blueprint and sound design.
+7. Render the complete vertical video.
+8. Check the complete video and audio end-to-end, not only sample frames.
+9. Verify duration, resolution, frame rate, narration sync, text spelling, safe areas, clipping and mobile readability.
+10. Report measured duration, resolution, skills actually invoked, SFX actually used, unavailable assets and remaining limitations.
+
+FINAL OUTPUT
+Return the rendered MP4 only if it was actually produced and verified. Include measured duration, resolution, frame rate, a short production summary and honest limitations. Do not claim that a render, skill invocation, SFX use or reference inspection occurred unless verified.
