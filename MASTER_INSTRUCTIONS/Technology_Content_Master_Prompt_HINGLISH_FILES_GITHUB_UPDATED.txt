@@ -2128,6 +2128,8 @@ those that genuinely fit. Never select a sound from its filename alone.
 
 The skill named audio-effect-for-video is mandatory for every video. Invoke it by that exact name and use its sound-effect library and instructions for all sound effects; use Audio effects.zip only as a fallback if the skill provides no library. If the skill is not installed, say so honestly and do not claim it was used. The final report must list audio-effect-for-video among the skills actually invoked.
 
+VIDEO QUALITY AND FILE SIZE: The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome, so never shrink it or compress it hard to make it smaller. Do not deliver a low-quality or low-bitrate video or simple low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17, slow or medium preset), sharp text and diagrams, smooth motion and polished, detailed animation in every scene. Check the final file with ffprobe, and in the final report state the file size in MB, resolution, frame rate and video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before calling it done.
+
 Sync effects only to visible actions: whooshes to motion peaks, clicks to
 visible UI or terminal actions, risers to the reveal. Never place any sound
 over key technical terms such as inode, hard link, soft link, symlink or path.
