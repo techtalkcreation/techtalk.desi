@@ -116,6 +116,7 @@ jobs:
               ("Script", lambda r: under(r, "scripts") or name_has(r, r"script"), False),
               ("Audio", lambda r: under(r, "audio"), False),
               ("Reel video", lambda r: r.lower().endswith(".mp4"), False),
+              ("Thumbnail", lambda r: under(r, "thumbnails"), False),
               ("Metadata", lambda r: under(r, "metadata") or name_has(r, r"seo|caption|hashtag|metadata"), False),
               ("PDF resource", lambda r: r.lower().endswith(".pdf"), True),  # shown only when a PDF exists
               # Manual uploaded item: no file rule (None), so it is never ticked by the sync.
