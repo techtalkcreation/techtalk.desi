@@ -2,7 +2,7 @@ TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
 TOPIC: LINUX BOOT PROCESS
 DESTINATION: Instagram Reel | Independent topic | @techtalk.desi
 REEL FILE: Linux-Boot-Process-Instagram-Reel.mp4 at the topic root (topics/linux-boot-process/).
-AUDIO: Use the approved narration file topics/linux-boot-process/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 125 seconds). Do not generate a replacement voice.
+AUDIO: Use the approved narration file topics/linux-boot-process/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 122 seconds). Do not generate a replacement voice.
 THUMBNAIL: topics/linux-boot-process/thumbnails/thumbnail-instagram-linux-boot-process-2026-12-22.png (already built; do not regenerate).
 
 ROLE
@@ -18,7 +18,7 @@ Create the complete rendered vertical MP4, not just a storyboard.
 - Aspect ratio: 9:16
 - Resolution: 1080 × 1920
 - Frame rate: 30 FPS
-- Duration: minimum 120 seconds. Build to the complete approved narration (about 125 seconds); do not shorten the narration to fit an edit. The scene timings below are a guide and stretch to the narration.
+- Duration: minimum 120 seconds. Build to the complete approved narration (about 122 seconds); do not shorten the narration to fit an edit. The scene timings below are a guide and stretch to the narration.
 - High-bitrate H.264, visually sharp technical labels and diagrams.
 - Use the supplied narration file as the single source of spoken words. Do not rewrite, replace or generate a second voiceover.
 - Keep narration clear and dominant over music and SFX.
@@ -58,10 +58,10 @@ Cut to a Linux administrator at a terminal. Show these commands exactly, with re
 `systemd-analyze`
 Use small callouts to identify previous-boot logs, failed units and boot-time analysis. Do not fabricate command output or claim these commands solve every boot failure.
 
-Scene 8 — Interview payoff and CTA (94–110s)
+Scene 8 — Interview payoff and CTA (94–122s)
 Show the five-stage chain as a clean vertical diagram:
 Firmware → Bootloader → Kernel + initramfs → Real root + PID 1 → Services / target.
-Use the supplied narration's interview question and CTA. End card must display exactly “@techtalk.desi”, “COMMENT BOOT”, “FREE Linux Boot Process Interview Cheat Sheet” and “FOLLOW TO RECEIVE IT IN DM”. Make the follow condition readable and transparent. Do not show a second keyword or a different resource.
+Use the supplied narration's interview sequence (BIOS/UEFI, Bootloader, Kernel, initramfs, Root Filesystem, systemd) and CTA. End card must display exactly “@techtalk.desi”, “COMMENT BOOT”, “FREE Linux Boot Process Interview Cheat Sheet” and “FOLLOW TO RECEIVE IT IN DM”. Make the follow condition readable and transparent. Do not show a second keyword or a different resource.
 
 VISUAL LANGUAGE
 - Photorealistic server hardware and cinematic macro shots.
