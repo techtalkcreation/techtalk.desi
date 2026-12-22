@@ -1,0 +1,51 @@
+LINUX BOOT PROCESS — PRODUCTION AND ASSET NOTES
+
+Project identity
+- Brand: TechTalk Desi
+- Handle: @techtalk.desi
+- Repository: techtalkcreation/techtalk.desi
+- Branch: main
+- Topic path: topics/linux-boot-process/
+
+Technical scope
+- Common UEFI + GRUB + Linux kernel + initramfs + real root + PID 1/systemd path.
+- Explain alternatives: other firmware modes, bootloaders and init systems exist.
+- Keep the kernel / userspace boundary explicit.
+- Commands in the narration/resource: journalctl -b -1, systemctl --failed, systemd-analyze.
+- Note persistent journal requirement for previous-boot logs.
+
+Narration
+- One continuous Roman-script Hinglish narration.
+- Natural English + Hinglish mix.
+- Single spoken brand mention: “Tech Talk dot Desi”.
+- Selected duration estimate: approximately 90–110 seconds; final voiceover duration must be measured and video aligned to it.
+
+CTA consistency
+- Keyword: BOOT
+- Exact free resource: Linux Boot Process Interview Cheat Sheet (PDF)
+- Follow @techtalk.desi to receive the resource through DM; following is mandatory.
+- Use the same keyword/resource on narration, end-card and caption.
+
+Visual assets to create
+- Photorealistic server rack / motherboard / firmware close-up.
+- UEFI boot entry and EFI System Partition diagram.
+- GRUB menu and kernel + initramfs memory-load visualization.
+- Temporary initramfs environment and root filesystem handoff.
+- Kernel subsystem visualization.
+- PID 1 / systemd service dependency diagram.
+- Terminal command shots with exact spelling.
+- Final boot chain diagram and CTA end-card.
+
+Claude skill and reference checks
+- Prompt requires inspection of /effects, /glass, /ledger, /pop, /sketch, /terminal, /volt and audio-effects-for-video. Actual availability and invocation must be verified in Claude; do not claim use in this planning package.
+- Prompt requires checking Audio effects.zip and reporting exact availability. No archive was inspected as part of this content preparation.
+- Prompt requires attempting to inspect the four reference Instagram Reels. Their actual footage was not inspected as part of this content preparation.
+
+Not produced in this task
+- Final MP4 video, narration audio, thumbnail, extracted SFX manifest and rendered scene assets. These require execution in the video-production environment.
+- Do not report a finished video or skill usage until those actions are actually completed.
+
+Validation
+- All topic text deliverables should be non-empty and readable.
+- Resource PDF must match BOOT keyword and exact promised resource title.
+- Check GitHub paths after publishing.

@@ -1,0 +1,27 @@
+LINUX BOOT PROCESS — RETENTION ANALYSIS
+
+Chosen structure:
+Hook → sequential handoffs → operational consequence → interview payoff → CTA.
+
+Opening curiosity
+The hook establishes that pressing the power button does not immediately start Linux and opens the question of what happens in between.
+
+Progression
+1. Firmware: hardware initialization and boot-device selection.
+2. GRUB: selects and loads the kernel plus initramfs.
+3. Kernel + initramfs: initializes core subsystems and prepares the real root filesystem.
+4. PID 1 / systemd: starts userspace services and reaches the configured target.
+
+Middle retention moment
+The key transition is from kernel space to the first userspace process. This is where the viewer sees that loading the kernel is not the same as completing the boot.
+
+Practical payoff
+A realistic server boot failure scenario introduces journalctl, systemctl and systemd-analyze.
+
+Interview payoff
+A concise interviewer-style question reinforces the correct order and encourages an explanation of each handoff rather than rote memorization.
+
+CTA
+One keyword: BOOT.
+One resource: FREE Linux Boot Process Interview Cheat Sheet (PDF).
+The follow requirement is stated as mandatory to receive the resource through DM.

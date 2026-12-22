@@ -1,0 +1,8 @@
+Power button press karne ke baad login screen tak Linux ke andar kya hota hai? ⚙️
+
+Firmware, GRUB, kernel, initramfs aur systemd — each stage has a specific job. Understanding this boot sequence also helps when a Linux server gets stuck during startup.
+
+💬 Comment **BOOT** to request the FREE Linux Boot Process Interview Cheat Sheet PDF.
+Follow **@techtalk.desi** to receive the resource through DM after commenting. Following is mandatory for the DM resource.
+
+Save this Reel for your Linux interview revision, and share it with a friend learning Linux!

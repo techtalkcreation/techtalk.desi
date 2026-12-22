@@ -1,0 +1,127 @@
+TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
+TOPIC: LINUX BOOT PROCESS
+DESTINATION: Instagram Reel | Independent topic | @techtalk.desi
+
+ROLE
+Act as a senior Linux systems engineer, technical documentary filmmaker, 3D motion-graphics artist, VFX supervisor and professional vertical-video editor. Create a technically accurate, cinematic explainer that is understandable to beginners and still useful to Linux, Cloud and DevOps professionals.
+
+CORE STORY
+Show one Linux server powering on and trace the complete common boot path:
+UEFI firmware → boot entry / GRUB → Linux kernel + initramfs → real root filesystem → PID 1 (commonly systemd) → configured system target → login prompt.
+Make every handoff visually explicit. Do not imply that every Linux distribution uses GRUB or systemd; identify this as a common configuration.
+
+DELIVERABLE
+Create the complete rendered vertical MP4, not just a storyboard.
+- Aspect ratio: 9:16
+- Resolution: 1080 × 1920
+- Frame rate: 30 FPS
+- Duration: choose the shortest length that explains the topic accurately; target approximately 90–110 seconds and align the render to the final narration.
+- High-bitrate H.264, visually sharp technical labels and diagrams.
+- Use the supplied narration file as the single source of spoken words. Do not rewrite, replace or generate a second voiceover.
+- Keep narration clear and dominant over music and SFX.
+
+TECHNICAL EXPLANATION — REQUIRED
+1. Firmware (BIOS/UEFI): power-on initialization, essential hardware checks and boot-device/boot-entry selection. Explain UEFI launching an EFI bootloader from the EFI System Partition in the common UEFI path.
+2. Bootloader (GRUB as a common example): presents boot entries and loads the selected kernel and initramfs into memory. Do not equate GRUB with firmware.
+3. Initramfs: explain it as a temporary early userspace environment containing required drivers and tools to locate and prepare the actual root filesystem. Avoid calling it the permanent root filesystem.
+4. Kernel: initializes core facilities such as memory management and scheduling, brings up drivers and devices, and prepares the transition to the real root filesystem.
+5. Root switch and PID 1: after the real root filesystem is available, the kernel starts the first userspace process. On many mainstream distributions this is systemd (PID 1), but other init systems exist.
+6. Userspace and target: systemd starts configured services and dependencies and moves toward the configured target, commonly a multi-user or graphical login environment.
+7. Troubleshooting: demonstrate `journalctl -b -1`, `systemctl --failed`, and `systemd-analyze`. Explain briefly what each helps investigate; note that `journalctl -b -1` requires previous-boot journal data to be available.
+
+SCENE-BY-SCENE VISUAL BLUEPRINT
+Scene 1 — Hook (0–7s)
+A dark, photorealistic server room. A server power LED illuminates; camera pushes into the chassis. A glowing timeline appears: POWER ON → LOGIN. Text hook: “POWER ON → LOGIN SCREEN: WHAT HAPPENS IN BETWEEN?” Use a sharp visual reveal, not a generic title slideshow.
+
+Scene 2 — Firmware (7–18s)
+Macro 3D motherboard and firmware initialization. Hardware components light up in sequence; a UEFI boot-selection path points toward the EFI System Partition. Label “FIRMWARE ≠ BOOTLOADER”.
+
+Scene 3 — GRUB (18–30s)
+Show a realistic GRUB boot menu as a clean, legible interface. The selected entry sends two clearly labeled payloads—“Linux Kernel” and “initramfs”—into memory. Use an exploded memory visualization.
+
+Scene 4 — Initramfs and kernel (30–49s)
+Depict initramfs as a temporary toolkit environment with storage and filesystem drivers. Transition into a kernel visualization: CPU scheduling, memory management and device-driver initialization. Keep labels accurate and restrained.
+
+Scene 5 — Real root and PID 1 (49–65s)
+Animate the root filesystem becoming available, then show the first userspace process with a clear “PID 1” label. Introduce systemd as a common init system, not a universal requirement. Animate service dependencies branching outward.
+
+Scene 6 — Target / login (65–77s)
+Services become ready; filesystems and networking appear only as configured. Resolve into a multi-user text login or graphical login. Make the boot chain visually complete.
+
+Scene 7 — Production troubleshooting (77–94s)
+Cut to a Linux administrator at a terminal. Show these commands exactly, with readable monospace typography:
+`journalctl -b -1`
+`systemctl --failed`
+`systemd-analyze`
+Use small callouts to identify previous-boot logs, failed units and boot-time analysis. Do not fabricate command output or claim these commands solve every boot failure.
+
+Scene 8 — Interview payoff and CTA (94–110s)
+Show the five-stage chain as a clean vertical diagram:
+Firmware → Bootloader → Kernel + initramfs → Real root + PID 1 → Services / target.
+Use the supplied narration's interview question and CTA. End card must display exactly “@techtalk.desi”, “COMMENT BOOT”, “FREE Linux Boot Process Interview Cheat Sheet” and “FOLLOW TO RECEIVE IT IN DM”. Make the follow condition readable and transparent. Do not show a second keyword or a different resource.
+
+VISUAL LANGUAGE
+- Photorealistic server hardware and cinematic macro shots.
+- 3D exploded views for firmware, memory, kernel and filesystem handoffs.
+- Animated architecture diagrams and technically correct arrows.
+- Kinetic typography for component names, commands and PID 1.
+- HUD elements only when they clarify a system state.
+- Balanced transitions between documentary footage, 3D environments and terminal UI.
+- Consistent contrast, legibility and restrained glow. Avoid generic AI-looking stock sequences, static slides, excessive glitch effects or repetitive scenes.
+- Keep on-screen text short and spell every command and component correctly.
+
+AUDIO AND EDITING
+Use the supplied narration unchanged. Synchronize each visual transition with the actual spoken explanation. Add subtle cinematic music below the voice. Use clicks only for visible UI/terminal actions, typing only when keystrokes are visible, and whooshes only on actual motion peaks. Never cover words such as initramfs, kernel, systemd or PID 1 with loud effects.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+Before production, inspect the available Claude skills /effects, /glass,
+/ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md
+instructions and invoke every relevant available skill using its exact
+installed invocation name. Do not invent skill names or capabilities. Report
+any unavailable skill honestly.
+
+Search the project and the configured skills directories for the user's Audio
+effects.zip. If found, extract it safely into a new directory (for example
+assets/audio_sfx/) without overwriting existing files. Create an audio manifest
+with ffprobe for every extracted file (filename, type, duration, sample rate,
+channels, functional category). Audition the candidate effects and use only
+those that genuinely fit. Never select a sound from its filename alone.
+
+The skill named audio-effects-for-video is mandatory for every video. Invoke it by
+that exact name and use its sound-effect library and instructions for all sound effects;
+use Audio effects.zip only as a fallback if the skill provides no library. If the
+skill is not installed, say so honestly and do not claim it was used. The final report
+must list audio-effects-for-video among the skills actually invoked.
+
+VIDEO QUALITY AND FILE SIZE: The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome, so never shrink it or compress it hard to make it smaller. Do not deliver a low-quality or low-bitrate video or simple low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17, slow or medium preset), sharp text and diagrams, smooth motion and polished, detailed animation in every scene. Check the final file with ffprobe, and in the final report state the file size in MB, resolution, frame rate and video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before calling it done.
+
+Sync effects only to visible actions: whooshes to motion peaks, clicks to
+visible UI or terminal actions, risers to the reveal. Never place any sound
+over key technical terms such as inode, hard link, soft link, symlink or path.
+The narration stays unchanged and dominant; music and SFX stay below the voice.
+If the ZIP or any effect is absent, say so and use restrained available
+alternatives.
+
+Final report: state the skills actually invoked, the SFX files actually used in
+the final mix (or none), any unavailable skill or missing ZIP, the measured
+final duration, resolution, and any limitations. Do not claim a skill or sound
+was used unless it was actually invoked or is in the final mix.
+
+REFERENCE REEL CHECK
+Attempt to open and inspect each of the four Instagram reference URLs from the master instructions before applying their editing style. If Instagram blocks access or the actual videos cannot be played, report that they could not be inspected and request uploaded video files/screen recordings for a later reference-specific pass. Do not pretend to have watched them or infer exact edits from URLs alone. Do not reuse their footage, music, logos or watermarks.
+
+PRODUCTION WORKFLOW
+1. Read the final narration and verify all technical claims.
+2. Inspect the installed skills and their actual SKILL.md instructions.
+3. Inspect the project for Audio effects.zip and existing extracted audio assets.
+4. Attempt reference Reel inspection and record access limitations.
+5. Build a scene timing and editing blueprint aligned to narration.
+6. Create original 3D assets, diagrams and terminal visuals.
+7. Invoke and apply the relevant available skills.
+8. Render the complete video with narration, music and SFX.
+9. Check spelling, visual continuity, command accuracy, audio balance, duration, resolution, frame rate and bitrate with available tools.
+10. Fix issues and export the final MP4.
+
+FINAL REPORT
+Report the rendered file path, measured duration, resolution, frame rate, bitrate and size. List skills actually invoked, SFX actually used, missing ZIP/reference/skill limitations and any unresolved production issue. Never claim an unperformed step.

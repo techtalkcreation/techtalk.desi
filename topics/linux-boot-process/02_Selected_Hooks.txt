@@ -1,0 +1,10 @@
+LINUX BOOT PROCESS — SELECTED HOOKS
+
+Selected text hook:
+POWER ON → LOGIN SCREEN: WHAT HAPPENS IN BETWEEN?
+
+Selected verbal hook:
+“When you press the power button, Linux doesn't start instantly. There is a whole chain of components working behind the scenes—and one wrong step can stop the server from booting.”
+
+Content angle:
+Follow one Linux server through the complete boot sequence, showing each handoff and the practical role of every stage.

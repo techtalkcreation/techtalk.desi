@@ -1,0 +1,26 @@
+LINUX BOOT PROCESS — KEY AUDIENCE INSIGHTS
+
+Likely audience
+- Linux beginners, system administrators, cloud/DevOps learners and candidates preparing for Linux interviews.
+
+Strongest audience problem
+- Many learners can run Linux commands but cannot explain what happens between pressing the power button and reaching the login prompt.
+
+Likely questions and misconceptions
+- Is BIOS/UEFI the same as GRUB?
+- What is the difference between the bootloader and the Linux kernel?
+- Does systemd start before or after the kernel?
+- What are initramfs and the root filesystem?
+- What should an administrator inspect if a server hangs during boot?
+
+Central lesson
+Linux boot is a sequence of handoffs: firmware initializes hardware and selects a boot entry; the bootloader loads the kernel and initramfs; the kernel initializes the system and mounts the real root filesystem; PID 1 (commonly systemd) starts userspace services and reaches the configured target.
+
+Practical value
+Viewers should be able to describe the stages in order, identify the role of each component and know a few commands for investigating boot issues.
+
+Accuracy guardrails
+- Describe the common UEFI + GRUB + initramfs + systemd path, while noting that distributions and boot configurations differ.
+- Do not imply every Linux system uses GRUB or systemd.
+- Distinguish firmware from the bootloader and kernel from userspace.
+- Explain that initramfs is a temporary early userspace environment, not the normal root filesystem.
