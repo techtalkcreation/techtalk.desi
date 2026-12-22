@@ -1,6 +1,9 @@
 TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
 TOPIC: LINUX BOOT PROCESS
 DESTINATION: Instagram Reel | Independent topic | @techtalk.desi
+REEL FILE: Linux-Boot-Process-Instagram-Reel.mp4 at the topic root (topics/linux-boot-process/).
+AUDIO: Use the approved narration file topics/linux-boot-process/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 125 seconds). Do not generate a replacement voice.
+THUMBNAIL: topics/linux-boot-process/thumbnails/thumbnail-instagram-linux-boot-process-2026-12-22.png (already built; do not regenerate).
 
 ROLE
 Act as a senior Linux systems engineer, technical documentary filmmaker, 3D motion-graphics artist, VFX supervisor and professional vertical-video editor. Create a technically accurate, cinematic explainer that is understandable to beginners and still useful to Linux, Cloud and DevOps professionals.
@@ -15,7 +18,7 @@ Create the complete rendered vertical MP4, not just a storyboard.
 - Aspect ratio: 9:16
 - Resolution: 1080 × 1920
 - Frame rate: 30 FPS
-- Duration: choose the shortest length that explains the topic accurately; target approximately 90–110 seconds and align the render to the final narration.
+- Duration: minimum 120 seconds. Build to the complete approved narration (about 125 seconds); do not shorten the narration to fit an edit. The scene timings below are a guide and stretch to the narration.
 - High-bitrate H.264, visually sharp technical labels and diagrams.
 - Use the supplied narration file as the single source of spoken words. Do not rewrite, replace or generate a second voiceover.
 - Keep narration clear and dominant over music and SFX.
@@ -75,8 +78,8 @@ Use the supplied narration unchanged. Synchronize each visual transition with th
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
-Before production, inspect the available Claude skills /effects, /glass,
-/ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md
+Before production, inspect the available Claude skills audio-effects-for-video,
+/effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md
 instructions and invoke every relevant available skill using its exact
 installed invocation name. Do not invent skill names or capabilities. Report
 any unavailable skill honestly.
