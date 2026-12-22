@@ -1,15 +1,33 @@
-When you press the power button, Linux doesn't start instantly. There is a whole chain of components working behind the scenes—and one wrong step can stop the server from booting.
+Jab bhi hum apna Linux system start karte hain, toh kya aapne kabhi socha hai ki power button press karne se lekar login screen aane tak background mein kya hota hai?
 
-First comes BIOS or UEFI firmware. It initializes essential hardware, performs its startup checks and selects a bootable device. On a modern UEFI system, it can launch a bootloader from the EFI System Partition.
+Chalo, simple language mein samajhte hain.
 
-Next comes GRUB, a commonly used Linux bootloader. It shows the available operating systems or kernel entries, then loads the selected Linux kernel and the initramfs into memory. The initramfs is a temporary early userspace environment. It contains the tools and drivers needed to locate and prepare the real root filesystem.
+Sabse pehle aata hai BIOS ya UEFI. Ye system ke hardware ko initialize karta hai aur check karta hai ki boot karne ke liye kaunsi device available hai.
 
-Now the Linux kernel takes control. It initializes CPU scheduling, memory management and device drivers, detects hardware, and prepares the system to switch to its actual root filesystem. Once that root filesystem is ready, the kernel starts the first userspace process.
+Uske baad aata hai GRUB, yaani Grand Unified Bootloader. Ye ek bootloader hai jo Linux ke available kernel options dikhata hai aur selected Linux Kernel ko memory mein load karta hai.
 
-On many distributions, that process is systemd, running as PID 1. It starts services and dependencies, mounts filesystems, brings up networking when configured, and moves the machine toward its configured target—often a graphical login or a multi-user text login.
+Lekin sirf Kernel load karne se system start nahi hota.
 
-Socho, a production server reboot hota hai but login prompt tak nahi pahunchta. An administrator can inspect the previous boot with `journalctl -b -1`, check failed units with `systemctl --failed`, and review boot timing using `systemd-analyze`.
+Yahan par kaam aata hai initramfs. Iske andar required drivers aur tools hote hain, jo actual root filesystem ko locate aur prepare karne mein help karte hain.
 
-Agar interviewer pooche, “What are the main stages of the Linux boot process?”, explain the handoff: firmware, bootloader, kernel, initramfs and PID 1 starting userspace. That's much stronger than simply memorizing names.
+Ab control aata hai Linux Kernel ke paas. Kernel memory management, CPU scheduling, device drivers aur hardware initialization jaise important tasks handle karta hai.
 
-Aise hi practical Linux aur DevOps content ke liye Tech Talk dot Desi ko follow karo. FREE Linux Boot Process Interview Cheat Sheet chahiye toh comment mein BOOT likho. DM resource paane ke liye page follow karna mandatory hai. Video useful laga ho toh like aur share zaroor karna!
+Jab actual root filesystem ready ho jaata hai, tab Kernel first userspace process start karta hai, jiska PID hota hai 1.
+
+Modern Linux distributions mein generally ye process systemd hota hai.
+
+Systemd required services start karta hai, filesystems mount karta hai, dependencies manage karta hai aur system ko login screen ya command-line login tak pahunchata hai.
+
+Ab ek practical scenario samjho.
+
+Maan lo aapka production Linux server reboot hone ke baad login screen tak nahi pahunch raha.
+
+Toh administrator ke taur par aap `journalctl -b -1` se previous boot ke logs check kar sakte ho, `systemctl --failed` se failed services identify kar sakte ho aur `systemd-analyze` se boot timing analyze kar sakte ho.
+
+Aur agar interviewer aapse Linux Boot Process explain karne ko kahe, toh sequence yaad rakho: BIOS/UEFI, Bootloader, Kernel, initramfs, Root Filesystem aur systemd.
+
+Aise hi practical Linux aur DevOps concepts seekhne ke liye Instagram par Tech Talk dot Desi ko follow karo.
+
+FREE Linux Boot Process Interview Cheat Sheet chahiye toh comment mein BOOT likho. DM mein resource paane ke liye page follow karna mandatory hai.
+
+Video useful laga toh like aur share zaroor karna!
