@@ -1,0 +1,17 @@
+Your code is ready on your laptop. But how does it reach production safely? 🚀
+
+That's where CI/CD comes in.
+
+CI automatically builds and validates frequent code changes. CD takes those validated changes toward release:
+🔹 Continuous Delivery — production-ready, often with a manual approval gate.
+🔹 Continuous Deployment — automatic production release after configured checks.
+
+From GitHub → Jenkins/GitHub Actions → Tests → Docker → Amazon ECR → ECS Fargate.
+
+One pipeline. Repeatable steps. Faster feedback. Better release control.
+
+Remember: a green pipeline means configured checks passed—not that bugs are impossible.
+
+Follow @techtalk.desi for practical DevOps and Cloud concepts.
+
+#CI_CD #DevOps #GitHubActions #Jenkins #Docker #AWS
