@@ -1,0 +1,17 @@
+TECHTALK DESI — CI/CD
+SELECTED HOOKS
+
+PRIMARY HOOK
+"Imagine fixing one line of code… and within minutes, that change is tested, packaged, and safely running on a live server. No manual copy-paste. That's CI/CD."
+
+ALTERNATE HOOK 1
+"Developers push code every day. But how does that code travel from GitHub to a production server without someone manually doing every step?"
+
+ALTERNATE HOOK 2
+"Your code passed on your laptop. But will it build, test, and run correctly in production? CI/CD is built to catch that gap."
+
+CHOSEN ANGLE
+Follow one small code change from a Git push to an AWS production deployment. Explain each automated stage and show where a human approval can still be required.
+
+CTA
+"Follow TechTalk Desi for practical DevOps concepts explained with real-world workflows."
