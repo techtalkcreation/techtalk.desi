@@ -1,5 +1,9 @@
 TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
 TOPIC: CI/CD — CONTINUOUS INTEGRATION AND CONTINUOUS DELIVERY / DEPLOYMENT
+DESTINATION: Instagram Reel | Independent topic | @techtalk.desi
+REEL FILE: CI-CD-Instagram-Reel.mp4 at the topic root (topics/ci-cd/).
+AUDIO: Use the approved narration file topics/ci-cd/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 149 seconds). Do not generate a replacement voice.
+THUMBNAIL: topics/ci-cd/thumbnails/thumbnail-instagram-ci-cd-2026-12-23.png (already built; do not regenerate).
 
 ROLE
 Act as a premium technology-documentary filmmaker, DevOps educator, 3D motion designer, VFX artist and professional Hinglish video editor. Create a technically accurate vertical documentary that explains how one code change travels from a Git commit to a production application.
@@ -7,7 +11,7 @@ Act as a premium technology-documentary filmmaker, DevOps educator, 3D motion de
 DELIVERABLE
 Create the complete Instagram Reel video, not merely a storyboard or sample.
 - Format: vertical 9:16, 1080x1920.
-- Target duration: approximately 2 minutes 10 seconds; never below 120 seconds.
+- Target duration: minimum 149 seconds. Build to the complete approved narration (about 149 seconds); do not shorten the narration to fit an edit. The scene timings below are a guide and stretch to the narration.
 - Export: high-quality H.264 MP4, sharp text and diagrams, smooth motion.
 - Use the separately supplied narration audio as the only voiceover. Do not generate, replace, rewrite or alter the narration.
 - Keep the narration dominant. Music and effects must sit below it.
@@ -56,10 +60,10 @@ Use a cinematic technical architecture journey:
 GitHub repository → Actions/Jenkins runner → test suite → Docker build → vulnerability scan → Amazon ECR → AWS ECS Fargate.
 Show an image artifact as a sealed, versioned package. Display a sample tag such as app:git-<short-sha>; explain visually that production should use a traceable immutable image identifier, not a floating latest tag. Show ECR as registry storage, not the runtime. Show ECS Fargate as the runtime that runs tasks/containers. Use clean, accurate arrows and labels.
 
-Scene 6 — Reliability and tools (100–115s)
+Scene 6 — Reliability and tools (100–119s)
 Briefly compare Jenkins and GitHub Actions as alternative automation platforms, not sequential pipeline stages. Show secrets in a secure vault icon (never reveal actual secret values), environment approval, health checks, logs and a previous known-good deployment ready for rollback.
 
-Scene 7 — Conclusion (115–130s)
+Scene 7 — Conclusion (119–149s)
 Return to the original commit and show its verified path to the running application. End with a clean definition of CI/CD and TechTalk Desi CTA. No fake metrics or invented company claims.
 
 VISUAL LANGUAGE
@@ -73,7 +77,7 @@ Synchronize every visual transition to the supplied narration. Use cinematic bac
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
-Before production, inspect the available Claude skills /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md instructions and invoke every relevant available skill using its exact installed invocation name. Do not invent skill names or capabilities. Report any unavailable skill honestly.
+Before production, inspect the available Claude skills audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md instructions and invoke every relevant available skill using its exact installed invocation name. Do not invent skill names or capabilities. Report any unavailable skill honestly.
 
 Search the project and the configured skills directories for the user's Audio effects.zip. If found, extract it safely into a new directory (for example assets/audio_sfx/) without overwriting existing files. Create an audio manifest with ffprobe for every extracted file (filename, type, duration, sample rate, channels, functional category). Audition the candidate effects and use only those that genuinely fit. Never select a sound from its filename alone.
 
