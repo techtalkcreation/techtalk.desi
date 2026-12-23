@@ -1,0 +1,101 @@
+TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
+TOPIC: CI/CD — CONTINUOUS INTEGRATION AND CONTINUOUS DELIVERY / DEPLOYMENT
+
+ROLE
+Act as a premium technology-documentary filmmaker, DevOps educator, 3D motion designer, VFX artist and professional Hinglish video editor. Create a technically accurate vertical documentary that explains how one code change travels from a Git commit to a production application.
+
+DELIVERABLE
+Create the complete Instagram Reel video, not merely a storyboard or sample.
+- Format: vertical 9:16, 1080x1920.
+- Target duration: approximately 2 minutes 10 seconds; never below 120 seconds.
+- Export: high-quality H.264 MP4, sharp text and diagrams, smooth motion.
+- Use the separately supplied narration audio as the only voiceover. Do not generate, replace, rewrite or alter the narration.
+- Keep the narration dominant. Music and effects must sit below it.
+- Maintain a consistent premium TechTalk Desi visual identity. Do not use TechTalk Marathi branding.
+
+SOURCE MATERIAL
+Read 03_Hinglish_Narration_Script.txt completely and use its actual supplied narration audio. Read the other topic files for the approved hook, technical scope, retention sequence and accuracy constraints. Narration is the source of truth for spoken content. Do not add visual claims that contradict it.
+
+TECHNICAL STORY
+Use one consistent fictional Node.js web application as the example:
+1. Developer creates a feature branch and pushes a commit / opens a pull request in GitHub.
+2. A GitHub Actions workflow or Jenkins job is triggered by the repository event.
+3. A runner/agent checks out the source and executes configured steps.
+4. Dependencies are installed; linting, unit tests and build checks run.
+5. A failed check marks the run as failed and blocks later dependent jobs.
+6. After successful checks, a Docker image is built and tagged with an immutable identifier such as a commit SHA.
+7. A container/image scan checks for known vulnerabilities and policy violations.
+8. The image is pushed to Amazon ECR.
+9. A deployment job updates an AWS ECS Fargate service using the approved image.
+10. Staging validation, production approval (for continuous delivery), health checks and monitoring complete the release.
+
+Explain distinctions accurately:
+- Continuous Integration: frequent integration into a shared codebase with automated build and validation.
+- Continuous Delivery: changes remain deployable/release-ready; a human approval may gate production.
+- Continuous Deployment: qualifying changes automatically proceed to production after configured checks.
+- CI/CD is a practice and pipeline approach, not a single product.
+- Jenkins is an automation server that can be self-hosted and extended with plugins; GitHub Actions is integrated with GitHub workflows and uses hosted or self-hosted runners.
+- A green pipeline means configured jobs passed, not that the application is guaranteed defect-free.
+- Rollback is a planned release operation; it requires a known-good version and consideration of database/schema compatibility.
+
+SCENE-BY-SCENE VISUAL DIRECTION
+Scene 1 — Hook (0–10s)
+A developer commits one line. The code travels through a glowing pipeline and resolves into a live application on a server. Dramatic macro camera move, restrained HUD labels: COMMIT → TEST → RELEASE. Do not reveal the full process yet.
+
+Scene 2 — Manual release problem (10–25s)
+Show a realistic operations desk with repeated terminal windows, manual file transfer and a release checklist. Transition from fragmented manual actions into a single connected pipeline. Keep the analogy clear: CI/CD automates repeatable steps; it does not remove engineering responsibility.
+
+Scene 3 — CI (25–45s)
+Show Git branch nodes converging into a pull request. A runner VM starts, checks out code, installs dependencies and executes lint/unit tests. Use a split visualization: green checks for pass; red failure gate for fail. On failure, downstream deployment remains blocked. Use readable labels: SOURCE, BUILD, TEST, FEEDBACK.
+
+Scene 4 — Delivery vs deployment (45–62s)
+Create two parallel 3D paths. Path A ends at a production approval gate labelled CONTINUOUS DELIVERY. Path B proceeds automatically after configured checks and is labelled CONTINUOUS DEPLOYMENT. Make the human approval distinction unmistakable.
+
+Scene 5 — Real pipeline (62–100s)
+Use a cinematic technical architecture journey:
+GitHub repository → Actions/Jenkins runner → test suite → Docker build → vulnerability scan → Amazon ECR → AWS ECS Fargate.
+Show an image artifact as a sealed, versioned package. Display a sample tag such as app:git-<short-sha>; explain visually that production should use a traceable immutable image identifier, not a floating latest tag. Show ECR as registry storage, not the runtime. Show ECS Fargate as the runtime that runs tasks/containers. Use clean, accurate arrows and labels.
+
+Scene 6 — Reliability and tools (100–115s)
+Briefly compare Jenkins and GitHub Actions as alternative automation platforms, not sequential pipeline stages. Show secrets in a secure vault icon (never reveal actual secret values), environment approval, health checks, logs and a previous known-good deployment ready for rollback.
+
+Scene 7 — Conclusion (115–130s)
+Return to the original commit and show its verified path to the running application. End with a clean definition of CI/CD and TechTalk Desi CTA. No fake metrics or invented company claims.
+
+VISUAL LANGUAGE
+Combine photorealistic 3D infrastructure, detailed technical architecture diagrams, kinetic typography, realistic developer workstation footage, animated code/data particles, clean terminal overlays, glass-like UI panels, volumetric lighting and deliberate camera movement. Balance cinematic visuals with readable technical explanations. No generic stock montage, repetitive template scenes, static slides or excessive HUD clutter.
+
+TEXT RULES
+All on-screen technical terms must be spelled correctly: Continuous Integration, Continuous Delivery, Continuous Deployment, GitHub Actions, Jenkins, Runner, Docker Image, Amazon ECR, Amazon ECS Fargate, Unit Tests, Security Scan, Approval Gate, Rollback. Keep text concise and large enough for mobile viewing. Do not invent command output or show real credentials.
+
+EDITING AND AUDIO
+Synchronize every visual transition to the supplied narration. Use cinematic background music at a low level. Sound effects must support visible actions only: subtle keyboard sounds for typing, restrained whooshes for transitions, short clicks for visible UI selections, a low impact for the pipeline gate, and a controlled reveal sound for production deployment. Never cover spoken technical terms. Do not add another voice or alter narration timing by cutting spoken content.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+Before production, inspect the available Claude skills /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md instructions and invoke every relevant available skill using its exact installed invocation name. Do not invent skill names or capabilities. Report any unavailable skill honestly.
+
+Search the project and the configured skills directories for the user's Audio effects.zip. If found, extract it safely into a new directory (for example assets/audio_sfx/) without overwriting existing files. Create an audio manifest with ffprobe for every extracted file (filename, type, duration, sample rate, channels, functional category). Audition the candidate effects and use only those that genuinely fit. Never select a sound from its filename alone.
+
+The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and use its sound-effect library and instructions for all sound effects; use Audio effects.zip only as a fallback if the skill provides no library. If the skill is not installed, say so honestly and do not claim it was used. The final report must list audio-effects-for-video among the skills actually invoked.
+
+VIDEO QUALITY AND FILE SIZE: The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome, so never shrink it or compress it hard to make it smaller. Do not deliver a low-quality or low-bitrate video or simple low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17, slow or medium preset), sharp text and diagrams, smooth motion and polished, detailed animation in every scene. Check the final file with ffprobe, and in the final report state the file size in MB, resolution, frame rate and video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before calling it done.
+
+Sync effects only to visible actions: whooshes to motion peaks, clicks to visible UI or terminal actions, risers to the reveal. Never place any sound over key technical terms such as Continuous Integration, Continuous Delivery, Continuous Deployment, Docker, ECR or ECS. The narration stays unchanged and dominant; music and SFX stay below the voice. If the ZIP or any effect is absent, say so and use restrained available alternatives.
+
+Final report: state the skills actually invoked, the SFX files actually used in the final mix (or none), any unavailable skill or missing ZIP, the measured final duration, resolution, and any limitations. Do not claim a skill or sound was used unless it was actually invoked or is in the final mix.
+
+PRODUCTION WORKFLOW
+1. Inspect all supplied topic files and narration audio.
+2. Inspect available tools, skill instructions and audio-effect library.
+3. Verify the technical sequence and labels before animating.
+4. Build the scene assets and architecture diagrams.
+5. Edit against the supplied narration waveform and actual spoken timing.
+6. Mix music and sound effects below narration.
+7. Render the full video at 1080x1920.
+8. Use ffprobe to verify duration, dimensions, frame rate, bitrate, codecs and file size.
+9. Watch the complete render for visual errors, spelling, continuity, timing and audio balance.
+10. Fix issues and export the final MP4.
+
+FINAL OUTPUT REPORT
+Provide the final MP4, measured duration, resolution, frame rate, bitrate and file size. List the skills actually invoked, the SFX files actually used, unavailable skills or missing audio ZIP, and any genuine production limitations. Never claim a render, skill invocation or audio asset exists unless verified.
