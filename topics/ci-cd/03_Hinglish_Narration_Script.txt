@@ -1,0 +1,17 @@
+Imagine karo, aapne application mein ek chhota sa code change kiya, GitHub par push kiya, aur kuch hi minutes mein woh change test hokar production server tak pahunch gaya. No manual copying, no repetitive deployment commands. Ye possible hota hai CI/CD se.
+
+CI/CD ka matlab hai Continuous Integration aur Continuous Delivery ya Continuous Deployment. Lekin ye dono same nahi hain.
+
+Continuous Integration, ya CI, mein developers apne code changes frequently shared repository mein merge karte hain. Har push ya pull request par automated pipeline build aur tests run kar sakti hai. Agar test fail hua, toh team ko jaldi pata chal jata hai ki problem kis change mein aayi.
+
+Ab aata hai CD. Continuous Delivery mein code automatically build, test aur release ke liye ready hota hai. Lekin production mein bhejne se pehle manual approval ho sakta hai. Continuous Deployment mein, agar saare configured checks pass ho jaate hain, toh deployment automatically production tak ja sakta hai.
+
+Chalo ek real-world example dekhte hain. Ek company ki Node.js application GitHub par stored hai. Developer feature branch banata hai, code update karta hai aur pull request open karta hai. GitHub Actions ya Jenkins pipeline trigger hoti hai. Runner code checkout karta hai, dependencies install karta hai, linting aur unit tests run karta hai. Test fail hua toh pipeline stop; code review aur fix ke baad dobara run hoti hai.
+
+Checks pass hone par application ka Docker image build hota hai. Security scan image aur dependencies mein known vulnerabilities check kar sakta hai. Phir versioned image Amazon ECR jaise container registry mein push hoti hai. Deployment stage us image ko AWS ECS Fargate jaise runtime par release kar sakta hai. Staging tests aur approval ke baad production update hota hai.
+
+Yahan Jenkins aur GitHub Actions tools hain; CI/CD khud ek practice aur workflow hai. Jenkins ko aap self-host kar sakte ho aur plugins se customize kar sakte ho. GitHub Actions repository ke saath closely integrated hai aur hosted ya self-hosted runners use kar sakta hai.
+
+Ek important baat: pipeline green hone ka matlab zero bugs ki guarantee nahi. Isliye secrets ko securely store karo, production approvals lagao, logs aur health checks monitor karo, aur rollback plan ready rakho.
+
+Simple words mein, CI/CD code ko reliably test aur release karne ka automated raasta hai. Aapka next code push sirf repository tak nahi rukta—woh ek controlled delivery process start kar sakta hai. Follow TechTalk Desi for more practical DevOps concepts.
