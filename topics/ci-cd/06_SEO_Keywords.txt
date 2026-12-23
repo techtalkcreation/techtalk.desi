@@ -1,0 +1,16 @@
+TECHTALK DESI — CI/CD
+SEO KEYWORDS
+
+Primary:
+CI/CD, CI CD pipeline, Continuous Integration, Continuous Delivery, Continuous Deployment, DevOps pipeline
+
+Secondary:
+CI/CD explained, CI/CD workflow, Jenkins pipeline, GitHub Actions, automated testing, build automation, Docker CI/CD, AWS deployment pipeline, Amazon ECR, Amazon ECS Fargate, DevOps for beginners, software deployment automation
+
+Search intent:
+- What is CI/CD?
+- CI vs CD difference
+- Continuous delivery vs continuous deployment
+- How CI/CD pipeline works
+- Jenkins vs GitHub Actions
+- CI/CD pipeline with Docker and AWS
