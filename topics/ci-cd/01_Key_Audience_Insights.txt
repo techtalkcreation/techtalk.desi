@@ -1,0 +1,42 @@
+TECHTALK DESI — CI/CD
+KEY AUDIENCE INSIGHTS
+
+TOPIC
+CI/CD: Continuous Integration, Continuous Delivery and Continuous Deployment.
+
+PRIMARY AUDIENCE
+- Beginners learning DevOps, Linux, Cloud and software delivery.
+- Developers who understand Git but have not built an automated pipeline.
+- Junior DevOps and Cloud engineers preparing for interviews.
+- IT learners who want to understand how code reaches production.
+
+AUDIENCE KNOWLEDGE
+Assume viewers know basic Git concepts such as commit, push and pull request. Explain runners, build artifacts, registries, deployment environments and approvals in simple language.
+
+CORE VIEWER QUESTION
+"What actually happens after I push code to GitHub, and how does that code safely reach a live application?"
+
+LEARNING OUTCOMES
+1. Distinguish CI, continuous delivery and continuous deployment.
+2. Understand the pipeline from Git commit to production.
+3. Identify source, build, test, package, security scan, artifact storage and deployment stages.
+4. Understand the roles of Jenkins and GitHub Actions.
+5. Follow a realistic Docker-to-AWS deployment example.
+6. Recognize why secrets, approvals, monitoring and rollback matter.
+
+CONTENT ANGLE
+Show CI/CD as an automated software delivery system—not simply a tool or a one-click deployment button. Make the viewer follow one code change through the complete pipeline.
+
+RECOMMENDED TECHNICAL LEVEL
+Mixed: beginner-friendly foundation with practical DevOps details.
+
+RETENTION APPROACH
+Open with the familiar manual deployment problem, reveal the pipeline as the solution, then follow a real application through each stage. End by correcting the common misconception that CI/CD means every change must automatically go straight to production.
+
+ACCURACY GUARDRAILS
+- CI means frequent integration with automated build and validation.
+- Continuous delivery keeps changes release-ready; production release may require human approval.
+- Continuous deployment automatically releases qualifying changes to production.
+- A pipeline is an automated workflow, not one specific product.
+- A green pipeline proves only that configured checks passed; it does not guarantee zero production defects.
+- Rollback depends on deployment strategy, artifact/version retention and data compatibility; it is not automatically guaranteed by every CI/CD tool.
