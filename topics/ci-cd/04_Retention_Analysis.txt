@@ -1,0 +1,41 @@
+TECHTALK DESI — CI/CD
+RETENTION ANALYSIS
+
+CORE PROMISE
+Show exactly what happens after a developer pushes code, from Git commit to a live application.
+
+STRUCTURE
+0–10 sec — HOOK
+A single code change reaches a live server in minutes. Establish the curiosity gap: what happens in between?
+
+10–25 sec — THE MANUAL DEPLOYMENT PROBLEM
+Show repetitive manual build, test and copy steps. Explain why human-dependent releases are slow and error-prone.
+
+25–45 sec — CI EXPLAINED
+Visualize feature branch → pull request → automated build → lint/unit tests → pass/fail feedback. Make failure behavior visible.
+
+45–62 sec — CD CLARITY
+Contrast continuous delivery (production-ready, possible approval gate) with continuous deployment (automatic production release after configured checks).
+
+62–100 sec — REAL PIPELINE
+Follow Node.js code through GitHub → GitHub Actions/Jenkins runner → tests → Docker image → security scan → Amazon ECR → ECS Fargate. Keep each stage technically legible.
+
+100–115 sec — TOOL AND SAFETY CONTEXT
+Jenkins vs GitHub Actions; secrets, protected environments, monitoring and rollback.
+
+115–130 sec — PAYOFF
+Return to the original code change and show the controlled release journey. Deliver a concise definition and CTA.
+
+RETENTION DEVICES
+- Use a persistent pipeline progress indicator.
+- Visually stop the pipeline at a failed test, then show a corrected rerun.
+- Make the approval gate visibly different from an automatic deployment.
+- Use a single application example throughout to avoid context switching.
+- Reveal the live production result only near the conclusion.
+
+AVOID
+- Listing tools without explaining their role.
+- Claiming every CI/CD pipeline deploys directly to production.
+- Suggesting that a green pipeline guarantees a bug-free release.
+- Overloading scenes with unreadable YAML or terminal text.
+- Repeating the definition in multiple scenes.
