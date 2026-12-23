@@ -1,0 +1,63 @@
+TECHTALK DESI — CI/CD
+PRODUCTION AND ASSET NOTES
+
+TOPIC FOLDER
+topics/ci-cd/
+
+BRAND
+TechTalk Desi | @techtalk.desi
+This project must remain separate from TechTalk Marathi.
+
+CONTENT DELIVERABLES
+- 01_Key_Audience_Insights.txt
+- 02_Selected_Hooks.txt
+- 03_Hinglish_Narration_Script.txt
+- 04_Retention_Analysis.txt
+- 05_Claude_Video_Generation_Prompt.txt
+- 06_SEO_Keywords.txt
+- 07_Instagram_Caption.txt
+- 08_Hashtags.txt
+- 10_Production_and_Asset_Notes.txt
+
+No free DM resource CTA is promised in this package; therefore no empty resource file or PDF is created.
+
+NARRATION VALIDATION
+- Roman-script Hinglish; no Devanagari.
+- One continuous narration block.
+- More than two minutes at a natural narration pace.
+- More than 40% of sentences contain Roman Hindi/blended wording; every paragraph includes Roman Hindi/blended wording.
+- No production directions or sound cues inside the narration.
+
+TECHNICAL ACCURACY NOTES
+- CI validates integrated code through automated build and tests.
+- Continuous delivery prepares validated changes for release and may retain a human production approval.
+- Continuous deployment automatically releases qualifying changes after configured checks.
+- Jenkins and GitHub Actions are automation platforms, not pipeline stages.
+- Amazon ECR stores container images; ECS Fargate runs container workloads.
+- Use traceable image tags/digests and protect deployment credentials.
+- Pipeline success is not a guarantee of defect-free production.
+- Rollback requires a known-good version and compatible application/data state.
+
+CLAUDE PRODUCTION REQUIREMENTS
+Follow 05_Claude_Video_Generation_Prompt.txt. Inspect installed skills and use only skills actually available. The audio-effects-for-video skill is mandatory; report honestly if unavailable. Search for Audio effects.zip and report whether it exists. Do not claim any skill, sound or asset was used unless it was actually used.
+
+VIDEO STATUS
+This package contains a production prompt and narration script. The final video has not been rendered as part of this content-generation task. Add measured ffprobe details only after an actual render exists.
+
+REFERENCES FOR TECHNICAL VERIFICATION
+- GitHub Docs — Continuous Integration:
+  https://docs.github.com/en/actions/get-started/continuous-integration
+- GitHub Docs — Continuous Deployment:
+  https://docs.github.com/en/actions/get-started/continuous-deployment
+- GitHub Docs — Understanding GitHub Actions:
+  https://docs.github.com/en/actions/get-started/understand-github-actions
+- AWS Prescriptive Guidance — Understanding CI/CD:
+  https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-cicd-litmus/understanding-cicd.html
+- AWS — What is a CI/CD Pipeline:
+  https://aws.amazon.com/what-is/ci-cd-pipeline/
+
+PUBLISHING
+Repository: techtalkcreation/techtalk.desi
+Branch: main
+Directory: topics/ci-cd/
+Preserve all other topic folders and existing assets.
