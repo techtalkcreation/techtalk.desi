@@ -1,0 +1,1 @@
+df vs du in Linux, Linux disk space commands, df command Linux, du command Linux, df -hT, du -sh, du -xhd1, Linux disk usage, filesystem usage, directory size Linux, Linux disk full troubleshooting, df inode usage, df -i, lsof deleted open files, Linux system administration, Linux commands for DevOps, Linux interview questions
