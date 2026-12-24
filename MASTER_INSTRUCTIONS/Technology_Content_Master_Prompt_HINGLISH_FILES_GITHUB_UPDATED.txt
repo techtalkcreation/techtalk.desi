@@ -1460,11 +1460,10 @@ Before finalizing a topic:
 4. Give the resource a professional title, clear sections, readable formatting
    and a sensible filename. Include @techtalk.desi branding discreetly where
    appropriate; do not clutter the learning material with promotions.
-5. Generate and attach the finished resource as a downloadable PDF file.
-   Use a PDF-generation tool or library available in the current environment.
-   Verify that the PDF was successfully created and is accessible before
-   claiming it is ready. Do not provide a fake, empty, placeholder or
-   unverified download link.
+5. Write the finished resource as a complete, clean text file
+   (09_Free_DM_Resource_Content.txt, section 79). ChatGPT cannot push PDFs, so
+   Hyv makes the good-looking PDF from that text. Do not provide a fake, empty,
+   placeholder or unverified download link.
 6. Ensure the PDF content matches the exact resource named in the narration,
    video end-card and Instagram caption. The keyword and resource offer must
    be identical across all three.
@@ -1472,11 +1471,10 @@ Before finalizing a topic:
    put the expanded learning material in the PDF.
 8. Do not create a PDF that contains only the narration or a generic
    promotional page. It must contain the actual promised educational value.
-9. If the current environment cannot create or attach a PDF, do not pretend
-   that the PDF exists and do not make an unconditional DM-delivery promise.
-   Clearly state the limitation and either provide the complete resource
-   content in a copy-ready format or change the CTA to a useful offer that
-   can genuinely be fulfilled.
+9. If the complete resource text cannot be written in full, do not pretend
+   that it exists and do not make an unconditional DM-delivery promise. Clearly
+   state the limitation, or change the CTA to a useful offer that can genuinely
+   be fulfilled.
 10. Never say that the PDF has already been sent to viewers. It is a creator
     deliverable for the user to send manually or through their own DM
     automation after a viewer comments and follows as stated in the CTA.
@@ -1486,14 +1484,15 @@ Before finalizing a topic:
 Preserve the nine deliverables and their existing order from Section 42 and
 Section 51. Add the following as Deliverable 10 after HASHTAGS:
 
-10. FREE DM RESOURCE PDF
+10. FREE DM RESOURCE TEXT
     - State the selected comment keyword and the exact resource promised.
-    - Attach the complete, verified, ready-to-send PDF.
-    - Briefly describe what the PDF contains.
-    - Provide a working download link only after the file has actually been
-      created and verified.
-    - If PDF creation is unavailable, state that clearly and provide the
-      complete resource content in a practical alternative format.
+    - Attach the complete, final text of the resource
+      (09_Free_DM_Resource_Content.txt).
+    - Briefly describe what the resource contains.
+    - Say that Hyv makes the PDF from this text after the added trigger
+      (section 79). Do not give a download link for a PDF that does not exist yet.
+    - If the text cannot be written in full, state that clearly and offer a
+      practical alternative.
     - Do not omit this deliverable when the CTA promises a resource.
 
 57. FINAL CONSISTENCY AND QUALITY CHECK
@@ -1507,9 +1506,9 @@ Before returning the deliverables, confirm:
 - Interviewer-style questions are included only when relevant to the topic,
   and their answers are technically correct and useful.
 - The CTA names one clear topic-specific keyword and one exact FREE resource.
-- The promised PDF has actually been created, checked and attached, or the
-  limitation and alternative are clearly disclosed.
-- The narration, video end-card, caption and PDF all refer to the same
+- The complete promised resource text (09_Free_DM_Resource_Content.txt) is
+  written, or the limitation and alternative are clearly disclosed.
+- The narration, video end-card, caption and resource text all refer to the same
   resource and keyword.
 - The existing single spoken brand-name mention rule remains in force:
   say "Tech Talk dot Desi" only once in narration; show @techtalk.desi
@@ -1523,7 +1522,7 @@ Before returning the deliverables, confirm:
 This Part I supplements Parts A–H. It overrides earlier wording only where
 necessary to enforce the Gen Z narration style, relevant interviewer-style
 explanations, actual creation of promised DM resources, and the additional
-PDF deliverable. All other non-conflicting instructions remain unchanged.
+resource text deliverable (the PDF is made by Hyv). All other non-conflicting instructions remain unchanged.
 
 ===============================================================================
 END OF UPDATED MASTER PROMPT
@@ -1904,7 +1903,7 @@ create the following files when the corresponding deliverable applies:
 06_SEO_Keywords.txt
 07_Instagram_Caption.txt
 08_Hashtags.txt
-09_Free_DM_Resource_Content.pdf (PDF, not TXT; see section 79)
+09_Free_DM_Resource_Content.txt (ChatGPT writes it; Hyv makes the .pdf, see section 79)
 10_Production_and_Asset_Notes.txt
 
 FILE CONTENT RULES:
@@ -1918,8 +1917,8 @@ FILE CONTENT RULES:
   Audio effects block.
 - Keep SEO keywords, caption and hashtags in separate files so they can be
   used independently.
-- Put the complete promised educational resource content in its own good-looking
-  PDF file (section 79). No TXT copy is made for it.
+- Put the complete promised educational resource content in its own text file,
+  09_Free_DM_Resource_Content.txt (section 79). Hyv makes the PDF from it.
 - Put production notes, selected assets, unavailable tools and verification
   results in the production-notes file. Never mix these notes into narration.
 - If a deliverable does not apply, do not create an empty file for it. State
@@ -1968,7 +1967,8 @@ PUBLISHING WORKFLOW:
 - Create all applicable deliverable files locally first.
 - Validate the files and confirm that the filenames and folder destination
   are correct.
-- Publish every applicable TXT file and the actual promised resource PDF.
+- Publish every applicable TXT file, including 09_Free_DM_Resource_Content.txt.
+  Hyv makes the PDF from that text after the added trigger (section 79).
 - Include supporting production assets or manifests only when they were
   genuinely created and are part of the requested project output.
 - Do not upload temporary files, caches, debug logs, API keys, credentials,
@@ -2005,10 +2005,10 @@ Before completing each topic, verify all applicable items:
 
 - The narration is natural Roman-script Hinglish with a balanced English /  Hindi sentence mix.
 - The narration file contains only spoken words and is ready for TTS.
-- Every text deliverable has its own complete .txt file, except the free DM
-  resource, which is a PDF (section 79).
-- The free educational resource is actually created as a good-looking PDF
-  (section 79) whenever a free-resource CTA is promised.
+- Every text deliverable has its own complete .txt file, including the free DM
+  resource text 09_Free_DM_Resource_Content.txt (section 79).
+- The free educational resource is written in full whenever a free-resource CTA
+  is promised; Hyv makes its good-looking PDF from that text (section 79).
 - The selected topic/episode folder was discovered from the live repository.
 - All applicable files were published to techtalkcreation/techtalk.desi
   on the main branch.
@@ -2066,9 +2066,9 @@ techtalk.desi/
             06_SEO_Keywords.txt
             07_Instagram_Caption.txt
             08_Hashtags.txt
-            09_Free_DM_Resource_Content.pdf
+            09_Free_DM_Resource_Content.txt
             10_Production_and_Asset_Notes.txt
-            <promised-resource>.pdf
+            <promised-resource>.txt
 
 Create only applicable files; never create empty placeholders. Add a short
 root README.md only if one does not already exist. Keep all files for one
@@ -2150,25 +2150,44 @@ the final mix.
 79. DM RESOURCE FILE NAMES AND CATEGORY FOR GOOGLE DRIVE AUTOMATION (MANDATORY)
 
 The Google Drive automation finds each topic's DM resources by fixed file
-names and fixed locations. Follow these rules for every topic:
+names and fixed locations. ChatGPT cannot push PDF or other binary files to
+GitHub. So ChatGPT writes the free DM resource as a clean TEXT file and pushes
+it, and Hyv (the assistant) converts that text into the good-looking PDF.
+Follow these rules for every topic:
 
-1. The free DM resource is a good-looking PDF in the topic root folder with
-   exactly this name: topics/<topic>/09_Free_DM_Resource_Content.pdf
-   It is an A4 PDF with a brand header band showing the channel name, a big
-   title and a topic line, clear section headings, commands and code in
-   monospace boxes with a light background, callout boxes where the content
-   has them, the footer "TechTalk Desi | @techtalk.desi", page numbers,
-   embedded fonts, and a Devanagari font only where Devanagari text is used.
-   Its text must match the resource content, with nothing added or dropped.
-   It must not contain any GitHub username, repository name, GitHub link or
-   path, or commit id. Brand handles are fine.
-   No TXT copy is made for it. A .txt file is a fallback only if the PDF
-   cannot be made in that session, and then the reply must say so.
-   If the topic offers no free resource, there is no 09 file. Do not create
-   an empty one.
-2. Any other PDF cheat sheet sits in the topic root folder, not in a
-   subfolder, named like this: topics/<topic>/<Name>_Cheat_Sheet.pdf
-   Do not put a DM resource in any other folder.
+1. ChatGPT never creates or pushes a PDF for the free DM resource. It writes
+   the complete resource as a text file in the topic root folder with exactly
+   this name: topics/<topic>/09_Free_DM_Resource_Content.txt
+   Prepare the text so that it converts well to a PDF:
+   - First line: the title. Second line: the topic line.
+   - Section headings in one consistent style, each on its own line, for
+     example "1. Heading".
+   - Short bullet lists: one item per line, starting with "- ".
+   - Commands and code in indented or fenced blocks, one command per line.
+   - Optional simple tables, written with | between the columns.
+   - The complete final content, with no placeholders and no notes to self.
+   - Last line: TechTalk Desi | @techtalk.desi
+   - No GitHub username, repository name, GitHub link or path, and no commit
+     id. Brand handles are fine.
+   Hyv then makes the PDF with the same base name in the same topic root
+   folder: topics/<topic>/09_Free_DM_Resource_Content.pdf
+   Hyv does this when Kartik says the topic is added (the "added" trigger),
+   together with the audio and thumbnail, and pushes the PDF to the same
+   folder. The txt stays in the folder as the source file.
+   The PDF design (what Hyv produces, and what the text is prepared for): A4
+   pages, a brand header band showing the channel name, a big title and a
+   topic line, clear section headings, commands and code in monospace boxes
+   with a light background, callout boxes where the content has them, the
+   footer "TechTalk Desi | @techtalk.desi", page numbers, embedded fonts, and
+   a Devanagari font only where Devanagari text is used. Its text is the same
+   as the txt content, with nothing added or dropped.
+   Claude's Google Drive upload uses the PDF, not the txt.
+   If the topic offers no free resource, there is no 09 file (txt or PDF). Do
+   not create an empty one.
+2. Any other cheat sheet: ChatGPT writes topics/<topic>/<Name>_Cheat_Sheet.txt
+   and Hyv makes topics/<topic>/<Name>_Cheat_Sheet.pdf with the same base
+   name, both in the topic root folder, not in a subfolder. Do not put a DM
+   resource in any other folder.
 3. 10_Production_and_Asset_Notes.txt must contain one line with the topic's
    category, in exactly one of these forms:
    CATEGORY: Linux
