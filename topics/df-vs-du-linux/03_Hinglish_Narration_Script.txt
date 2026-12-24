@@ -1,0 +1,15 @@
+Linux server par df bol raha hai disk almost full, lekin du mein utna data dikh hi nahi raha. Toh actual space gaya kahan?
+
+Here’s the key: df aur du same cheez measure nahi karte.
+
+df filesystem ka overall space batata hai — total, used aur available space. Jaise command hai: df -hT. Isse mounted filesystems ka usage human-readable format mein dikhega, aur filesystem type bhi pata chalega.
+
+On the other hand, du directories ke andar files ko scan karke unka disk usage calculate karta hai. For example, du -sh /var/log se aapko log directory ka total size milega. Aur du -xhd1 /var se /var ke andar top-level directories ka breakdown mil sakta hai. Ye GNU du options hain.
+
+Real troubleshooting mein pehle df -hT / chalao. Agar root filesystem full hai, toh sudo du -xhd1 / se same filesystem ke bade directories identify karo. Permissions ke liye sudo useful ho sakta hai.
+
+Ek important twist: file delete karne ke baad bhi space free na ho, agar koi running process us file ko open rakhe. Aise case mein lsof +L1 help kar sakta hai. Aur agar files create nahi ho rahi, df -i se inode usage bhi check karo.
+
+So remember: filesystem ka status dekhna hai toh df; kis directory ne space liya hai, ye find karna hai toh du.
+
+Aise practical Linux tips ke liye Instagram par Tech Talk dot Desi ko follow karo. FREE Linux Disk Space Troubleshooting Cheat Sheet chahiye toh comment mein DISK likho. DM mein resource paane ke liye page follow karna mandatory hai. Useful laga toh like aur share zaroor karna!
