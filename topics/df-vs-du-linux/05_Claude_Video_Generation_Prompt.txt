@@ -1,8 +1,12 @@
 TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
 TOPIC: DF VS DU IN LINUX
+DESTINATION: Instagram Reel | Independent topic | @techtalk.desi
+REEL FILE: DF-vs-DU-Linux-Instagram-Reel.mp4 at the topic root (topics/df-vs-du-linux/).
+AUDIO: Use the approved narration file topics/df-vs-du-linux/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 97 seconds). Do not generate a replacement voice.
+THUMBNAIL: topics/df-vs-du-linux/thumbnails/thumbnail-instagram-df-vs-du-linux-2026-12-24.png (already built; do not regenerate).
 
 OBJECTIVE
-Create a polished, high-retention vertical technology Reel explaining the difference between df and du through a realistic Linux disk-full troubleshooting scenario. The video must match the supplied narration exactly. Target approximately 75–90 seconds, but align the final duration to the actual voiceover rather than padding or rushing it.
+Create a polished, high-retention vertical technology Reel explaining the difference between df and du through a realistic Linux disk-full troubleshooting scenario. The video must match the supplied narration exactly. Target minimum 97 seconds: build to the complete approved narration (measured about 96.8 seconds). Do not shorten the narration to fit an edit; align the final duration to the actual voiceover rather than padding or rushing it.
 
 FORMAT AND VISUAL QUALITY
 - Vertical 9:16, 1080x1920, 30 FPS.
@@ -53,7 +57,7 @@ Narration: “df -i se inode usage bhi check karo…”
 Visual: Switch from data blocks to a grid of inode records. Show df -i. Final clean split card:
 DF = filesystem capacity
 DU = directory/file usage
-End-card: “Comment DISK for the FREE Linux Disk Space Troubleshooting Cheat Sheet” / “Follow to receive it in DM” / “@techtalk.desi”.
+End-card: “Comment DISK for the FREE Linux Disk Space Troubleshooting Cheat Sheet” / “Follow to receive it in DM” / “@techtalk.desi”. The DM resource is the cheat sheet PDF at the topic root (Linux_Disk_Space_Troubleshooting_Cheat_Sheet.pdf); show the keyword DISK and the follow prompt, not the PDF file name as a download link.
 
 CAMERA, MOTION AND GRAPHICS
 - Use macro shots of storage blocks and inode records.
@@ -71,7 +75,7 @@ AUDIO AND NARRATION SYNCHRONIZATION
 
 CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
 
-Before production, inspect the available Claude skills /effects, /glass,
+Before production, inspect the available Claude skills audio-effects-for-video, /effects, /glass,
 /ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md
 instructions and invoke every relevant available skill using its exact
 installed invocation name. Do not invent skill names or capabilities. Report
@@ -113,3 +117,4 @@ FINAL ACCURACY CHECK
 - lsof +L1 is a diagnostic for open files with link count below one, when supported.
 - Never promise identical df/du values.
 - Never claim the video was rendered unless an actual MP4 was produced and inspected.
+- The final report must list the skills actually invoked (including audio-effects-for-video), the SFX files actually used in the final mix (or none), any unavailable skill or missing ZIP, and the measured duration, resolution, frame rate, video bitrate and file size.
