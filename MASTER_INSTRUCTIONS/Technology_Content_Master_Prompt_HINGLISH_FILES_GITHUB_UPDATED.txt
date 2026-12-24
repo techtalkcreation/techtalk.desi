@@ -1904,7 +1904,7 @@ create the following files when the corresponding deliverable applies:
 06_SEO_Keywords.txt
 07_Instagram_Caption.txt
 08_Hashtags.txt
-09_Free_DM_Resource_Content.txt
+09_Free_DM_Resource_Content.pdf (PDF, not TXT; see section 79)
 10_Production_and_Asset_Notes.txt
 
 FILE CONTENT RULES:
@@ -1918,8 +1918,8 @@ FILE CONTENT RULES:
   Audio effects block.
 - Keep SEO keywords, caption and hashtags in separate files so they can be
   used independently.
-- Put the complete promised educational resource content in its own TXT file
-  as well as creating the PDF required by Part I when that resource is offered.
+- Put the complete promised educational resource content in its own good-looking
+  PDF file (section 79). No TXT copy is made for it.
 - Put production notes, selected assets, unavailable tools and verification
   results in the production-notes file. Never mix these notes into narration.
 - If a deliverable does not apply, do not create an empty file for it. State
@@ -2005,9 +2005,10 @@ Before completing each topic, verify all applicable items:
 
 - The narration is natural Roman-script Hinglish with a balanced English /  Hindi sentence mix.
 - The narration file contains only spoken words and is ready for TTS.
-- Every text deliverable has its own complete .txt file.
-- The free educational resource is actually created in TXT and PDF formats
-  whenever a free-resource CTA is promised.
+- Every text deliverable has its own complete .txt file, except the free DM
+  resource, which is a PDF (section 79).
+- The free educational resource is actually created as a good-looking PDF
+  (section 79) whenever a free-resource CTA is promised.
 - The selected topic/episode folder was discovered from the live repository.
 - All applicable files were published to techtalkcreation/techtalk.desi
   on the main branch.
@@ -2065,7 +2066,7 @@ techtalk.desi/
             06_SEO_Keywords.txt
             07_Instagram_Caption.txt
             08_Hashtags.txt
-            09_Free_DM_Resource_Content.txt
+            09_Free_DM_Resource_Content.pdf
             10_Production_and_Asset_Notes.txt
             <promised-resource>.pdf
 
@@ -2151,12 +2152,22 @@ the final mix.
 The Google Drive automation finds each topic's DM resources by fixed file
 names and fixed locations. Follow these rules for every topic:
 
-1. Free DM resource text goes in the topic folder with exactly this name:
-   topics/<topic>/09_Free_DM_Resource_Content.txt
+1. The free DM resource is a good-looking PDF in the topic root folder with
+   exactly this name: topics/<topic>/09_Free_DM_Resource_Content.pdf
+   It is an A4 PDF with a brand header band showing the channel name, a big
+   title and a topic line, clear section headings, commands and code in
+   monospace boxes with a light background, callout boxes where the content
+   has them, the footer "TechTalk Desi | @techtalk.desi", page numbers,
+   embedded fonts, and a Devanagari font only where Devanagari text is used.
+   Its text must match the resource content, with nothing added or dropped.
+   It must not contain any GitHub username, repository name, GitHub link or
+   path, or commit id. Brand handles are fine.
+   No TXT copy is made for it. A .txt file is a fallback only if the PDF
+   cannot be made in that session, and then the reply must say so.
    If the topic offers no free resource, there is no 09 file. Do not create
    an empty one.
-2. Any PDF cheat sheet sits in the topic root folder, not in a subfolder,
-   named like this: topics/<topic>/<Name>_Cheat_Sheet.pdf
+2. Any other PDF cheat sheet sits in the topic root folder, not in a
+   subfolder, named like this: topics/<topic>/<Name>_Cheat_Sheet.pdf
    Do not put a DM resource in any other folder.
 3. 10_Production_and_Asset_Notes.txt must contain one line with the topic's
    category, in exactly one of these forms:
