@@ -1,0 +1,115 @@
+TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
+TOPIC: DF VS DU IN LINUX
+
+OBJECTIVE
+Create a polished, high-retention vertical technology Reel explaining the difference between df and du through a realistic Linux disk-full troubleshooting scenario. The video must match the supplied narration exactly. Target approximately 75–90 seconds, but align the final duration to the actual voiceover rather than padding or rushing it.
+
+FORMAT AND VISUAL QUALITY
+- Vertical 9:16, 1080x1920, 30 FPS.
+- Premium cinematic 3D technology documentary look; not a slideshow or generic AI montage.
+- Use realistic Linux server-room imagery, terminal close-ups, filesystem visualizations, animated storage blocks, clean technical diagrams and restrained HUD elements.
+- Keep terminal commands large, correctly spelled and readable on a phone.
+- Maintain visual continuity, clear contrast, polished lighting and smooth motion.
+- Never show fake terminal output as if it were a real measurement. Label illustrative values as examples.
+
+TECHNICAL EXPLANATION — MUST BE ACCURATE
+1. df reports filesystem-level statistics: total, used and available capacity for mounted filesystems. Show df -hT.
+2. du traverses files/directories and totals disk usage. Show du -sh /var/log.
+3. Show GNU du -xhd1 /var as a same-filesystem, top-level directory breakdown. Explain -x stays on one filesystem; note these combined options are GNU-specific.
+4. Show that df and du need not match exactly: they inspect storage from different perspectives. Permissions, mount boundaries, filesystem metadata/reserved space, hard links, sparse files and deleted-but-open files can affect comparisons.
+5. Demonstrate the deleted-but-open case: a process still holds an unlinked file open, so its blocks remain allocated although its pathname no longer appears in a normal directory scan. Show lsof +L1 as a diagnostic when lsof is installed and permissions allow.
+6. Show df -i for inode usage. Explain that inode exhaustion is not the same as running out of data blocks.
+7. Do not imply that deleting files blindly or restarting services is always safe. Identify the owning process and follow operational change procedures before closing/restarting it.
+
+SCENE-BY-SCENE EDITING BLUEPRINT
+SCENE 1 — HOOK
+Narration: “Linux server par df bol raha hai disk almost full…”
+Visual: Cinematic server rack; a filesystem capacity meter rises into a warning zone. Cut to a terminal showing a clearly illustrative df -hT result. On-screen text: “DF: 95% FULL?”
+Edit: Fast push-in, precise text reveal, short whoosh at the meter lock.
+
+SCENE 2 — THE CONTRADICTION
+Narration: “…lekin du mein utna data dikh hi nahi raha.”
+Visual: Split-screen: filesystem meter on one side, directory tree on the other. Show that the numbers answer different questions. On-screen text: “Same question? NO.”
+Edit: Split-screen wipe; subtle pop on the two command names.
+
+SCENE 3 — DF
+Narration: “df filesystem ka overall space batata hai…”
+Visual: 3D filesystem volume divided into total, used and available blocks; mounted filesystem labels appear. Terminal command: df -hT. Explain total/used/available and filesystem type. Do not imply df identifies the largest directory.
+
+SCENE 4 — DU
+Narration: “du directories ke andar files ko scan karke…”
+Visual: Camera travels down a directory tree; file blocks accumulate into directory totals. Show du -sh /var/log then du -xhd1 /var. Label “GNU du”. Highlight that -x stays on one filesystem.
+
+SCENE 5 — REAL TROUBLESHOOTING
+Narration: “Real troubleshooting mein pehle df -hT / chalao…”
+Visual: Admin checks root filesystem, then compares large directory usage. Show terminal command progression: df -hT / → sudo du -xhd1 /. Use fictional sample values only if visibly marked “ILLUSTRATIVE”. Avoid clutter.
+
+SCENE 6 — THE TWIST
+Narration: “file delete karne ke baad bhi space free na ho…”
+Visual: File name disappears from directory view, but a running process retains an open-file handle connected to allocated blocks. On-screen command: lsof +L1. Clearly explain that the file’s blocks remain allocated until the last open reference is closed. Do not show an unsafe automatic kill command.
+
+SCENE 7 — INODES AND PAYOFF
+Narration: “df -i se inode usage bhi check karo…”
+Visual: Switch from data blocks to a grid of inode records. Show df -i. Final clean split card:
+DF = filesystem capacity
+DU = directory/file usage
+End-card: “Comment DISK for the FREE Linux Disk Space Troubleshooting Cheat Sheet” / “Follow to receive it in DM” / “@techtalk.desi”.
+
+CAMERA, MOTION AND GRAPHICS
+- Use macro shots of storage blocks and inode records.
+- Use camera travel through directory trees to visualize du traversal.
+- Use a process/file-descriptor connection to explain deleted-but-open files.
+- Use kinetic typography only for key terms: FILESYSTEM, DIRECTORY, INODE, OPEN FILE.
+- Avoid random glitch effects, excessive zooms or unreadable terminal text.
+
+AUDIO AND NARRATION SYNCHRONIZATION
+- Use the supplied narration as the sole voice track; do not generate, replace or rewrite it.
+- Synchronize scene changes and labels to the spoken explanation.
+- Keep music and SFX below narration; never mask “df”, “du”, “inode”, command flags or paths.
+- Use whooshes only on actual camera/scene motion, clicks only on visible terminal/UI actions, and a restrained riser for the deleted-open-file reveal.
+- Do not place typing sounds unless keystrokes are visibly animated.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+Before production, inspect the available Claude skills /effects, /glass,
+/ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md
+instructions and invoke every relevant available skill using its exact
+installed invocation name. Do not invent skill names or capabilities. Report
+any unavailable skill honestly.
+
+Search the project and the configured skills directories for the user's Audio
+effects.zip. If found, extract it safely into a new directory (for example
+assets/audio_sfx/) without overwriting existing files. Create an audio manifest
+with ffprobe for every extracted file (filename, type, duration, sample rate,
+channels, functional category). Audition the candidate effects and use only
+those that genuinely fit. Never select a sound from its filename alone.
+
+The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and use its sound-effect library and instructions for all sound effects; use Audio effects.zip only as a fallback if the skill provides no library. If the skill is not installed, say so honestly and do not claim it was used. The final report must list audio-effects-for-video among the skills actually invoked.
+
+VIDEO QUALITY AND FILE SIZE: The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome, so never shrink it or compress it hard to make it smaller. Do not deliver a low-quality or low-bitrate video or simple low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17, slow or medium preset), sharp text and diagrams, smooth motion and polished, detailed animation in every scene. Check the final file with ffprobe, and in the final report state the file size in MB, resolution, frame rate and video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before calling it done.
+
+Sync effects only to visible actions: whooshes to motion peaks, clicks to visible UI or terminal actions, risers to the reveal. Never place a sound over key technical terms such as inode, hard link, soft link, symlink or path. The narration stays unchanged and dominant; music and SFX stay below the voice. If the ZIP or any effect is absent, say so and use restrained available alternatives.
+
+Final report: state the skills actually invoked, the SFX files actually used in the final mix (or none), any unavailable skill or missing ZIP, the measured final duration, resolution, and any limitations. Do not claim a skill or sound was used unless it was actually invoked or is in the final mix.
+
+INSTAGRAM REFERENCE REELS
+Inspect the four reference Reel URLs supplied in the master instructions before applying their editing style. If Instagram blocks access or the videos cannot be played, report that they were not inspected and request uploaded video copies. Do not claim to have watched inaccessible references. Apply only techniques actually observed.
+
+PRODUCTION WORKFLOW
+1. Validate all commands and explanations.
+2. Record or import the final narration.
+3. Build the scene timeline around the narration.
+4. Create the filesystem, directory-tree, process-handle and inode visualizations.
+5. Implement the editing blueprint and synchronized sound design.
+6. Render 1080x1920 at 30 FPS.
+7. Watch and listen to the complete render.
+8. Verify voice clarity, spelling, safe areas, duration, frame rate, bitrate and file size with available tools.
+9. Report actual skill invocations, actual SFX used, unavailable assets/references and measured render properties.
+
+FINAL ACCURACY CHECK
+- df is filesystem-oriented; du is directory-tree-oriented.
+- df -i checks inode availability.
+- du -x is used to avoid crossing filesystem boundaries (GNU du).
+- lsof +L1 is a diagnostic for open files with link count below one, when supported.
+- Never promise identical df/du values.
+- Never claim the video was rendered unless an actual MP4 was produced and inspected.
