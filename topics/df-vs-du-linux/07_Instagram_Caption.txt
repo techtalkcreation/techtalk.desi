@@ -1,0 +1,7 @@
+df vs du — dono disk space dikhate hain, but dono ka kaam same nahi hai. 👀
+
+`df -hT` se filesystem ka overall status check karo. `du -sh` aur `du -xhd1` se identify karo kaunsi directory space consume kar rahi hai. Aur jab df/du match na karein, deleted-but-open files aur inode usage bhi investigate karo.
+
+💾 FREE Linux Disk Space Troubleshooting Cheat Sheet chahiye? Comment **DISK**. Resource DM mein receive karne ke liye @techtalk.desi ko follow karna mandatory hai.
+
+Save this for your next Linux server troubleshooting session and share it with a Linux learner!
