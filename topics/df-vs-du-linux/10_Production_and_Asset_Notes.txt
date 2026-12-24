@@ -1,0 +1,45 @@
+TECHTALK DESI — DF VS DU IN LINUX
+PRODUCTION AND ASSET NOTES
+
+SOURCE CHECK
+- Read the complete current master instruction file from techtalkcreation/techtalk.desi, branch main.
+- Inspected the live repository root, topics directory and an existing topic folder to confirm the naming convention.
+- Created this as an independent topic folder: topics/df-vs-du-linux/.
+
+CONTENT DECISIONS
+- Topic angle: why df and du can show different usage.
+- Selected text hook: “DF says 95% FULL… but DU can't find the space?”
+- Selected verbal hook: “Linux server par df bol raha hai disk almost full, lekin du mein utna data dikh hi nahi raha. Toh actual space gaya kahan?”
+- Estimated narration/video duration: approximately 75–90 seconds; final duration must be measured against the actual voice recording.
+- CTA keyword: DISK.
+- Promised free resource: Linux Disk Space Troubleshooting Cheat Sheet (TXT and PDF).
+
+TECHNICAL ACCURACY
+- df is filesystem-oriented; du traverses directory trees.
+- GNU-specific options are labelled as such.
+- df -i is inode usage.
+- lsof +L1 is presented as a diagnostic for deleted files still held open; lsof availability and permissions are prerequisites.
+- No claim is made that df and du must match.
+
+PRODUCTION LIMITATIONS IN THIS CHAT
+- The Claude Code runtime is not available here, so the named Claude skills (/effects, /glass, /ledger, /pop, /sketch, /terminal, /volt and audio-effects-for-video) were not invoked or inspected. The video prompt explicitly instructs Claude to inspect and invoke relevant installed skills, and to report unavailable skills honestly.
+- No Audio effects.zip was available in the supplied source material/runtime for auditioning or manifest creation.
+- The four Instagram reference Reels listed in the master prompt were not inspected in this task. Do not claim reference-inspired techniques were verified.
+- No video render was produced in this task. This package contains the content and a video-generation prompt, not a final MP4.
+- SFX selections are proposed as a sound-design approach only; no SFX asset is claimed as used.
+
+FILES
+- 01_Key_Audience_Insights.txt
+- 02_Selected_Hooks.txt
+- 03_Hinglish_Narration_Script.txt
+- 04_Retention_Analysis.txt
+- 05_Claude_Video_Generation_Prompt.txt
+- 06_SEO_Keywords.txt
+- 07_Instagram_Caption.txt
+- 08_Hashtags.txt
+- 09_Free_DM_Resource_Content.txt
+- 10_Production_and_Asset_Notes.txt
+- Linux_Disk_Space_Troubleshooting_Cheat_Sheet.pdf
+
+VALIDATION
+All text files are UTF-8, non-empty and topic-specific. The narration is a single Roman-script Hinglish block. Before publishing, check that the spoken brand name appears only once and the narration remains natural at the recorded pace.
