@@ -1,0 +1,27 @@
+TECHTALK DESI — DF VS DU IN LINUX
+RETENTION ANALYSIS
+
+SELECTED STRUCTURE
+Hook → Explain the difference → Demonstrate commands → Reveal the mismatch cause → Quick decision rule → CTA.
+
+OPENING CURIOSITY
+The viewer sees a realistic contradiction: df reports a nearly full filesystem while du appears to account for less space.
+
+VALUE DELIVERY
+Clarify that df reports filesystem-level statistics while du traverses directories and totals file usage. This prevents the common misconception that one command is wrong.
+
+PRACTICAL PROGRESSION
+1. df -hT: inspect mounted filesystem capacity and type.
+2. du -sh /var/log: inspect a directory total.
+3. du -xhd1 /var: locate large top-level directories without crossing filesystem boundaries (GNU du).
+4. lsof +L1: investigate deleted files still held open by processes.
+5. df -i: check inode exhaustion separately.
+
+REHOOK / PAYOFF
+The key turn is the deleted-but-open file: removing a filename does not release its blocks while a process still has the file open. This explains a real cause of df/du mismatch without claiming it is the only cause.
+
+ESTIMATED DURATION
+Approximately 75–90 seconds at a natural Hinglish pace. Align the final edit to the actual recorded voiceover.
+
+CENTRAL LESSON
+df answers “How full is this filesystem?”; du answers “Which visible directory tree is consuming space?”
