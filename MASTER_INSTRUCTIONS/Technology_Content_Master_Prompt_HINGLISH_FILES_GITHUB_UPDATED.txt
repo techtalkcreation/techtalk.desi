@@ -2173,7 +2173,8 @@ Follow these rules for every topic:
    folder: topics/<topic>/09_Free_DM_Resource_Content.pdf
    Hyv does this when Kartik says the topic is added (the "added" trigger),
    together with the audio and thumbnail, and pushes the PDF to the same
-   folder. The txt stays in the folder as the source file.
+   folder. Then Hyv deletes the txt from that folder in the same commit (see
+   item 5).
    The PDF design (what Hyv produces, and what the text is prepared for): A4
    pages, a brand header band showing the channel name, a big title and a
    topic line, clear section headings, commands and code in monospace boxes
@@ -2203,6 +2204,12 @@ Follow these rules for every topic:
    - DevOps: ci-cd
    - Networking: http-vs-https, dns-a-record-vs-cname-record
    - Security: ssh-key-vs-password-authentication
+5. Standing rule (Kartik's instruction): ChatGPT pushes the notes txt
+   (09_Free_DM_Resource_Content.txt). Hyv makes the PDF with the same base name,
+   pushes it and then deletes the notes txt in the same commit. After that only
+   the PDF exists in the repo (git history keeps the txt). The Drive upload uses
+   the PDF. If only the txt exists and the PDF is not made yet, report it and do
+   not upload the txt as final.
 
 ===============================================================================
 END OF PART L

@@ -24,7 +24,7 @@
 - 06_SEO_Keywords.txt
 - 07_Instagram_Caption.txt
 - 08_Hashtags.txt
-- 09_Free_DM_Resource_Content.txt
+- 09_Free_DM_Resource_Content.pdf
 - 10_Production_and_Asset_Notes.txt
 - sudo-vs-su-linux-admin-interview-cheat-sheet.pdf
 
