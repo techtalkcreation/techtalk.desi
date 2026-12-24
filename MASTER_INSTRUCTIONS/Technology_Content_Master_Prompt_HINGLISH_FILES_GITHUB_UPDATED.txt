@@ -2146,6 +2146,34 @@ The prompt's final quality check must require the same skills and SFX report.
 Do not claim a skill or sound was used unless it was actually invoked or is in
 the final mix.
 
+79. DM RESOURCE FILE NAMES AND CATEGORY FOR GOOGLE DRIVE AUTOMATION (MANDATORY)
+
+The Google Drive automation finds each topic's DM resources by fixed file
+names and fixed locations. Follow these rules for every topic:
+
+1. Free DM resource text goes in the topic folder with exactly this name:
+   topics/<topic>/09_Free_DM_Resource_Content.txt
+   If the topic offers no free resource, there is no 09 file. Do not create
+   an empty one.
+2. Any PDF cheat sheet sits in the topic root folder, not in a subfolder,
+   named like this: topics/<topic>/<Name>_Cheat_Sheet.pdf
+   Do not put a DM resource in any other folder.
+3. 10_Production_and_Asset_Notes.txt must contain one line with the topic's
+   category, in exactly one of these forms:
+   CATEGORY: Linux
+   CATEGORY: DevOps
+   CATEGORY: Networking
+   CATEGORY: Security
+   The Google Drive automation uses this line to put the topic in the right
+   Drive folder.
+4. Category mapping for the existing topics. For a new topic, choose the
+   category that fits its subject and write it in the 10 file:
+   - Linux: df-vs-du-linux, sudo-vs-su, hard-link-vs-soft-link-linux,
+     linux-boot-process
+   - DevOps: ci-cd
+   - Networking: http-vs-https, dns-a-record-vs-cname-record
+   - Security: ssh-key-vs-password-authentication
+
 ===============================================================================
 END OF PART L
 ===============================================================================
