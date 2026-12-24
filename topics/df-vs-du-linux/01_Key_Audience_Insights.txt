@@ -1,0 +1,31 @@
+TECHTALK DESI — DF VS DU IN LINUX
+KEY AUDIENCE INSIGHTS
+
+PRIMARY AUDIENCE
+- Linux learners, students and junior system administrators.
+- Cloud/DevOps engineers who troubleshoot full disks on Linux servers.
+- Interview candidates who know basic commands but need to explain the difference clearly.
+
+STRONGEST VIEWER PROBLEM
+A Linux server reports that a filesystem is almost full, but a quick directory check does not seem to account for all the used space.
+
+CORE QUESTION
+“df says the disk is full, but du shows less usage. Which command should I trust?”
+
+CONTENT ANGLE
+Teach the commands by showing that they answer two different questions: df reports filesystem capacity and usage; du estimates usage by traversing files and directories.
+
+LEARNING OUTCOMES
+1. Know what df and du measure.
+2. Choose the right command for a disk-space investigation.
+3. Use human-readable and directory-level options.
+4. Check inode exhaustion separately.
+5. Recognize common reasons for df/du mismatches, especially deleted-but-open files.
+
+ACCURACY GUARDRAILS
+- df reports filesystem-level statistics for mounted filesystems.
+- du walks directory trees and totals file space; permissions, mount boundaries and hard-link handling can affect what is counted.
+- du -x stays on one filesystem (GNU du).
+- df -i reports inode usage; inode exhaustion is different from byte capacity exhaustion.
+- A deleted file can continue consuming blocks while a process keeps it open. lsof +L1 can help identify such files when lsof is installed and permissions allow.
+- Do not claim df and du must return identical values; they measure from different perspectives.
