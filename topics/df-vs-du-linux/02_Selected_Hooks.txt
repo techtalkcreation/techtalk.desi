@@ -1,0 +1,11 @@
+TECHTALK DESI — DF VS DU IN LINUX
+SELECTED HOOKS
+
+SELECTED TEXT HOOK
+DF says 95% FULL… but DU can't find the space?
+
+SELECTED VERBAL HOOK
+“Linux server par df bol raha hai disk almost full, lekin du mein utna data dikh hi nahi raha. Toh actual space gaya kahan?”
+
+CONTENT PROMISE
+Understand what each command measures and how to investigate a real disk-space mismatch.
