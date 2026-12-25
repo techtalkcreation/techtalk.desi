@@ -1,0 +1,38 @@
+TOPIC: rsync vs scp
+SLUG: rsync-vs-scp
+CATEGORY: Linux
+REPOSITORY: techtalkcreation/techtalk.desi
+BRANCH: main
+DESTINATION: topics/rsync-vs-scp/
+
+DELIVERABLES
+- 01_Key_Audience_Insights.txt
+- 02_Selected_Hooks.txt
+- 03_Hinglish_Narration_Script.txt
+- 04_Retention_Analysis.txt
+- 05_Claude_Video_Generation_Prompt.txt
+- 06_SEO_Keywords.txt
+- 07_Instagram_Caption.txt
+- 08_Hashtags.txt
+- 09_Free_DM_Resource_Content.txt
+- 10_Production_and_Asset_Notes.txt
+
+TECHNICAL ACCURACY NOTES
+- Both tools can transfer data securely over SSH.
+- scp is positioned as a simple one-time copy utility.
+- rsync supports synchronization, file-list comparison and delta-transfer behavior.
+- Default rsync quick-check uses file size and modification time.
+- Do not claim rsync is always faster or always transfers only changed bytes.
+- Explain trailing slash semantics correctly.
+- --delete is destructive to destination-side extra files; warn clearly.
+- Modern OpenSSH scp uses SFTP by default.
+
+PRODUCTION STATUS
+- This response prepares the text deliverables and a Claude execution prompt; no video was rendered in this environment.
+- Claude must inspect the installed skills and report which were actually invoked. This response does not claim any Claude skill was invoked.
+- Audio effects.zip was not inspected in this content-authoring step. Claude must search for it and report if missing.
+- The four Instagram reference Reels were not watched in this step. Claude must attempt access and request uploaded exports if inaccessible.
+- No SFX assets are claimed as used.
+- Estimated narration duration: approximately 75–90 seconds.
+- Free DM resource: RSYNC command cheat sheet. Keyword: RSYNC.
+- Hyv should create the PDF from 09_Free_DM_Resource_Content.txt after the user's “added” trigger, then remove the TXT from the repository in the same commit as specified in the master instructions.
