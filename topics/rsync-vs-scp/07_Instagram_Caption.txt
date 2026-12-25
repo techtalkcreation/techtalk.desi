@@ -1,0 +1,11 @@
+Still using scp for every server transfer? 👀
+
+Both rsync and scp can securely copy files over SSH, but they solve slightly different problems.
+
+- scp: simple one-time file or folder copy.
+- rsync: repeated synchronization, incremental updates and backup workflows.
+- Be careful with --delete: it can remove files from the destination.
+
+Save this for your next Linux task.
+
+Want the FREE rsync command cheat sheet? Comment **RSYNC**. Follow @techtalk.desi to receive the resource through DM. Like and share with your Linux/DevOps friends!
