@@ -1,0 +1,25 @@
+Guys, server par folder transfer karte waqt har baar poora data dobara copy kar rahe ho? You might be using the wrong command.
+
+Meet scp and rsync. Dono SSH ke through files securely transfer kar sakte hain, but their use cases are different.
+
+scp is simple. Ek file ya folder ko remote server par copy karna hai, toh command straightforward hai:
+
+scp file.txt user@server:/backup/
+
+Folder copy karne ke liye -r use karo. One-time transfer ke liye scp is usually enough.
+
+But ab maan lo aap daily application backup ya deployment kar rahe ho. Folder mein thousands of files hain, aur har run mein sirf kuch files change hoti hain. Yahan rsync ka advantage aata hai.
+
+rsync source aur destination ko compare karke required changes transfer karta hai. By default, it uses file size and modification time to identify files that need updating; when transferring changed files, its delta-transfer algorithm can reduce the data sent.
+
+Example:
+
+rsync -avz ./app/ user@server:/var/www/app/
+
+Yahan -a archive mode hai, -v verbose output deta hai, aur -z data compress karta hai. Source ke end mein slash ka matlab hai folder ke andar ka content sync karna.
+
+One important warning: --delete destination ki extra files remove kar sakta hai. Use it only after checking the paths.
+
+So interview mein pooche, “When would you use rsync instead of scp?” Answer: scp for a simple copy; rsync for repeated synchronization, incremental updates and backup workflows.
+
+Aise practical Linux content ke liye Instagram par Tech Talk dot Desi ko follow karo. FREE rsync command cheat sheet chahiye toh comment RSYNC karo. DM mein resource paane ke liye page follow karna mandatory hai. Useful laga toh like aur share karna!
