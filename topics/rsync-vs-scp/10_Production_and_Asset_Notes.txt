@@ -14,7 +14,7 @@ DELIVERABLES
 - 06_SEO_Keywords.txt
 - 07_Instagram_Caption.txt
 - 08_Hashtags.txt
-- 09_Free_DM_Resource_Content.txt
+- 09_Free_DM_Resource_Content.pdf
 - 10_Production_and_Asset_Notes.txt
 
 TECHNICAL ACCURACY NOTES
@@ -33,6 +33,6 @@ PRODUCTION STATUS
 - Audio effects.zip was not inspected in this content-authoring step. Claude must search for it and report if missing.
 - The four Instagram reference Reels were not watched in this step. Claude must attempt access and request uploaded exports if inaccessible.
 - No SFX assets are claimed as used.
-- Estimated narration duration: approximately 75–90 seconds.
+- Narration duration: 119.1 seconds (measured from the approved MP3).
 - Free DM resource: RSYNC command cheat sheet. Keyword: RSYNC.
-- Hyv should create the PDF from 09_Free_DM_Resource_Content.txt after the user's “added” trigger, then remove the TXT from the repository in the same commit as specified in the master instructions.
+- The DM resource is the PDF 09_Free_DM_Resource_Content.pdf, made by Hyv from the 09 TXT. The TXT was removed from the repository in the same commit.

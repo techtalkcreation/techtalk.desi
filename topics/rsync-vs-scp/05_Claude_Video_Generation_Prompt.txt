@@ -1,10 +1,16 @@
 CLAUDE VIDEO-GENERATION PROMPT — RSYNC VS SCP
 
+TOPIC: RSYNC VS SCP IN LINUX
+DESTINATION: Instagram Reel | Independent topic | @techtalk.desi
+REEL FILE: RSYNC-vs-SCP-Linux-Instagram-Reel.mp4 at the topic root (topics/rsync-vs-scp/).
+AUDIO: Use the approved narration file topics/rsync-vs-scp/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 119.1 seconds). Do not generate a replacement voice.
+THUMBNAIL: topics/rsync-vs-scp/thumbnails/thumbnail-instagram-rsync-vs-scp-2026-12-25.png (already built; do not regenerate).
+
 Create a premium, technically accurate vertical technology Reel explaining “rsync vs scp” for beginners and working Linux/DevOps professionals.
 
 OUTPUT
 - Vertical 9:16, 1080x1920.
-- Target duration: approximately 75–90 seconds, aligned to the supplied narration.
+- Target duration: 119.1 seconds, the complete approved narration (measured 119.09 s). Do not shorten the narration to fit an edit; align the final duration to the actual voiceover rather than padding or rushing it.
 - Use the supplied narration file unchanged as the only voiceover.
 - Do not generate a replacement voice.
 - High-quality cinematic 3D visuals, crisp typography, readable terminal UI and professional sound design.
@@ -28,17 +34,18 @@ TECHNICAL ACCURACY
 - Do not invent benchmark numbers.
 
 SCENE-BY-SCENE VISUAL DIRECTION
-1. Hook (0–6s): A dramatic server-room corridor. A glowing folder is copied repeatedly; duplicate data blocks stack up. Large kinetic text: “COPYING EVERYTHING AGAIN?”
-2. Introduce tools (6–15s): Two sleek command panels appear: SCP and RSYNC. Show a secure SSH tunnel connecting a Linux workstation to a remote server. Label both “Secure transfer over SSH”.
-3. scp example (15–27s): Close-up terminal animation types the scp command. A single file travels as a clean data stream to /backup. Then show -r copying a directory tree. Keep commands fully legible.
-4. rsync difference (27–47s): Visualize source and destination directory trees side by side. Matching files align; changed/new files illuminate. Show only required updates being transferred. Add a small label: “Size + modification-time checks by default”. Then visualize delta transfer as matching blocks reused and differing blocks sent, without implying this happens identically in every scenario.
-5. Practical command (47–60s): Display rsync -avz command. Animate archive preservation, verbose output and compression labels. Zoom into ./app/ and show its contents syncing into the destination.
-6. Safety + interview payoff (60–72s): Red caution label beside --delete: “Can remove destination files”. Then a clean decision graphic: “One-time copy → scp” / “Repeated sync & backups → rsync”.
-7. CTA end card (final seconds): Keep the technical visual identity. Display “Comment RSYNC for the FREE rsync command cheat sheet”, “Follow to receive it in DM”, and the exact handle “@techtalk.desi”. Include subtle comment-to-DM animation and restrained Like/Share prompts.
+1. Hook (0–10s): A dramatic server-room corridor. A glowing folder is copied repeatedly; duplicate data blocks stack up. Large kinetic text: “COPYING EVERYTHING AGAIN?”
+2. Introduce tools (10–24s): Two sleek command panels appear: SCP and RSYNC. Show a secure SSH tunnel connecting a Linux workstation to a remote server. Label both “Secure transfer over SSH”.
+3. scp example (24–43s): Close-up terminal animation types the scp command. A single file travels as a clean data stream to /backup. Then show -r copying a directory tree. Keep commands fully legible.
+4. rsync difference (43–75s): Visualize source and destination directory trees side by side. Matching files align; changed/new files illuminate. Show only required updates being transferred. Add a small label: “Size + modification-time checks by default”. Then visualize delta transfer as matching blocks reused and differing blocks sent, without implying this happens identically in every scenario.
+5. Practical command (75–95s): Display rsync -avz command. Animate archive preservation, verbose output and compression labels. Zoom into ./app/ and show its contents syncing into the destination.
+6. Safety + interview payoff (95–109s): Red caution label beside --delete: “Can remove destination files”. Then a clean decision graphic: “One-time copy → scp” / “Repeated sync & backups → rsync”.
+7. CTA end card (109–119s): Keep the technical visual identity. Display “Comment RSYNC for the FREE rsync command cheat sheet”, “Follow to receive it in DM”, and the exact handle “@techtalk.desi”. Include subtle comment-to-DM animation and restrained Like/Share prompts.
 
 EDITING AND AUDIO
 - Use purposeful cuts, camera push-ins, terminal close-ups, match transitions between directory trees and data blocks, and kinetic typography synchronized to the narration.
 - Keep terminal commands large enough to read on a phone.
+- No subtitles or captions in the video. The narration and the on-screen command text carry the message.
 - Narration remains dominant and unchanged. Music and SFX must stay below the voice.
 - Use whooshes only on meaningful scene transitions, clicks only on visible terminal/UI actions, and a restrained riser for the rsync reveal. Never cover spoken command flags or technical terms with SFX.
 - Do not claim any supplied sound asset was used unless it is present in the final mix.
