@@ -1,0 +1,19 @@
+KEY AUDIENCE INSIGHTS — RSYNC VS SCP
+
+Primary audience problem:
+People know both commands copy files over SSH, but are unsure which one to use for routine server transfers, large directories, backups and repeated deployments.
+
+Likely questions:
+- Which command is better for copying a large folder?
+- Does rsync copy the entire file every time?
+- Can either command resume an interrupted transfer?
+- What does the trailing slash in an rsync source path change?
+
+Common misconception:
+rsync is not automatically faster in every situation. Its biggest advantage is efficient synchronization, especially when the destination already contains similar data or only a subset has changed.
+
+Central lesson:
+Use scp for straightforward one-time secure copies. Use rsync when you need repeatable synchronization, incremental transfers, progress visibility or flexible preservation options.
+
+Audience level:
+Beginner-friendly explanation with practical Linux administration and DevOps deployment examples.
