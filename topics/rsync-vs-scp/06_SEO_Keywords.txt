@@ -1,0 +1,1 @@
+rsync vs scp, Linux file transfer, rsync command, scp command, secure file transfer over SSH, Linux server administration, rsync archive mode, rsync incremental sync, Linux backup commands, DevOps deployment, remote file copy, Linux interview questions, rsync vs scp difference
