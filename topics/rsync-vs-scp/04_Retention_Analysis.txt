@@ -1,0 +1,23 @@
+RETENTION ANALYSIS — RSYNC VS SCP
+
+Chosen structure: Hook → familiar problem → simple comparison → practical rsync example → caution → interview payoff → CTA.
+
+Opening curiosity:
+The hook challenges the habit of repeatedly copying unchanged data.
+
+Value sequence:
+1. Establishes that both tools can transfer files securely over SSH.
+2. Shows scp's simple one-time copy use case.
+3. Introduces a repeated deployment/backup scenario where rsync is useful.
+4. Explains archive, verbose and compression flags plus trailing-slash behavior.
+
+Rehook:
+The shift from a simple one-time copy to a daily deployment makes the viewer reconsider which tool fits the job.
+
+Payoff:
+A concise interview-ready decision rule: scp for straightforward copies; rsync for synchronization and incremental updates.
+
+Accuracy guard:
+Do not claim rsync always transfers only changed bytes or is always faster. Its default file-list comparison uses size and modification time; delta transfer can reduce data for changed files. A first transfer may still need to send all content.
+
+Estimated narration duration: approximately 75–90 seconds at a natural conversational pace.
