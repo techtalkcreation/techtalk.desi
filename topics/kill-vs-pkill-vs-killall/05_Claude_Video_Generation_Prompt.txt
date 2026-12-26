@@ -1,0 +1,107 @@
+TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
+TOPIC: kill vs pkill vs killall
+CATEGORY: Linux
+FORMAT: Vertical 9:16, 1080x1920
+TARGET DURATION: Approximately 75–90 seconds; align the final edit to the actual supplied narration.
+
+ROLE
+Create a premium, high-retention Linux technology Reel. Act as a technology documentary filmmaker, Linux technical educator, 3D motion-graphics artist, VFX supervisor and professional editor. The result must feel polished and cinematic, not like a slideshow or generic AI template.
+
+CORE TEACHING OBJECTIVE
+Teach the precise difference:
+- kill: sends a signal to a process identified by PID.
+- pkill: sends a signal to processes selected by name/pattern and optional filters.
+- killall: on Linux, sends a signal to all processes matching the supplied process name.
+Explain that kill sends SIGTERM by default when no signal is specified. SIGTERM requests graceful termination; SIGKILL (-9) forces termination and prevents normal cleanup, so it should be a last resort.
+Do not imply these commands are interchangeable or that killall has identical behavior on every Unix-like operating system. This video is Linux-focused; mention that implementations/options vary across systems.
+
+SCENE-BY-SCENE PLAN
+1. Hook — Show a realistic Linux production terminal and several process cards. One process is highlighted while the others remain active. Large kinetic text: “PID or PROCESS NAME?” Support the spoken hook; do not show a fake terminal command.
+2. kill — Camera pushes into one process card with PID 2450. Animate a signal packet travelling to that exact PID. Display the real command: kill 2450 and label “SIGTERM by default”. Then briefly show kill -9 2450 with a clear LAST RESORT warning. Explain graceful request versus forced termination.
+3. pkill — Transition from one PID to a process-name search field. Show the real commands pkill -TERM nginx, pkill -x worker, and pkill -u appuser worker as examples. Make clear that name/pattern and filters determine which processes match. Do not fabricate terminal output.
+4. killall — Show several process instances with the same name being selected together. Display killall nginx. Label “all matching process names (Linux)”. Make the scope visually obvious.
+5. Practical scenario — A server worker is stuck. Show pgrep -a worker for inspection, then a carefully chosen termination command, followed by verification with pgrep -a worker. Do not invent output or claim the process definitely exits. The narration says to verify the result.
+6. Payoff and end card — Three clean animated columns: “kill → PID”, “pkill → name/pattern + filters”, “killall → all matching names”. Then CTA card: “Comment PROCESS for the FREE Linux Process Management Cheat Sheet” and “Follow to receive it in DM”. Show @techtalk.desi clearly. State that following is mandatory to receive the free resource through DM.
+
+TECHNICAL ACCURACY
+- Commands must be valid Linux examples.
+- kill 2450 sends SIGTERM by default in a typical Linux shell/coreutils environment.
+- pkill and pgrep are commonly provided by procps-ng on Linux.
+- pkill -x worker requests an exact process-name match; pkill -u appuser worker filters by effective user.
+- killall nginx from the Linux psmisc implementation targets processes matching the name.
+- Avoid demonstrating broad or destructive patterns such as pkill -f against an unreviewed pattern.
+- Never use kill -9 as the first recommendation.
+- Do not show fake PIDs as if they were observed on a real machine; label sample values as examples.
+- Encourage inspecting the target before sending a signal.
+
+VISUAL DIRECTION
+Use photorealistic server-room macro shots, 3D process cards, animated PID labels, signal-wave visualizations, process-tree diagrams, terminal close-ups and crisp motion graphics. Use layered parallax, depth, restrained volumetric lighting, dark technology base with teal and orange accents, kinetic typography, purposeful camera moves and clean technical callouts. Keep each scene visually distinct and never hold a static layout for more than about 5 seconds. Do not let effects obscure commands or key terms.
+
+EDITING AND AUDIO
+Use the supplied final narration as the single source of truth. Do not rewrite, replace or generate another voiceover. Time every visual to the actual spoken words. Narration remains dominant; music and SFX stay below it. Use sound only when it matches a visible action.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+Before production, inspect the available Claude skills /effects, /glass,
+/ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md
+instructions and invoke every relevant available skill using its exact
+installed invocation name. Do not invent skill names or capabilities. Report
+any unavailable skill honestly.
+
+Search the project and the configured skills directories for the user's Audio
+effects.zip. If found, extract it safely into a new directory (for example
+assets/audio_sfx/) without overwriting existing files. Create an audio manifest
+with ffprobe for every extracted file (filename, type, duration, sample rate,
+channels, functional category). Audition the candidate effects and use only
+those that genuinely fit. Never select a sound from its filename alone.
+
+The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and use its sound-effect library and instructions for all sound effects; use Audio effects.zip only as a fallback if the skill provides no library. If the skill is not installed, say so honestly and do not claim it was used. The final report must list audio-effects-for-video among the skills actually invoked.
+
+VIDEO QUALITY AND FILE SIZE: The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome, so never shrink it or compress it hard to make it smaller. Do not deliver a low-quality or low-bitrate video or simple low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17, slow or medium preset), sharp text and diagrams, smooth motion and polished, detailed animation in every scene. Check the final file with ffprobe, and in the final report state the file size in MB, resolution, frame rate and video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before calling it done.
+
+Sync effects only to visible actions: whooshes to motion peaks, clicks to visible UI or terminal actions, risers to the reveal. Never place any sound over key technical terms such as inode, hard link, soft link, symlink or path. The narration stays unchanged and dominant; music and SFX stay below the voice.
+If the ZIP or any effect is absent, say so and use restrained available alternatives.
+
+Final report: state the skills actually invoked, the SFX files actually used in the final mix (or none), any unavailable skill or missing ZIP, the measured final duration, resolution, and any limitations. Do not claim a skill or sound was used unless it was actually invoked or is in the final mix.
+
+The prompt's final quality check must require the same skills and SFX report.
+Do not claim a skill or sound was used unless it was actually invoked or is in the final mix.
+
+ANIMATION AND DESIGN QUALITY (MANDATORY)
+This applies to ALL videos (series, standalone, desi), not only standalone:
+every Marathi series episode (Long and Short), every Marathi standalone video,
+and every desi reel or video. Never make a video with simple animations or
+plain designs.
+- NOT ALLOWED: flat text on a plain background, slideshow-style images,
+  default or template slides, fade-only transitions, any static scene longer
+  than 5 seconds, decorative animation that explains nothing.
+- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and
+  orange accents), kinetic typography with easing, step-by-step diagrams that
+  build piece by piece, terminal typing with real commands and real output
+  only, icons and labels, animated sticky notes, callouts and arrows, camera
+  zoom and pan, purposeful transitions, micro-animations on key moments,
+  sound effects synced to visible actions, every scene visually distinct, and
+  no single layout held longer than about 10 to 15 seconds.
+- STILL REQUIRED: the narration stays unchanged and dominant; animation is
+  timed to the real final audio, never guessed.
+- QUALITY CHECK: list the animation techniques used in each section, flag any
+  static scene over 5 seconds, fix it before delivering, and report the result
+  in the final report.
+
+REFERENCE REEL ACCESS LIMITATION
+The four reference Reel URLs in the master instructions could not be opened in the available browser environment. Do not claim to have inspected them or infer their editing style. Ask the creator to provide the four video files or screen recordings before attempting a reference-specific style match. Continue this topic using the visual requirements in this prompt and the master instructions.
+
+PRODUCTION WORKFLOW
+1. Inspect the topic folder and preserve existing files.
+2. Inspect installed skills and read their actual instructions; use only relevant skills and report unavailable ones honestly.
+3. Locate Audio effects.zip and extracted assets; create an ffprobe manifest and audition candidates where possible.
+4. Research and validate all Linux command behavior.
+5. Generate the narration audio from the supplied narration text without changing it.
+6. Build the scene timeline and sound-design blueprint, including scene range, spoken phrase, visual action, motion, text, SFX filename or none, timing and relative level.
+7. Create the full video with original visuals, not a slideshow.
+8. Watch and listen to the complete export; correct all issues.
+9. Check duration, 1080x1920 resolution, frame rate, bitrate, audio sync, text legibility and safe areas.
+10. Report the final file size, duration, resolution, frame rate, bitrate, skills actually invoked, SFX actually used, missing assets and limitations.
+
+DELIVERABLE
+Render the complete MP4; do not stop at a storyboard or sample. If this environment cannot render the video, state that clearly rather than claiming completion.
