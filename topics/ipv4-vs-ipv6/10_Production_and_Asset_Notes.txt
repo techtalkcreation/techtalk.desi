@@ -1,0 +1,45 @@
+TOPIC: IPv4 vs IPv6
+FOLDER: topics/ipv4-vs-ipv6/
+CATEGORY: Networking
+BRANCH: main
+
+DELIVERABLES
+- 01_Key_Audience_Insights.txt — likely audience problems and learning payoff.
+- 02_Selected_Hooks.txt — selected text hook, verbal hook and central lesson.
+- 03_Hinglish_Narration_Script.txt — one continuous Roman-script Hinglish narration.
+- 04_Retention_Analysis.txt — chosen retention structure and payoff.
+- 05_Claude_Video_Generation_Prompt.txt — topic-specific cinematic production prompt.
+- 06_SEO_Keywords.txt — comma-separated search keywords.
+- 07_Instagram_Caption.txt — caption with matching IPGUIDE resource CTA.
+- 08_Hashtags.txt — relevant hashtags.
+- 09_Free_DM_Resource_Content.txt — complete IPv4 vs IPv6 cheat sheet text. Claude must create the PDF from this text and upload the PDF to Google Drive only, then publish the public PDF link file and follow the prescribed verification/deletion sequence.
+- 10_Production_and_Asset_Notes.txt — this file.
+
+CONTENT / TECHNICAL NOTES
+- The topic is categorized as Networking.
+- Chosen keyword: IPGUIDE.
+- Promised free resource: IPv4 vs IPv6 Cheat Sheet.
+- The narration, caption, end-card and resource use the same keyword and resource name.
+- Technical points checked against IETF RFC 8200 and current AWS VPC documentation. See source links in the production prompt and resource.
+- Avoid claims that IPv6 is inherently faster or secure by default.
+- Use documentation address examples (192.0.2.10 and 2001:db8::10) in graphics and demonstrations.
+- Explain dual-stack, DNS A/AAAA, NDP, SLAAC/DHCPv6 and explicit IPv6 firewall policy accurately.
+
+PRODUCTION STATUS
+- Text deliverables prepared for Claude video production.
+- No MP4 rendered in this task.
+- Claude must inspect/invoke the required installed skills and report actual availability and usage.
+- Search for Audio effects.zip and create an audio manifest if present; do not claim it was found unless verified.
+- The four Instagram reference Reels must be opened and inspected as actual video. If inaccessible, ask Kartik to upload the four files or screen recordings; do not claim they were analyzed.
+- No SFX file is claimed as used.
+- No PDF is claimed as created or uploaded. Claude must generate it from 09_Free_DM_Resource_Content.txt and follow section 79's Google Drive/GitHub link-file workflow.
+- Final video duration must fit the narration and the topic's dynamic duration; estimate 85–100 seconds, then measure the rendered file.
+- Final render report must include measured duration, resolution, frame rate, bitrate, file size, skills actually invoked, SFX actually used, missing assets and limitations.
+
+QUALITY CHECK
+- Verify every IP address and route prefix character by character.
+- Confirm the narration remains natural Roman-script Hinglish and contains one spoken “Tech Talk dot Desi” mention only.
+- Confirm end-card, caption and narration all say IPGUIDE and offer the same free cheat sheet.
+- Confirm the follow condition is explicit: following is mandatory to receive the resource through DM.
+- Confirm IPv4 and IPv6 firewall policy are both covered.
+- Do not publish unverified claims, empty files or placeholders.
