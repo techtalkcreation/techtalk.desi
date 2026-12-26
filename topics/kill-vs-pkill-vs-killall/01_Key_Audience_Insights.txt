@@ -1,0 +1,21 @@
+TOPIC: kill vs pkill vs killall
+CATEGORY: Linux
+
+KEY AUDIENCE INSIGHTS
+
+- Beginners often assume kill, pkill and killall all do exactly the same thing.
+- The biggest practical confusion is knowing whether a command expects a PID, a process name or a pattern.
+- Administrators need a safe way to stop one process, matching processes, or every process with a selected name.
+- A common production mistake is jumping straight to SIGKILL (-9), instead of allowing graceful shutdown first.
+- Interview value: explain the targeting difference, signal behavior, and how to verify the process after sending a signal.
+
+CENTRAL LESSON
+Choose the command based on how you identify the target:
+- kill = process ID (PID)
+- pkill = process name/pattern and optional filters
+- killall = all matching process names on Linux
+
+REAL-WORLD ANGLE
+A Linux server has a stuck worker process. First identify the exact target, send SIGTERM, verify whether it exits, and use SIGKILL only as a last resort.
+
+TechTalk Desi | @techtalk.desi
