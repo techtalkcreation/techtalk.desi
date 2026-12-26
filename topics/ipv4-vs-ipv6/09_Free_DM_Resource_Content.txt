@@ -1,0 +1,167 @@
+IPv4 vs IPv6 — Networking Cheat Sheet
+A practical comparison and revision guide for students, network engineers and cloud professionals.
+
+1. What Is an IP Address?
+An Internet Protocol (IP) address identifies a network interface at the IP layer so packets can be delivered across networks. An IP address is not the same as a DNS name or a MAC address.
+- IP address: logical network-layer address.
+- MAC address: link-layer identifier used on a local network segment.
+- DNS name: human-readable name resolved to one or more IP addresses.
+
+2. IPv4 at a Glance
+- Address size: 32 bits.
+- Common notation: four decimal octets separated by dots.
+- Example: 192.0.2.10 (documentation example address).
+- Theoretical address space: 2^32 = 4,294,967,296 values.
+- Not every value is available for public unicast use; special-purpose and private ranges exist.
+- IPv4 uses broadcast in some local-network functions.
+- IPv4 commonly uses ARP for IPv4-to-link-layer address resolution on a local network.
+- IPv4 header includes a header checksum and has a variable length (minimum 20 bytes).
+
+3. IPv6 at a Glance
+- Address size: 128 bits.
+- Common notation: eight groups of hexadecimal digits separated by colons.
+- Full example: 2001:db8:0000:0000:0000:0000:0000:0010.
+- Compressed example: 2001:db8::10.
+- Leading zeroes in each group may be omitted.
+- One consecutive run of all-zero groups may be compressed using :: once in an address.
+- IPv6 has no broadcast address; multicast and anycast are used for relevant delivery patterns.
+- IPv6 uses Neighbor Discovery (NDP), carried by ICMPv6, rather than ARP.
+- IPv6 base header is fixed at 40 bytes; optional information is carried in extension headers.
+- IPv6 base header has no header checksum.
+
+4. Quick Comparison
+Characteristic | IPv4 | IPv6
+Address length | 32 bits | 128 bits
+Notation | Dotted decimal | Colon-separated hexadecimal
+Example | 192.0.2.10 | 2001:db8::10
+Theoretical space | 2^32 | 2^128
+Local address resolution | ARP | Neighbor Discovery (ICMPv6)
+Broadcast | Supported | No broadcast; uses multicast/anycast
+DNS record | A | AAAA
+Default route | 0.0.0.0/0 | ::/0
+Hop field | TTL | Hop Limit
+Header checksum | Present | Not in base header
+Address configuration | Static or DHCPv4 | Static, SLAAC and/or DHCPv6
+
+5. Why IPv6 Was Introduced
+The internet expanded beyond the practical supply of globally usable IPv4 addresses. IPv6 provides a vastly larger address space and supports hierarchical addressing and autoconfiguration.
+- NAT and private IPv4 addressing helped extend IPv4 deployment, but add address translation and operational complexity in many designs.
+- IPv6 reduces address scarcity and often removes the need for address translation between globally addressed endpoints.
+- IPv6 is a long-term protocol transition, not an overnight replacement of IPv4.
+
+6. IPv6 Address Compression
+Original:
+2001:0db8:0000:0000:0000:0000:0000:0010
+Step 1 — Remove leading zeroes in each group:
+2001:db8:0:0:0:0:0:10
+Step 2 — Compress one consecutive run of zero groups:
+2001:db8::10
+Important: :: can appear only once in a single IPv6 address, because using it twice would make the number of omitted groups ambiguous.
+
+7. Address Configuration
+- SLAAC (Stateless Address Autoconfiguration): a host can use IPv6 Router Advertisements to form its own address according to the network prefix and interface identifier/privacy-address behavior.
+- DHCPv6: a network can use DHCPv6 to provide addresses and/or other configuration information, depending on the deployment.
+- SLAAC and DHCPv6 are not mutually exclusive in every design; the exact combination depends on router advertisements and network policy.
+- IPv6 link-local addresses commonly use the fe80::/10 range and are important for local-link communication and Neighbor Discovery.
+
+8. DNS and Routing
+- DNS A records map a hostname to an IPv4 address.
+- DNS AAAA records map a hostname to an IPv6 address.
+- IPv4 default route: 0.0.0.0/0.
+- IPv6 default route: ::/0.
+- A host may have both address families and separate routing decisions.
+- A DNS response does not guarantee connectivity; the client, route, firewall and destination service must all support the selected address family.
+
+9. Dual-Stack and Migration
+Dual-stack means IPv4 and IPv6 operate side by side on a host or network. They have independent addresses and routing.
+- Confirm that routers, firewalls, load balancers, DNS, operating systems and applications support IPv6.
+- Add IPv6 routes and firewall policies deliberately; do not assume IPv4 rules automatically protect IPv6 traffic.
+- Monitor both address families.
+- Test DNS A and AAAA answers, reachability, application behavior and logging.
+- Use translation or tunneling mechanisms only where the architecture requires them.
+- Avoid a “big bang” migration when a staged dual-stack rollout is safer.
+
+10. Practical Linux Commands
+Show IPv4 addresses:
+ip -4 addr
+
+Show IPv6 addresses:
+ip -6 addr
+
+Show IPv6 routes:
+ip -6 route
+
+Test IPv4 reachability:
+ping -4 example.com
+
+Test IPv6 reachability:
+ping -6 example.com
+
+Force curl to use IPv4:
+curl -4 https://example.com
+
+Force curl to use IPv6:
+curl -6 https://example.com
+
+Check DNS A and AAAA records (if dig is installed):
+dig A example.com
+dig AAAA example.com
+
+Note: Results depend on local DNS, network connectivity, firewall policy and whether the destination publishes and serves the requested address family.
+
+11. AWS Cloud Example
+An Amazon VPC can be configured for dual-stack operation by associating IPv4 and IPv6 CIDR blocks and assigning addresses to supported subnets and resources.
+- A dual-stack EC2 workload can have IPv4 and IPv6 connectivity.
+- IPv4 and IPv6 routes are separate. A common IPv4 internet route is 0.0.0.0/0; an IPv6 internet route is ::/0.
+- AWS uses an internet gateway for internet routing; outbound-only IPv6 designs can use an egress-only internet gateway.
+- A NAT gateway is commonly used for private-subnet IPv4 egress. IPv6 egress-only routing does not require NAT in the same way.
+- Check current AWS service and endpoint IPv6 support before choosing an IPv6-only architecture; support is not identical across every service.
+
+12. Security Checklist
+- Review security groups, network ACLs and host firewall rules for IPv6 explicitly.
+- Do not assume IPv4 firewall rules cover IPv6.
+- Monitor IPv6 traffic and include it in logs, alerts and incident response.
+- Validate exposed services and listening addresses.
+- Keep router advertisements and Neighbor Discovery behavior under appropriate network controls.
+- Remember: IPv6 is not automatically secure, and NAT is not a substitute for a firewall.
+
+13. Interview Questions and Strong Answers
+Q1. What is the main difference between IPv4 and IPv6?
+Answer: IPv4 uses 32-bit addresses, while IPv6 uses 128-bit addresses. IPv6 was designed to provide a much larger address space and includes changes to packet handling and address configuration.
+
+Q2. Why was IPv6 required?
+Answer: The growth of internet-connected devices made globally usable IPv4 addresses scarce. IPv6 provides a vastly larger address space and supports scalable network design.
+
+Q3. Does IPv6 use ARP?
+Answer: No. IPv6 uses Neighbor Discovery Protocol, which is based on ICMPv6, for functions such as neighbor address resolution and router discovery.
+
+Q4. What is dual-stack?
+Answer: Dual-stack runs IPv4 and IPv6 together. A device or network can communicate using either protocol when DNS, routing, firewall and service support are available.
+
+Q5. Is IPv6 faster and more secure than IPv4?
+Answer: Not automatically. Performance depends on routing, peering, network conditions and implementation. Security depends on correct firewall policy, host hardening, monitoring and configuration for both protocols.
+
+Q6. What is the difference between A and AAAA DNS records?
+Answer: An A record returns an IPv4 address; an AAAA record returns an IPv6 address.
+
+Q7. What is SLAAC?
+Answer: Stateless Address Autoconfiguration lets an IPv6 host configure an address using information advertised by the router, without requiring a DHCPv6 server for address assignment in that configuration.
+
+Q8. What is the IPv6 default route?
+Answer: ::/0. The IPv4 default route is 0.0.0.0/0.
+
+14. Quick Revision
+- IPv4 = 32 bits, dotted decimal, ARP, A record, TTL, 0.0.0.0/0.
+- IPv6 = 128 bits, hexadecimal groups, NDP/ICMPv6, AAAA record, Hop Limit, ::/0.
+- IPv6 has no broadcast; multicast and anycast cover relevant delivery patterns.
+- IPv6 supports SLAAC and DHCPv6-based configurations.
+- Dual-stack allows gradual coexistence.
+- Always configure and monitor IPv6 security policy explicitly.
+
+15. Official References
+- IETF RFC 8200 — Internet Protocol, Version 6 (IPv6) Specification: https://datatracker.ietf.org/doc/html/rfc8200
+- Amazon VPC — IP addressing for your VPCs and subnets: https://docs.aws.amazon.com/vpc/latest/userguide/vpc-ip-addressing.html
+- Amazon VPC — Compare IPv4 and IPv6: https://docs.aws.amazon.com/vpc/latest/userguide/ipv4-ipv6-comparison.html
+- Amazon VPC — IPv6 support and migration: https://docs.aws.amazon.com/vpc/latest/userguide/vpc-migrate-ipv6.html
+
+TechTalk Desi | @techtalk.desi
