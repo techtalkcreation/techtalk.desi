@@ -1,0 +1,10 @@
+TOPIC: kill vs pkill vs killall
+
+SELECTED TEXT HOOK
+Wrong process? One command can stop more than you intended.
+
+SELECTED VERBAL HOOK
+“Linux mein process stop karna hai, but PID ya process name ka confusion hai? kill, pkill aur killall ka difference samjho.”
+
+CONTENT ANGLE
+A practical decision guide: target by PID, by process name/pattern, or by all matching process names.
