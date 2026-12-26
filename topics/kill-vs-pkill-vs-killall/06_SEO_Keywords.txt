@@ -1,0 +1,1 @@
+kill command Linux, pkill command Linux, killall command Linux, Linux process management, Linux signals, SIGTERM, SIGKILL, Linux PID, process termination Linux, pgrep command, Linux system administration, Linux commands for beginners, Linux interview questions, Linux troubleshooting
