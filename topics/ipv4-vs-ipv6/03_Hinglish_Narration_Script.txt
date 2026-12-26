@@ -1,0 +1,15 @@
+Every device connected to a network needs an IP address. But here's the problem: IPv4 ke addresses limited hain, aur internet par devices continuously badh rahe hain.
+
+IPv4 uses 32 bits, written as four decimal numbers, like 192.0.2.10. Its theoretical address space is about 4.3 billion addresses. Publicly usable addresses are fewer because some ranges are reserved.
+
+IPv6 changes the game with 128-bit addresses. Example: 2001:db8::10. It gives an enormous address space, so networks can scale without depending on address sharing in the same way as IPv4.
+
+But the difference is not just address length. IPv4 commonly uses ARP to discover devices on a local network. IPv6 uses Neighbor Discovery Protocol through ICMPv6. IPv6 can also configure addresses using SLAAC, while DHCPv6 is another option.
+
+And remember, IPv6 is not automatically faster or more secure. Firewalls and correct routing rules are still essential. IPv4 uses 0.0.0.0/0 for the default route; IPv6 uses ::/0. DNS uses A records for IPv4 and AAAA records for IPv6.
+
+Real-world example: an AWS VPC can run in dual-stack mode, where an EC2 instance communicates using both IPv4 and IPv6. Teams can migrate gradually instead of switching everything overnight.
+
+So, IPv4 is not disappearing tomorrow. Engineers need to understand both protocols, test DNS, routes and firewall rules, and verify application support.
+
+Aise practical networking explainers ke liye Tech Talk dot Desi ko follow karo. Free IPv4 vs IPv6 cheat sheet chahiye toh comment IPGUIDE karo. DM mein resource paane ke liye page follow karna mandatory hai. Video useful laga toh like aur share zaroor karna!
