@@ -1,0 +1,13 @@
+Linux mein process stop karna hai, but PID ya process name ka confusion hai? kill, pkill aur killall ka difference samjho.
+
+First, kill command. Isme aap process ka PID provide karte ho. For example, kill 2450 sends SIGTERM by default. Matlab process ko politely shutdown hone ka request milta hai. Agar specific signal bhejna ho, use kill -9 2450, but SIGKILL ko last option rakho because process cleanup nahi kar paata.
+
+Now pkill. Isme PID yaad rakhne ki zaroorat nahi. Aap process name ya pattern se target kar sakte ho. For example, pkill -TERM nginx matching process name ko signal bhejta hai. Exact name match ke liye pkill -x worker use karo. Aur -u option se specific user ke processes target kar sakte ho.
+
+Third, killall. Linux par killall nginx naam ke saare matching nginx processes ko signal bhejta hai. So ek single PID nahi, process name ke basis par multiple processes target hote hain.
+
+Real server scenario: agar ek stuck worker ko stop karna hai, pehle pgrep -a worker se processes identify karo. Phir exact PID ke saath kill use karo, ya carefully filtered pkill. Signal bhejne ke baad verify karo ki process exit hua ya nahi.
+
+Agar interviewer pooche, main difference kya hai? Answer simple hai: kill uses PID, pkill uses process name or pattern with filters, and killall targets all processes matching a name. Also, command behavior can vary across Unix-like systems, so check the system's man page.
+
+Aise hi practical Linux content ke liye Tech Talk dot Desi ko follow karo. FREE Linux Process Management Cheat Sheet chahiye toh comment mein PROCESS likho. Resource DM mein paane ke liye page follow karna mandatory hai. Video useful laga ho toh like aur share zaroor karna.
