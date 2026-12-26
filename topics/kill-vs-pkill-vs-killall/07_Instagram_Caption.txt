@@ -1,0 +1,14 @@
+kill, pkill aur killall same nahi hain. The real difference is how you select the process: PID, process name/pattern, ya all matching names.
+
+Quick rule:
+- kill → PID
+- pkill → process name/pattern + filters
+- killall → all matching process names on Linux
+
+Production tip: pehle process identify karo, graceful SIGTERM bhejo, aur SIGKILL ko last resort rakho.
+
+FREE Linux Process Management Cheat Sheet chahiye? Comment PROCESS. DM mein resource receive karne ke liye page follow karna mandatory hai.
+
+Follow TechTalk Desi for practical Linux and DevOps content. Save and share this with someone learning Linux.
+
+@techtalk.desi
