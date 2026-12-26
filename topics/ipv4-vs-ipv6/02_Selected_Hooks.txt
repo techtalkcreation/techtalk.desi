@@ -1,0 +1,13 @@
+TOPIC: IPv4 vs IPv6
+
+SELECTED TEXT HOOK
+Your IP address has a limit. IPv6 removes that bottleneck.
+
+SELECTED VERBAL HOOK
+“Every device needs an IP address. But what happens when the internet starts running out of them?”
+
+CONTENT ANGLE
+Explain the address-space problem first, then compare the formats and show how networks transition using dual-stack.
+
+CENTRAL LESSON
+IPv4 uses 32-bit addresses; IPv6 uses 128-bit addresses. The operational transition involves addressing, DNS, routing, neighbor discovery and security policy—not just a new format.
