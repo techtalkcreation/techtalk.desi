@@ -1,0 +1,22 @@
+TOPIC: kill vs pkill vs killall
+
+CHOSEN STRUCTURE
+Hook → Targeting confusion → Three-command comparison → Practical server workflow → Interview-ready payoff → CTA.
+
+OPENING CURIOSITY
+The hook frames a common risk: stopping the wrong process because the user confuses PID-based and name-based targeting.
+
+VALUE SEQUENCE
+- kill: PID-based targeting; default signal is SIGTERM.
+- pkill: name/pattern-based targeting with useful filters such as -u and exact matching with -x.
+- killall: signals all processes matching the supplied process name on Linux.
+- Practical workflow: inspect with pgrep -a, choose the narrowest target, send SIGTERM, then verify.
+
+PAYOFF
+A compact interview answer gives viewers a memorable rule: kill = PID, pkill = pattern/name, killall = all matching names.
+
+RETENTION CHOICE
+The comparison is delivered in a predictable three-step sequence, then anchored with a realistic stuck-worker scenario. The practical warning about SIGKILL creates a useful final technical distinction without adding unrelated detail.
+
+ESTIMATED DURATION
+Approximately 75–90 seconds, depending on narration pace.
