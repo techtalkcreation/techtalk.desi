@@ -2153,7 +2153,9 @@ Every topic's 05_Claude_Video_Generation_Prompt.txt must contain this block,
 with the same wording, in its EDITING AND AUDIO section:
 
 ANIMATION AND DESIGN QUALITY (MANDATORY)
-This applies to every video. Never make a video with simple animations or
+This applies to ALL videos (series, standalone, desi), not only standalone:
+every Marathi series episode (Long and Short), every Marathi standalone video,
+and every desi reel or video. Never make a video with simple animations or
 plain designs.
 - NOT ALLOWED: flat text on a plain background, slideshow-style images,
   default or template slides, fade-only transitions, any static scene longer
@@ -2195,11 +2197,13 @@ Google Drive and then deletes the txt. Follow these rules for every topic:
    - Last line: TechTalk Desi | @techtalk.desi
    - No GitHub username, repository name, GitHub link or path, and no commit
      id. Brand handles are fine.
-   Claude then makes the PDF with the same base name in the same topic root
-   folder: topics/<topic>/09_Free_DM_Resource_Content.pdf
-   Claude does this in its video job, in the same chat, for the topic it is
-   producing. It pushes the PDF to the same folder, uploads it to Google Drive,
-   checks both, and only then deletes the txt (see item 5).
+   Claude then makes the PDF with the same base name in its video job, in the
+   same chat, for the topic it is producing. The PDF goes to Google Drive only
+   (public link, checked). It is NEVER pushed to GitHub. Claude then pushes a
+   small link file to the same topic root folder:
+   topics/<topic>/09_Free_DM_Resource_Content_PDF_LINK.txt
+   It holds the title and one line: PDF (Google Drive, public): <link>. Then it
+   deletes the txt (see item 5).
    The PDF design (what Claude produces, and what the text is prepared for): A4
    pages, a brand header band showing the channel name, a big title and a
    topic line, clear section headings, commands and code in monospace boxes
@@ -2212,7 +2216,9 @@ Google Drive and then deletes the txt. Follow these rules for every topic:
    not create an empty one.
 2. Any other cheat sheet: ChatGPT writes topics/<topic>/<Name>_Cheat_Sheet.txt
    and Claude makes topics/<topic>/<Name>_Cheat_Sheet.pdf with the same base
-   name, both in the topic root folder, not in a subfolder. Do not put a DM
+   name. The PDF goes to Google Drive only; GitHub gets the link file
+   topics/<topic>/<Name>_Cheat_Sheet_PDF_LINK.txt (same form as item 1). Both
+   in the topic root folder, not in a subfolder. Do not put a DM
    resource in any other folder.
 3. 10_Production_and_Asset_Notes.txt must contain one line with the topic's
    category, in exactly one of these forms:
@@ -2229,16 +2235,18 @@ Google Drive and then deletes the txt. Follow these rules for every topic:
    - DevOps: ci-cd
    - Networking: http-vs-https, dns-a-record-vs-cname-record
    - Security: ssh-key-vs-password-authentication
-5. Standing rule (Kartik's instruction, 2026-12-26): ChatGPT pushes the notes
-   txt (09_Free_DM_Resource_Content.txt). Claude makes the PDF with the same base
-   name, pushes it to GitHub, uploads it to Google Drive and checks both. ONLY
-   AFTER the PDF is verified on GitHub (main) AND the Drive upload is verified,
-   Claude deletes the notes txt from GitHub in a normal commit (only that txt).
-   If either check fails, the txt stays and Claude reports the problem. After
-   that only the PDF exists in the repo (git history keeps the txt). The Drive
-   upload uses the PDF. ChatGPT never makes or pushes a PDF. If only the txt
-   exists and the PDF is not made yet, report it and do not upload the txt as
-   final.
+5. Standing rule (Kartik's instruction, 2026-12-26, updated): ChatGPT pushes the
+   notes txt (09_Free_DM_Resource_Content.txt). Claude makes the PDF with the same
+   base name and uploads it to Google Drive ONLY. Claude checks that the Drive
+   link is public (Anyone with the link, Viewer). Then it pushes the link file
+   09_Free_DM_Resource_Content_PDF_LINK.txt to GitHub (main), in the same topic
+   root folder. ONLY AFTER the Drive upload and the public check pass AND the
+   link file is verified on GitHub, Claude deletes the notes txt from GitHub in
+   a normal commit (only that txt). If any check fails, the txt stays and Claude
+   reports the problem. After that the repo holds the link file, not the PDF and
+   not the txt (git history keeps the txt). The PDF is never pushed to GitHub.
+   ChatGPT never makes or pushes a PDF. If only the txt exists and the PDF is not
+   made yet, report it and do not upload the txt as final.
 6. GitHub access for Claude (not ChatGPT): Claude gets its GitHub token from
    the GITHUB_TOKEN line in Kartik's own private copy of the Claude project
    instruction. Kartik adds the value there; the shared copy keeps that line
@@ -2249,6 +2257,10 @@ Google Drive and then deletes the txt. Follow these rules for every topic:
    Token: fine-grained, Contents read and write, for the desi repo
    (techtalk.desi). Revoke and recreate it if it is ever exposed. ChatGPT never
    asks for a token and never writes one.
+7. Privacy (Kartik's rule, 2026-12-26): nothing GitHub-related (username,
+   repository name, GitHub link, path, commit id, checksum) goes onto Google
+   Drive, including inside the PDF and inside any Drive info file. The link file
+   going TO GitHub is fine and wanted.
 
 ===============================================================================
 END OF PART L
