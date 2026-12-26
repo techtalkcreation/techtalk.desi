@@ -1,0 +1,153 @@
+LINUX PROCESS MANAGEMENT CHEAT SHEET
+Topic: kill vs pkill vs killall
+
+1. THE CORE DIFFERENCE
+
+- kill: sends a signal to a process identified by its Process ID (PID).
+- pkill: selects processes by name or pattern, with optional filters, then sends a signal.
+- killall: on Linux, sends a signal to all processes matching the supplied process name.
+
+Memory trick:
+- kill = PID
+- pkill = process name/pattern + filters
+- killall = all matching process names
+
+2. UNDERSTAND LINUX SIGNALS
+
+A signal is a notification sent to a process by the kernel or another process.
+
+Common signals:
+- SIGTERM (15): asks a process to terminate gracefully. The process can handle it, perform cleanup, and exit.
+- SIGKILL (9): forces termination. The process cannot catch, block or ignore it, so normal cleanup handlers do not run.
+- SIGHUP (1): traditionally indicates a hangup; some services use it to reload configuration, but behavior depends on the application.
+- SIGINT (2): interrupt signal, commonly associated with Ctrl+C in a terminal.
+
+Important:
+- When no signal is specified, the Linux kill command normally sends SIGTERM.
+- Prefer SIGTERM first. Use SIGKILL only when a process does not stop and you understand the consequences.
+
+3. KILL — TARGET BY PID
+
+Syntax:
+    kill [signal] PID
+
+Examples:
+    kill 2450
+    kill -TERM 2450
+    kill -15 2450
+    kill -KILL 2450
+    kill -9 2450
+
+Explanation:
+- kill 2450 sends SIGTERM to PID 2450.
+- kill -TERM 2450 explicitly sends SIGTERM.
+- kill -9 2450 sends SIGKILL. This is a forceful last resort, not the normal first step.
+
+Check a PID before acting:
+    ps -p 2450 -o pid,ppid,user,stat,comm,args
+
+Check whether a PID exists and whether you can signal it:
+    kill -0 2450
+
+kill -0 sends no actual signal; it performs an existence/permission check. A successful check does not guarantee that the process will remain alive afterward.
+
+4. PKILL — TARGET BY NAME OR PATTERN
+
+Syntax:
+    pkill [options] pattern
+
+Examples:
+    pkill -TERM nginx
+    pkill -x worker
+    pkill -u appuser worker
+    pkill -TERM -u appuser -x worker
+
+Explanation:
+- pkill nginx selects processes whose process name matches the pattern and sends SIGTERM by default.
+- -x requests an exact process-name match.
+- -u appuser filters by effective user ID/name.
+- -TERM explicitly chooses the signal.
+
+Important:
+- Without -f, procps-ng pkill matches the process name, not the complete command line.
+- Use -f only when you intentionally need to match the full command line; review the matching processes first.
+- Pattern matching can select more than one process. Be careful with broad patterns.
+
+Inspect matches before signaling:
+    pgrep -a worker
+    pgrep -a -u appuser worker
+
+5. KILLALL — TARGET ALL MATCHING PROCESS NAMES
+
+Syntax:
+    killall [options] process_name
+
+Examples:
+    killall nginx
+    killall -TERM nginx
+    killall -i worker
+
+Explanation:
+- On Linux, the psmisc killall command targets all processes matching the supplied process name.
+- killall nginx sends SIGTERM by default to matching nginx processes.
+- -i asks for confirmation before killing each process.
+- Options and behavior can differ between Linux distributions and other Unix-like operating systems. Check man killall on the target system.
+
+6. SIDE-BY-SIDE COMPARISON
+
+Command | How it identifies targets | Typical scope
+kill 2450 | PID | The specified process ID
+pkill worker | Process name/pattern | One or more matching processes
+killall worker | Process name | All matching process names on Linux
+
+7. SAFE PRODUCTION WORKFLOW
+
+Scenario: a worker process appears stuck on a Linux server.
+
+Step 1 — Inspect matching processes:
+    pgrep -a worker
+
+Step 2 — Confirm the correct PID, owner and command:
+    ps -p 2450 -o pid,ppid,user,stat,comm,args
+
+Step 3 — Send a graceful termination request:
+    kill -TERM 2450
+
+Step 4 — Verify whether it exited:
+    pgrep -a worker
+
+Step 5 — If it remains stuck, investigate why before considering SIGKILL:
+    kill -KILL 2450
+
+Do not blindly run pkill worker or killall worker on a production server. First confirm exactly which processes will match and whether they belong to the intended service.
+
+8. INTERVIEW-READY ANSWER
+
+Question: What is the difference between kill, pkill and killall in Linux?
+
+Strong answer:
+“kill sends a signal to a process using its PID. pkill selects processes by process name or pattern and supports filters such as user. killall, on Linux, sends a signal to all processes matching a supplied process name. I normally inspect the target first and use SIGTERM for graceful shutdown; SIGKILL is a last resort.”
+
+9. QUICK REVISION
+
+- Need to target one known PID? Use kill.
+- Need to select by process name or pattern with filters? Use pkill.
+- Need to signal every process matching a name on Linux? Use killall.
+- Need to inspect process matches? Use pgrep -a.
+- Need a graceful stop? Use SIGTERM.
+- Need a forceful stop only as a last resort? Use SIGKILL.
+
+10. IMPORTANT SAFETY NOTES
+
+- These commands send signals; they do not guarantee that an application has safely completed its work.
+- A process may ignore or handle SIGTERM, but it cannot handle SIGKILL.
+- A PID can be reused after a process exits. Verify the process identity before acting.
+- Permission errors can occur when you do not own the target process or lack the required privileges.
+- Avoid broad patterns and avoid running commands with elevated privileges unless necessary.
+- Linux implementations and command options can vary. Consult the local manual pages:
+    man kill
+    man pkill
+    man killall
+    man pgrep
+
+TechTalk Desi | @techtalk.desi
