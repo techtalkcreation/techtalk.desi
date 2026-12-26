@@ -1,0 +1,17 @@
+TOPIC: IPv4 vs IPv6
+CATEGORY: Networking
+CONTENT ANGLE: IPv4 is still everywhere, but IPv6 solves the address-space constraint. The practical question for engineers is how both protocols coexist and how to troubleshoot them.
+
+KEY AUDIENCE INSIGHTS
+- Beginners may recognize IP addresses but confuse an IP address with a MAC address, DNS name or internet connection.
+- Learners often remember “IPv4 is 32-bit, IPv6 is 128-bit” but cannot explain why the change matters operationally.
+- Common misconception: IPv6 is automatically faster or automatically secure. Neither is guaranteed; performance and security depend on network design, routing, service support and policy.
+- Engineers need to understand dual-stack deployment, DNS A versus AAAA records, routing, firewall rules and IPv6 troubleshooting.
+- A useful real-world example is an AWS VPC where workloads can use IPv4 and IPv6 together while teams gradually enable IPv6.
+- Central lesson: IPv6 expands the address space and changes several network mechanisms; it is not simply an IPv4 address with extra digits.
+
+VIEWER PAYOFF
+After watching, viewers should be able to identify both address formats, explain why IPv6 exists, name key operational differences and understand why dual-stack is a common migration approach.
+
+EDITORIAL NOTE
+These are likely audience insights inferred from the topic, not survey findings or measured audience research.
