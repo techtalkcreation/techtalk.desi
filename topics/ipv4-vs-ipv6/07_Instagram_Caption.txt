@@ -1,0 +1,15 @@
+IPv4 vs IPv6 — sirf address lamba hone ka difference nahi hai. 🌐
+
+IPv4 uses 32-bit addresses, while IPv6 uses 128-bit addressing. But network engineers ko ARP vs NDP, SLAAC, DNS A vs AAAA, routing aur dual-stack deployment bhi samajhna zaroori hai.
+
+Real-world mein IPv4 aur IPv6 dono coexist kar sakte hain. AWS VPC jaise environments mein dual-stack setup se teams gradual migration plan kar sakti hain.
+
+📘 FREE resource: IPv4 vs IPv6 Cheat Sheet
+Comment **IPGUIDE** to request it.
+Page follow karna mandatory hai to receive the resource through DM.
+
+Save this Reel for networking revision and share it with someone preparing for a cloud or network role.
+
+Follow @techtalk.desi
+
+#Networking #IPv4 #IPv6 #AWSNetworking #CloudNetworking
