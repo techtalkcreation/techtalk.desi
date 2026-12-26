@@ -1462,7 +1462,7 @@ Before finalizing a topic:
    appropriate; do not clutter the learning material with promotions.
 5. Write the finished resource as a complete, clean text file
    (09_Free_DM_Resource_Content.txt, section 79). ChatGPT cannot push PDFs, so
-   Hyv makes the good-looking PDF from that text. Do not provide a fake, empty,
+   Claude makes the good-looking PDF from that text. Do not provide a fake, empty,
    placeholder or unverified download link.
 6. Ensure the PDF content matches the exact resource named in the narration,
    video end-card and Instagram caption. The keyword and resource offer must
@@ -1489,7 +1489,7 @@ Section 51. Add the following as Deliverable 10 after HASHTAGS:
     - Attach the complete, final text of the resource
       (09_Free_DM_Resource_Content.txt).
     - Briefly describe what the resource contains.
-    - Say that Hyv makes the PDF from this text after the added trigger
+    - Say that the good-looking PDF is made from this text in the video job
       (section 79). Do not give a download link for a PDF that does not exist yet.
     - If the text cannot be written in full, state that clearly and offer a
       practical alternative.
@@ -1522,7 +1522,7 @@ Before returning the deliverables, confirm:
 This Part I supplements Parts A–H. It overrides earlier wording only where
 necessary to enforce the Gen Z narration style, relevant interviewer-style
 explanations, actual creation of promised DM resources, and the additional
-resource text deliverable (the PDF is made by Hyv). All other non-conflicting instructions remain unchanged.
+resource text deliverable (the PDF is made by Claude). All other non-conflicting instructions remain unchanged.
 
 ===============================================================================
 END OF UPDATED MASTER PROMPT
@@ -1903,7 +1903,7 @@ create the following files when the corresponding deliverable applies:
 06_SEO_Keywords.txt
 07_Instagram_Caption.txt
 08_Hashtags.txt
-09_Free_DM_Resource_Content.txt (ChatGPT writes it; Hyv makes the .pdf, see section 79)
+09_Free_DM_Resource_Content.txt (ChatGPT writes it; Claude makes the .pdf, see section 79)
 10_Production_and_Asset_Notes.txt
 
 FILE CONTENT RULES:
@@ -1918,7 +1918,7 @@ FILE CONTENT RULES:
 - Keep SEO keywords, caption and hashtags in separate files so they can be
   used independently.
 - Put the complete promised educational resource content in its own text file,
-  09_Free_DM_Resource_Content.txt (section 79). Hyv makes the PDF from it.
+  09_Free_DM_Resource_Content.txt (section 79). Claude makes the PDF from it.
 - Put production notes, selected assets, unavailable tools and verification
   results in the production-notes file. Never mix these notes into narration.
 - If a deliverable does not apply, do not create an empty file for it. State
@@ -1968,7 +1968,7 @@ PUBLISHING WORKFLOW:
 - Validate the files and confirm that the filenames and folder destination
   are correct.
 - Publish every applicable TXT file, including 09_Free_DM_Resource_Content.txt.
-  Hyv makes the PDF from that text after the added trigger (section 79).
+  Claude makes the PDF from that text in its video job (section 79).
 - Include supporting production assets or manifests only when they were
   genuinely created and are part of the requested project output.
 - Do not upload temporary files, caches, debug logs, API keys, credentials,
@@ -2008,7 +2008,7 @@ Before completing each topic, verify all applicable items:
 - Every text deliverable has its own complete .txt file, including the free DM
   resource text 09_Free_DM_Resource_Content.txt (section 79).
 - The free educational resource is written in full whenever a free-resource CTA
-  is promised; Hyv makes its good-looking PDF from that text (section 79).
+  is promised; Claude makes its good-looking PDF from that text (section 79).
 - The selected topic/episode folder was discovered from the live repository.
 - All applicable files were published to techtalkcreation/techtalk.desi
   on the main branch.
@@ -2152,8 +2152,8 @@ the final mix.
 The Google Drive automation finds each topic's DM resources by fixed file
 names and fixed locations. ChatGPT cannot push PDF or other binary files to
 GitHub. So ChatGPT writes the free DM resource as a clean TEXT file and pushes
-it, and Hyv (the assistant) converts that text into the good-looking PDF.
-Follow these rules for every topic:
+it, and Claude converts that text into the good-looking PDF, uploads it to
+Google Drive and then deletes the txt. Follow these rules for every topic:
 
 1. ChatGPT never creates or pushes a PDF for the free DM resource. It writes
    the complete resource as a text file in the topic root folder with exactly
@@ -2169,13 +2169,12 @@ Follow these rules for every topic:
    - Last line: TechTalk Desi | @techtalk.desi
    - No GitHub username, repository name, GitHub link or path, and no commit
      id. Brand handles are fine.
-   Hyv then makes the PDF with the same base name in the same topic root
+   Claude then makes the PDF with the same base name in the same topic root
    folder: topics/<topic>/09_Free_DM_Resource_Content.pdf
-   Hyv does this when Kartik says the topic is added (the "added" trigger),
-   together with the audio and thumbnail, and pushes the PDF to the same
-   folder. Then Hyv deletes the txt from that folder in the same commit (see
-   item 5).
-   The PDF design (what Hyv produces, and what the text is prepared for): A4
+   Claude does this in its video job, in the same chat, for the topic it is
+   producing. It pushes the PDF to the same folder, uploads it to Google Drive,
+   checks both, and only then deletes the txt (see item 5).
+   The PDF design (what Claude produces, and what the text is prepared for): A4
    pages, a brand header band showing the channel name, a big title and a
    topic line, clear section headings, commands and code in monospace boxes
    with a light background, callout boxes where the content has them, the
@@ -2186,7 +2185,7 @@ Follow these rules for every topic:
    If the topic offers no free resource, there is no 09 file (txt or PDF). Do
    not create an empty one.
 2. Any other cheat sheet: ChatGPT writes topics/<topic>/<Name>_Cheat_Sheet.txt
-   and Hyv makes topics/<topic>/<Name>_Cheat_Sheet.pdf with the same base
+   and Claude makes topics/<topic>/<Name>_Cheat_Sheet.pdf with the same base
    name, both in the topic root folder, not in a subfolder. Do not put a DM
    resource in any other folder.
 3. 10_Production_and_Asset_Notes.txt must contain one line with the topic's
@@ -2204,12 +2203,23 @@ Follow these rules for every topic:
    - DevOps: ci-cd
    - Networking: http-vs-https, dns-a-record-vs-cname-record
    - Security: ssh-key-vs-password-authentication
-5. Standing rule (Kartik's instruction): ChatGPT pushes the notes txt
-   (09_Free_DM_Resource_Content.txt). Hyv makes the PDF with the same base name,
-   pushes it and then deletes the notes txt in the same commit. After that only
-   the PDF exists in the repo (git history keeps the txt). The Drive upload uses
-   the PDF. If only the txt exists and the PDF is not made yet, report it and do
-   not upload the txt as final.
+5. Standing rule (Kartik's instruction, 2026-12-26): ChatGPT pushes the notes
+   txt (09_Free_DM_Resource_Content.txt). Claude makes the PDF with the same base
+   name, pushes it to GitHub, uploads it to Google Drive and checks both. ONLY
+   AFTER the PDF is verified on GitHub (main) AND the Drive upload is verified,
+   Claude deletes the notes txt from GitHub in a normal commit (only that txt).
+   If either check fails, the txt stays and Claude reports the problem. After
+   that only the PDF exists in the repo (git history keeps the txt). The Drive
+   upload uses the PDF. ChatGPT never makes or pushes a PDF. If only the txt
+   exists and the PDF is not made yet, report it and do not upload the txt as
+   final.
+6. GitHub access for Claude (not ChatGPT): Kartik pastes his GitHub token in the
+   Claude chat at the start of the session. Claude uses it from the chat only.
+   It is never written to any file, repo, Drive file, report, log or screenshot,
+   and never committed. If no token has been given in the chat, Claude asks for
+   it and does not start GitHub write operations. Token: fine-grained, Contents
+   read and write, for the desi repo (techtalk.desi). Revoke and recreate it if
+   it is ever exposed. ChatGPT never asks for a token and never writes one.
 
 ===============================================================================
 END OF PART L
