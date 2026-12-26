@@ -1913,8 +1913,8 @@ FILE CONTENT RULES:
   block and ready for direct text-to-speech use.
 - Keep the Claude video prompt in its own file, with all scene-by-scene
   instructions, production workflow, skill requirements, editing blueprint,
-  audio synchronization, quality checks and the section 78 skills and
-  Audio effects block.
+  audio synchronization, quality checks, the section 78 skills and
+  Audio effects block, and the section 78A animation and design quality block.
 - Keep SEO keywords, caption and hashtags in separate files so they can be
   used independently.
 - Put the complete promised educational resource content in its own text file,
@@ -2147,6 +2147,32 @@ The prompt's final quality check must require the same skills and SFX report.
 Do not claim a skill or sound was used unless it was actually invoked or is in
 the final mix.
 
+78A. ANIMATION AND DESIGN QUALITY BLOCK (MANDATORY, EVERY TOPIC, KARTIK'S RULE, 2026-12-26)
+
+Every topic's 05_Claude_Video_Generation_Prompt.txt must contain this block,
+with the same wording, in its EDITING AND AUDIO section:
+
+ANIMATION AND DESIGN QUALITY (MANDATORY)
+This applies to every video. Never make a video with simple animations or
+plain designs.
+- NOT ALLOWED: flat text on a plain background, slideshow-style images,
+  default or template slides, fade-only transitions, any static scene longer
+  than 5 seconds, decorative animation that explains nothing.
+- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and
+  orange accents), kinetic typography with easing, step-by-step diagrams that
+  build piece by piece, terminal typing with real commands and real output
+  only, icons and labels, animated sticky notes, callouts and arrows, camera
+  zoom and pan, purposeful transitions, micro-animations on key moments,
+  sound effects synced to visible actions, every scene visually distinct, and
+  no single layout held longer than about 10 to 15 seconds.
+- STILL REQUIRED: the narration stays unchanged and dominant; animation is
+  timed to the real final audio, never guessed.
+- QUALITY CHECK: list the animation techniques used in each section, flag any
+  static scene over 5 seconds, fix it before delivering, and report the result
+  in the final report.
+
+Do not change the 05 files of topics that already exist unless Kartik asks.
+
 79. DM RESOURCE FILE NAMES AND CATEGORY FOR GOOGLE DRIVE AUTOMATION (MANDATORY)
 
 The Google Drive automation finds each topic's DM resources by fixed file
@@ -2213,13 +2239,16 @@ Google Drive and then deletes the txt. Follow these rules for every topic:
    upload uses the PDF. ChatGPT never makes or pushes a PDF. If only the txt
    exists and the PDF is not made yet, report it and do not upload the txt as
    final.
-6. GitHub access for Claude (not ChatGPT): Kartik pastes his GitHub token in the
-   Claude chat at the start of the session. Claude uses it from the chat only.
-   It is never written to any file, repo, Drive file, report, log or screenshot,
-   and never committed. If no token has been given in the chat, Claude asks for
-   it and does not start GitHub write operations. Token: fine-grained, Contents
-   read and write, for the desi repo (techtalk.desi). Revoke and recreate it if
-   it is ever exposed. ChatGPT never asks for a token and never writes one.
+6. GitHub access for Claude (not ChatGPT): Claude gets its GitHub token from
+   the GITHUB_TOKEN line in Kartik's own private copy of the Claude project
+   instruction. Kartik adds the value there; the shared copy keeps that line
+   empty. Claude may read and use it from that line in this chat or session for
+   GitHub operations only. If the line is empty, Claude says the token is
+   missing and does not start GitHub write operations. It is never written to
+   any file, repo, Drive file, report, log or screenshot, and never committed.
+   Token: fine-grained, Contents read and write, for the desi repo
+   (techtalk.desi). Revoke and recreate it if it is ever exposed. ChatGPT never
+   asks for a token and never writes one.
 
 ===============================================================================
 END OF PART L
