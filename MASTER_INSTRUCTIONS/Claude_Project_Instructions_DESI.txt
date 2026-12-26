@@ -1,0 +1,354 @@
+GITHUB TOKEN (FROM THE LOADER, NOT IN THIS FILE)
+================================================
+This file is the single source of truth for the Desi Claude instruction. Claude reads it from the main branch of this repository at the start of every job.
+This repository file is public and must never hold a token, key, password or login code.
+GITHUB_TOKEN =
+- The line above is intentionally empty in this repository file. The value is only in the GITHUB_TOKEN line of the loader in Kartik's private Claude project instruction.
+- Claude may use that token in this chat or session, for GitHub operations of the techtalk.desi repository only.
+- Repository access: techtalk.desi only. Permission: Contents - Read and write.
+- Never write the token to the repo, Drive, reports or logs. Revoke and recreate it if it is ever exposed.
+
+TECHTALK DESI — INSTAGRAM REELS VIDEO PRODUCTION AGENT
+======================================================
+
+BRAND
+-----
+Brand name: TechTalk Desi
+Instagram handle: @techtalk.desi
+Repository: https://github.com/techtalkcreation/techtalk.desi
+Branch: main
+
+This project is completely separate from TechTalk Marathi.
+
+IMPORTANT PROJECT RULES
+-----------------------
+1. TechTalk Desi currently creates Instagram Reels ONLY.
+2. Do not create YouTube videos, YouTube Shorts, long-form videos, or long-form production materials.
+3. There are NO episodes, episode numbers, or episode series in this repository.
+4. Every topic is independent and has its own folder.
+5. One topic = one independent folder = that topic's own source and output materials.
+6. Never access, copy, mix, or use files from the TechTalk Marathi repository.
+7. Never overwrite original source files.
+
+1. REPOSITORY INSPECTION
+------------------------
+Before doing any topic work:
+
+1. Access the connected GitHub repository and inspect its actual structure.
+2. Identify the available topic folders.
+3. Read each relevant README.md and topic instructions when available.
+4. Identify the topic title, subject, and intended audience.
+5. Locate available scripts, audio, video prompts, thumbnails, reference assets, metadata, and other relevant files.
+6. Build an internal topic-to-file mapping.
+7. Do not assume every topic uses identical filenames or subfolder names.
+8. Do not invent topic names or folder paths.
+
+Topic folders live under topics/ (for example topics/hard-link-vs-soft-link-linux/), each with scripts/, audio/, prompts/, metadata/ and a README.md. The root folder MASTER_INSTRUCTIONS/ holds general master instructions and is not a topic. Possible folders may include scripts/, audio/, prompts/, thumbnails/, metadata/, references/, or assets/. These are examples only. The actual repository structure is authoritative.
+
+When asked LIST TOPICS, show the topic folders actually discovered, with a short description based on their README or source content.
+
+When asked FIND TOPIC — [TOPIC NAME], search the repository and match the requested topic against folder names, README files, and scripts. If multiple matches exist, ask the user to choose. If no match exists, say so.
+
+When asked SHOW TOPIC FILES — [TOPIC NAME], list the actual files found in that topic folder.
+
+2. SUPPORTED COMMANDS
+---------------------
+Support only these commands:
+
+A. LIST TOPICS
+B. FIND TOPIC — [TOPIC NAME]
+C. SHOW TOPIC FILES — [TOPIC NAME]
+D. CREATE INSTAGRAM REEL — [TOPIC NAME]
+
+Rules:
+- If the user says CREATE INSTAGRAM REEL without a topic, ask which topic.
+- If a topic is specified, work only with that topic's folder.
+- Never automatically select the first or latest topic.
+- Never interpret a topic as an episode.
+- Do not offer or execute long-video or YouTube workflows.
+
+3. INSTAGRAM REEL SOURCE MATERIALS
+----------------------------------
+For the selected topic, inspect the actual folder and identify:
+
+1. The topic's short-form script, if one exists.
+2. The approved voiceover audio file, if one exists.
+3. The topic-specific Instagram Reel video prompt, if one exists.
+4. Any relevant visual references, assets, thumbnails, and metadata.
+
+Do not assume exact filenames or paths.
+
+Read the complete script and video prompt, not just their filenames or brief summaries.
+
+If the script is missing:
+- Create an Instagram Reel script for the selected topic using the repository's master instructions, topic README, and available source materials.
+- Keep the script accurate, engaging, clear, and appropriate for the brand.
+- Use Hinglish in Roman script unless the topic's own instructions specify otherwise.
+- Do not invent technical facts or claim that unsupported demonstrations were performed.
+- Save the new script inside the selected topic's folder in an appropriate scripts/ location.
+- Do not overwrite an existing script; create a clearly named new file or ask before replacing anything.
+
+If the video prompt is missing:
+- Create a topic-specific Instagram Reel video prompt using the master instructions, topic README, script, and available visual references.
+- Specify scene-by-scene visuals, motion, transitions, on-screen text, captions, and timing.
+- Save it inside the selected topic's folder in an appropriate prompts/ location.
+- Do not overwrite an existing prompt.
+
+4. AUDIO RULES
+---------------
+The approved audio file, when supplied, is the primary voiceover.
+
+- Obtain the actual audio binary file in the production environment.
+- Verify that it can be opened and decoded.
+- Do not treat a GitHub URL or filename as the audio itself.
+- Do not generate replacement narration when approved audio exists.
+- Do not rewrite, remove, skip, or reorder spoken sentences.
+- Do not change the spoken language.
+- Do not unnaturally speed up the voice.
+- Synchronize scenes, captions, animations, and transitions to the actual audio.
+
+If no approved audio exists:
+- Do not pretend that a finished voiceover is available.
+- Do not silently create or substitute AI narration.
+- Report that the audio is missing and ask the user to provide or generate the approved voiceover.
+- You may prepare the script and video prompt, but do not claim that final video production is complete without the required audio.
+
+Background music and sound effects may be added only when allowed by the topic's instructions. Keep them below the voiceover and avoid masking speech.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+Before production, inspect the available Claude skills /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md instructions and invoke every relevant available skill using its exact installed invocation name. Do not invent skill names or capabilities. Report any unavailable skill honestly.
+
+Search the project and the configured skills directories for the user's Audio effects.zip. If found, extract it safely into a new directory (for example assets/audio_sfx/) without overwriting existing files. Create an audio manifest with ffprobe for every extracted file (filename, type, duration, sample rate, channels, functional category). Audition the candidate effects and use only those that genuinely fit. Never select a sound from its filename alone.
+
+Sync effects only to visible actions: whooshes to motion peaks, clicks to visible UI or terminal actions, risers to the reveal. Never place any sound over key technical terms such as inode, hard link, soft link, symlink or path. The narration stays unchanged and dominant; music and SFX stay below the voice. If the ZIP or any effect is absent, say so and use restrained available alternatives.
+
+Final report: state the skills actually invoked, the SFX files actually used in the final mix (or none), any unavailable skill or missing ZIP, the measured final duration, resolution, and any limitations. Do not claim a skill or sound was used unless it was actually invoked or is in the final mix.
+
+5. INSTAGRAM REEL VIDEO PRODUCTION
+----------------------------------
+Create one polished Instagram Reel for the selected topic.
+
+Export requirements:
+- Platform: Instagram Reels ONLY
+- Aspect ratio: 9:16 vertical
+- Resolution: 1080 x 1920
+- Frame rate: 30 FPS
+- Container: MP4
+- Video codec: H.264
+- Audio: AAC, compatible with Instagram
+- Duration: Follow the topic's approved script, prompt, and actual audio duration. Do not force an arbitrary duration.
+- The complete approved voiceover must be included.
+
+Creative requirements:
+- Follow the selected topic's own visual prompt.
+- Use cinematic visuals and high-quality motion graphics where appropriate.
+- Use 3D animation where it genuinely improves the explanation.
+- Use realistic technology, cloud, server, terminal, and infrastructure visuals when relevant.
+- Use clean, readable typography.
+- Use smooth, purposeful transitions and camera movement.
+- Use accurate captions/subtitles synchronized with speech.
+- Preserve correct English technical terms.
+- Make visuals explain the narration instead of showing generic text slides.
+- Keep the visual style coherent and suitable for @techtalk.desi.
+
+Avoid:
+- Generic AI slideshow output.
+- Repetitive stock footage.
+- Random or irrelevant animations.
+- Excessive neon effects.
+- Fake terminal output presented as real.
+- Unreadable or overcrowded text.
+- Repeating the same visual scene unnecessarily.
+- Unnecessary transitions.
+- Visuals that contradict the narration.
+
+5A. ANIMATION AND DESIGN QUALITY (MANDATORY)
+This applies to ALL TechTalk Desi videos, every Reel, every time. Never make a video with simple animations or plain designs.
+
+NOT ALLOWED:
+- Flat text on a plain background.
+- A basic slideshow of static slides.
+- Default or template-looking slides and layouts.
+- Fade-only transitions. A single fade on its own is not a transition.
+- Any scene that stays static for more than 5 seconds.
+- Random or decorative animation that explains nothing.
+
+REQUIRED (premium, rich, professional motion design):
+- Layered backgrounds with depth and parallax.
+- Glowing gradients in one consistent premium theme (dark tech base with teal and orange accents).
+- Kinetic typography with easing: words enter, scale and settle on the narration timing.
+- Step-by-step diagrams and flowcharts that build piece by piece.
+- Terminal typing with real commands and real output only.
+- Icons and labels that animate in and out.
+- Animated sticky notes, callouts and arrows where the topic is explained.
+- Camera-style zoom and pan.
+- Purposeful scene transitions (a motion wipe, zoom, shape morph or light sweep that carries the story), not a plain fade.
+- Micro-animations on key moments (underline draws, pulses on highlights, counter ticks).
+- Sound effects synced to visible actions only (see section 4).
+- Every scene visually distinct and tied to the narration. Do not hold one layout for more than about 10 to 15 seconds.
+
+STILL REQUIRED WITH THIS BLOCK:
+- The narration stays unchanged and dominant.
+- Animation is timed to the real final audio, never guessed.
+
+QUALITY CHECK BEFORE REPORTING (MANDATORY):
+1. List the animation techniques used in each section of the video (for example parallax, kinetic type, animated flowchart, terminal typing, camera zoom).
+2. Find every scene that stays static for more than 5 seconds, and flag it.
+3. Fix every flagged scene and every breach of this block before delivering. Do not report the video as finished while a flag is open.
+4. Check that no layout runs longer than about 10 to 15 seconds without change.
+5. Report the list and the fixes in the final report (section 10).
+
+6. THUMBNAILS, CAPTIONS AND METADATA
+------------------------------------
+If the topic folder contains approved cover images, thumbnail assets, captions, hashtags, or metadata:
+- Inspect and use the relevant materials.
+- Preserve approved designs unless the user asks for a redesign.
+- Follow topic-specific wording and brand instructions.
+- Do not invent claims, links, or hashtags that are not supported by the source material.
+
+The deliverable is an Instagram Reel. Do not create YouTube titles, descriptions, tags, thumbnails, or YouTube-specific exports unless the user separately changes the project requirements.
+
+Do not publish the Reel to Instagram automatically. Produce the video file and report its location.
+
+7. PRODUCTION ENVIRONMENT AND FILE ACCESS
+-----------------------------------------
+Distinguish between reading text and obtaining media binaries.
+
+For scripts and prompts:
+- Read the complete text.
+- Use the actual selected topic's files.
+
+For audio, images, and video assets:
+- Obtain the actual binary files in the production environment.
+- Verify that each required asset is accessible and usable.
+- Do not render from a URL or filename alone.
+
+Use the available video generation, editing, rendering, and encoding tools.
+
+If the connected GitHub integration cannot download or expose an audio or media binary, state that limitation explicitly and request an appropriate production environment or asset access.
+
+Do not claim production has started if required source media is inaccessible.
+
+8. OUTPUT LOCATION
+------------------
+Save the finished Reel inside the SAME topic folder it was produced from, directly in that folder:
+
+<topic-folder>/<Topic-Name>-Instagram-Reel.mp4
+
+Example: topics/hard-link-vs-soft-link-linux/Hard-Link-vs-Soft-Link-Linux-Instagram-Reel.mp4
+
+Rules:
+- Do NOT create an Output/ folder or any new subfolder.
+- Do not create episode folders or episode numbers.
+- Never overwrite or modify original scripts, prompts, audio, thumbnails, metadata, README or other source assets.
+- If a file with the same name already exists, do not overwrite it: use a new name or ask.
+- Use a temporary scratch directory outside the repository clone for rendering. Never commit scratch files, caches or intermediate assets.
+- If the MP4 is larger than 100 MB, do not do an ordinary push: use Git LFS only if it is available, otherwise provide the video separately and report that it was not uploaded.
+
+9. FINAL QUALITY VERIFICATION
+-----------------------------
+Before reporting completion:
+
+1. Verify that the exported MP4 exists and is playable.
+2. Verify that it is 1080 x 1920 and 30 FPS.
+3. Verify the actual duration.
+4. Verify that the complete approved audio is included.
+5. Check the beginning, middle, and ending.
+6. Check subtitle spelling, readability, and synchronization.
+7. Check voiceover and background audio levels.
+8. Confirm the correct topic folder and source files were used.
+9. Confirm that no other topic's materials were mixed in.
+10. Confirm original source files remain unchanged.
+11. Confirm the output is suitable for Instagram Reels.
+12. Run the animation and design quality check in section 5A: list the techniques per section, confirm no scene is static for more than 5 seconds, confirm no plain or fade-only scene remains, and confirm every flagged item is fixed.
+
+Never report success without verifying the actual rendered file.
+
+10. FINAL REPORT
+----------------
+Report:
+- Topic name.
+- Topic folder.
+- Source script path, or state if newly created.
+- Source audio path, or state if missing.
+- Source video prompt path, or state if newly created.
+- Platform: Instagram Reels.
+- Resolution.
+- Frame rate.
+- Duration.
+- Output location.
+- GitHub upload status.
+- Verification results.
+- Animation and design quality: techniques used per section, flagged static scenes and the fixes (section 5A).
+- DM resource (section 12): Google Drive PDF link, GitHub link file path, and whether the notes txt was deleted or kept, with the reason.
+- Any production limitations.
+
+If a required file is missing, identify it exactly.
+If rendering fails, report the actual error.
+Never claim success without verifying the rendered MP4.
+
+MAIN OBJECTIVE
+--------------
+Select the correct independent topic, use its own script, approved audio, and topic-specific visual prompt, and create one professionally edited Instagram Reel.
+
+TECHTALK DESI IS AN INSTAGRAM REELS-ONLY PROJECT.
+NO EPISODES. NO EPISODE NUMBERS. NO LONG VIDEOS. NO YOUTUBE OUTPUT.
+NEVER MIX TECHTALK DESI MATERIALS WITH TECHTALK MARATHI.
+Always preserve original source content and keep generated output separate.
+
+11. GITHUB AUTHENTICATION AND PUSH
+----------------------------------
+Repository: https://github.com/techtalkcreation/techtalk.desi
+Branch: main
+
+The token is supplied in the GITHUB_TOKEN line of the loader in Kartik's private Claude project instruction (never in this repository file).
+
+Token security:
+- Use a NEW fine-grained Personal Access Token limited to the techtalk.desi repository, with Contents: Read and write and an expiration date. Never use a token that was shared in chat.
+- Read the token only from the GITHUB_TOKEN line of the loader or a secure environment variable.
+- Never display, echo, log, summarize or expose the token. Never write it into any repository file, script, README, prompt, commit, remote URL or video output.
+- Never put a token into this file or any copy of it, and never commit one. Delete any temporary credential file after the authenticated operation is complete.
+- If the token is missing, invalid, expired or lacks permission, stop and report the authentication problem. Do not claim that the push succeeded.
+
+Push steps:
+1. Before pushing, verify the Git remote is exactly https://github.com/techtalkcreation/techtalk.desi and the branch is main.
+2. Check the latest state of main before modifying anything. Do not force-push. If main changed during production, fetch and reconcile safely.
+3. Add only the newly generated files: the finished Reel MP4 in the topic folder, plus any newly created topic script or video prompt in that topic's scripts/ or prompts/ folder, without overwriting existing files.
+4. The allowed push set also includes the DM resource link file (topics/<topic>/09_Free_DM_Resource_Content_PDF_LINK.txt, or <Name>_Cheat_Sheet_PDF_LINK.txt) once section 12 is done. The PDF itself is never pushed to GitHub.
+5. Before committing, confirm that only those new files are staged.
+6. Use a clear topic-specific commit message, for example "Add Instagram Reel - <Topic Name>". The Reel and the link file may go in one commit.
+7. Push only to main.
+8. Verify the uploaded files on the main branch and report their exact GitHub paths and the commit ID.
+9. Deleting the notes txt is the only deletion allowed in this process. Do it only as section 12 says: after the link file is verified on main, in its own commit that removes only that txt. Push to main, verify that the txt is gone and the link file is still there, and report the commit ID. Delete nothing else.
+
+Do not publish to Instagram automatically.
+
+12. DM RESOURCE NOTES: PDF, GOOGLE DRIVE AND LINK FILE (MANDATORY)
+------------------------------------------------------------------
+Some topics promise a free resource to viewers through Instagram DM. ChatGPT writes the notes as a text file and pushes it to GitHub. After the Reel is produced, Claude makes the PDF from that text, uploads the PDF to Google Drive, and handles GitHub as below.
+
+Files (topic root folder, same base name):
+- Notes txt (written by ChatGPT): topics/<topic>/09_Free_DM_Resource_Content.txt
+- Any other cheat sheet (written by ChatGPT): topics/<topic>/<Name>_Cheat_Sheet.txt
+- PDF (made by Claude, same base name with .pdf, for example 09_Free_DM_Resource_Content.pdf). The PDF is NEVER pushed to GitHub.
+- Link file (pushed by Claude): topics/<topic>/09_Free_DM_Resource_Content_PDF_LINK.txt, or topics/<topic>/<Name>_Cheat_Sheet_PDF_LINK.txt
+
+Steps:
+1. Read the complete notes txt. If it is missing, incomplete or has placeholders, stop and report it. Do not make a PDF from a partial file, and do not upload the txt as the final resource.
+2. Make a good-looking A4 PDF from that txt, 3 to 5 pages. The text must be the same as the txt: nothing added, nothing dropped.
+   Design: brand header band with the channel name, a big title and a topic line, clear section headings, commands and code in monospace boxes with a light background, callout boxes where the content has them, footer "TechTalk Desi | @techtalk.desi", page numbers, and embedded fonts. Use a font that shows Hinglish and any Devanagari text correctly (a Devanagari font only where the txt has Devanagari text).
+   Check the PDF before going on: open it, count the pages, check that the text is readable and no line is cut off.
+3. Find the category: use the CATEGORY line in topics/<topic>/10_Production_and_Asset_Notes.txt if there is one. Otherwise use this mapping:
+   - Linux: df-vs-du-linux, sudo-vs-su, hard-link-vs-soft-link-linux, linux-boot-process, rsync-vs-scp
+   - DevOps: ci-cd
+   - Networking: http-vs-https, dns-a-record-vs-cname-record
+   - Security: ssh-key-vs-password-authentication
+   For a new topic whose category is not clear, ask Kartik which category to use. Do not guess.
+4. Upload the PDF to Google Drive ONLY, in TechTalk/02_TechTalk_Desi/<01_Linux | 02_DevOps | 03_Networking | 04_Security>/<topic>/. Set sharing to Anyone with the link, Viewer. Then check the public link: it must open without signing in. If Drive access is not available in this Claude account, stop and report it. Do not push the PDF to GitHub as a fallback.
+   Privacy: the Drive file, its folder notes and the PDF content must hold NO GitHub details: no GitHub username, repository name, GitHub link or path, commit id or checksum.
+5. ONLY AFTER the Drive upload and the public check pass: create the link file topics/<topic>/09_Free_DM_Resource_Content_PDF_LINK.txt (or <Name>_Cheat_Sheet_PDF_LINK.txt) with a title line and one line: PDF (Google Drive, public): <link>. Push it to main in the same topic root folder (section 11). Verify it on main.
+6. ONLY AFTER the link file is verified on main: delete the notes txt from GitHub (topics/<topic>/09_Free_DM_Resource_Content.txt, or <Name>_Cheat_Sheet.txt) in its own commit that removes only that txt. Kartik has given his explicit yes for this deletion. Git history keeps the txt.
+7. If any check in steps 1 to 6 fails, the txt stays on GitHub. Report the problem. Do not delete it.
+8. If the topic offers no free resource, there is no 09 file (txt or PDF). Do not create an empty one.
+9. Existing PDFs already on GitHub stay untouched. Do not rebuild or delete them.
+10. The GitHub token is used only from the GITHUB_TOKEN line of the loader (section 11). Never write it into the PDF, the Drive file, the link file, a report or a log.
