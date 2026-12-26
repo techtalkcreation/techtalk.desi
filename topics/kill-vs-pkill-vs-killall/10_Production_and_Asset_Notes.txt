@@ -1,0 +1,38 @@
+TOPIC: kill vs pkill vs killall
+CATEGORY: Linux
+TOPIC FOLDER: topics/kill-vs-pkill-vs-killall
+BRANCH: main
+
+DELIVERABLES
+- 01_Key_Audience_Insights.txt
+- 02_Selected_Hooks.txt
+- 03_Hinglish_Narration_Script.txt
+- 04_Retention_Analysis.txt
+- 05_Claude_Video_Generation_Prompt.txt
+- 06_SEO_Keywords.txt
+- 07_Instagram_Caption.txt
+- 08_Hashtags.txt
+- 09_Free_DM_Resource_Content.txt
+- 10_Production_and_Asset_Notes.txt
+
+CONTENT NOTES
+- Selected free-resource keyword: PROCESS.
+- Exact promised resource: FREE Linux Process Management Cheat Sheet.
+- The resource text is complete and intended for Claude to convert into a PDF in the video job. ChatGPT does not create or push the PDF.
+- Estimated Reel duration: approximately 75–90 seconds; final duration must be aligned to the actual voiceover.
+- Narration is natural Roman-script Hinglish with English technical sentences mixed in.
+- Technical emphasis: PID vs name/pattern targeting, default SIGTERM, SIGKILL as last resort, and inspecting targets before signaling.
+- Category mapping: Linux.
+
+REFERENCE LIMITATION
+The four Instagram reference Reel URLs in the master instructions were inaccessible in the available browser. No reference-specific editing claims have been made. Ask for uploaded video files or screen recordings before attempting to reproduce their specific style.
+
+PRODUCTION STATUS
+- This package contains text deliverables and an executable Claude video-generation prompt.
+- No MP4 was rendered in this task.
+- No Claude skills were invoked in this environment; the prompt requires Claude to inspect, invoke relevant installed skills and report unavailable ones.
+- No SFX files are claimed as used.
+- Audio effects.zip was not inspected in a Claude production environment.
+- Final video metadata (duration, resolution, frame rate, bitrate and file size) must be measured after rendering.
+
+TechTalk Desi | @techtalk.desi
