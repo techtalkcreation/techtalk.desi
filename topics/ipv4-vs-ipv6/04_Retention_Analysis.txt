@@ -1,0 +1,20 @@
+TOPIC: IPv4 vs IPv6
+SELECTED STRUCTURE: Problem → visual contrast → operational differences → practical cloud example → actionable takeaway.
+
+OPENING CURIOSITY
+Start with the simple fact that every networked device needs an IP address, then reveal the address-space limitation behind IPv4.
+
+REHOOK
+After the 32-bit versus 128-bit comparison, pivot with: “But the real difference is not just the number of digits.” This earns attention for the practical protocol differences.
+
+PAYOFF
+Show DNS A/AAAA records, ARP versus IPv6 Neighbor Discovery, SLAAC/DHCPv6 and default routes. This moves the Reel beyond a memorized bit-count comparison.
+
+REAL-WORLD PROOF
+Use a dual-stack AWS VPC and EC2 workload to demonstrate coexistence and gradual migration.
+
+ENDING
+Clarify that IPv4 remains in use and engineers must understand both protocols. Close with one keyword CTA: IPGUIDE for the free IPv4 vs IPv6 cheat sheet.
+
+ESTIMATED DURATION
+Approximately 85–100 seconds at a natural single-narrator pace. Final edit must follow the recorded narration rather than padding to a fixed duration.
