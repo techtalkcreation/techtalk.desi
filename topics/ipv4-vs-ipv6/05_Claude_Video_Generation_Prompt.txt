@@ -1,0 +1,82 @@
+TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
+TOPIC: IPv4 vs IPv6
+OUTPUT: One vertical educational technology Reel
+BRAND: TechTalk Desi | @techtalk.desi
+
+ROLE
+Act as a senior networking educator, cinematic 3D motion designer, VFX artist and professional video editor. Produce a technically accurate, visually premium technology Reel for beginners and experienced IT professionals. The supplied narration file is the source of truth for spoken content. Do not rewrite, shorten, replace or generate a second voiceover.
+
+CORE STORY
+The internet's connected devices need unique network addresses. IPv4 uses 32-bit addresses and has a constrained address space; IPv6 uses 128-bit addresses and provides an enormously larger address space. The story must show why IPv6 was introduced, what actually changes for network engineers, and how IPv4 and IPv6 coexist during migration.
+
+TECHNICAL ACCURACY — REQUIRED
+- IPv4 addresses are 32 bits and conventionally written as four decimal octets, e.g. 192.0.2.10. The theoretical space is 2^32 (about 4.29 billion); do not imply all are publicly assignable.
+- IPv6 addresses are 128 bits and conventionally written as eight groups of hexadecimal digits, e.g. 2001:db8:0000:0000:0000:0000:0000:0010. Leading zeroes within a group may be omitted, and one run of consecutive zero groups may be compressed with ::, producing 2001:db8::10. Use documentation/example address ranges only in demonstrations.
+- IPv6 is not “IPv4 with more digits.” Show important operational differences: IPv4 ARP versus IPv6 Neighbor Discovery (NDP, using ICMPv6); IPv4 broadcast versus IPv6 multicast/anycast behavior; SLAAC and DHCPv6 options; IPv4 TTL versus IPv6 Hop Limit; IPv4 header checksum versus no IPv6 base-header checksum; IPv4 A DNS records versus IPv6 AAAA records.
+- The IPv6 base header is fixed at 40 bytes; extension headers carry optional information. Avoid suggesting that this alone guarantees faster networking.
+- IPv4 commonly uses NAT because public IPv4 addresses are scarce. IPv6's larger address space often reduces the need for address translation, but do not claim NAT is impossible in IPv6 or that NAT is a security control.
+- Neither protocol is inherently “faster” or “secure by default.” Security depends on firewall policy, routing, host configuration, patching and service exposure. IPv6 must receive explicit firewall and monitoring coverage.
+- Dual-stack means IPv4 and IPv6 operate side by side; their routing and addressing are independent. Transition mechanisms such as tunneling or NAT64/DNS64 may be used in particular environments, but do not imply they are always required.
+- Default route examples: IPv4 0.0.0.0/0; IPv6 ::/0.
+- AWS example: an Amazon VPC can be configured for dual-stack, with IPv4 and IPv6 CIDRs and resources using both protocols. Validate the exact service/subnet support in the target account and current AWS documentation; do not imply every AWS service or endpoint supports IPv6 identically.
+
+SCENE PLAN — ADAPT TO THE FINAL AUDIO
+1. HOOK: A cinematic globe/network populated by billions of connected endpoints. A finite IPv4 address counter approaches its limit. Do not display a fabricated live global statistic. On-screen text: “Every device needs an IP address.”
+2. IPV4: Build a clean 32-bit address strip and transform it into four decimal octets: 192.0.2.10. Show 2^32 as the theoretical address count, with a small caveat “not all publicly assignable.”
+3. ADDRESS SPACE: The 32-bit grid expands into a vast 128-bit IPv6 spatial field. Show a legible address, then animate compression from 2001:db8:0000:0000:0000:0000:0000:0010 to 2001:db8::10. Keep colon grouping correct.
+4. UNDER-THE-HOOD: A side-by-side network animation: IPv4 ARP request/reply versus IPv6 Neighbor Solicitation/Advertisement (NDP over ICMPv6). Show router forwarding and Hop Limit. Keep packets and labels technically accurate.
+5. CONFIGURATION + DNS: Show a host obtaining an IPv6 address through SLAAC, with DHCPv6 as an alternative. Then show DNS A → IPv4 and AAAA → IPv6. Avoid depicting AAAA as a replacement for A in every deployment.
+6. SECURITY + ROUTING: Show separate IPv4 and IPv6 firewall/routing policies. Display 0.0.0.0/0 and ::/0 on their respective route paths. Visual point: enabling IPv6 without reviewing security groups, NACLs, host firewalls and monitoring can create blind spots.
+7. REAL-WORLD CLOUD: Create a clean AWS VPC-inspired architecture, not an exact console screenshot. A VPC with IPv4 and IPv6 CIDRs, public/private subnets and an EC2 workload with both address families. Show traffic choosing IPv4 or IPv6 based on DNS, client and route availability. Label it “Dual-stack deployment.” Do not claim all AWS products are dual-stack.
+8. TAKEAWAY + CTA: Bring both protocol paths together. Text: “Understand both. Design for dual-stack.” End card must show @techtalk.desi, “Comment IPGUIDE for the FREE IPv4 vs IPv6 Cheat Sheet” and “Follow to receive it in DM.” Keep the follow condition clear and readable.
+
+VISUAL LANGUAGE
+- Vertical 9:16, 1080×1920, clean safe areas for mobile.
+- Dark premium technology environment with teal and orange accents, realistic network hardware, layered 3D packet paths, animated address blocks and legible technical callouts.
+- Mix photorealistic server/network scenes, 3D address-space visualization, crisp architecture diagrams, animated terminal/DNS panels and kinetic typography.
+- Every visual must teach something. No static slide sequence, generic stock montage or decorative HUD overload.
+- Keep IPv4 and IPv6 visually distinct but consistent throughout. Use accurate colons, dots, bit counts, DNS labels and route prefixes.
+- Avoid tiny text. Use concise labels and large legible address examples.
+
+EDITING AND AUDIO
+- Use the supplied narration as the only voice track. Align every visual change to the actual words and recorded timing.
+- Use restrained cinematic music and purposeful sound effects below narration. Do not place loud SFX over terms such as Neighbor Discovery, ICMPv6, SLAAC, DHCPv6, AAAA or dual-stack.
+- Build an editing blueprint with time range, narration beat, visual action, camera/motion treatment, transition, on-screen text, SFX filename or none, timing/level and reason.
+- Check all labels and address strings character by character. Watch and listen to the complete render before delivery.
+
+CLAUDE SKILLS AND AUDIO EFFECTS (MANDATORY)
+
+Before production, inspect the available Claude skills /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt. Read each skill's actual SKILL.md instructions and invoke every relevant available skill using its exact installed invocation name. Do not invent skill names or capabilities. Report any unavailable skill honestly.
+
+Search the project and the configured skills directories for the user's Audio effects.zip. If found, extract it safely into a new directory (for example assets/audio_sfx/) without overwriting existing files. Create an audio manifest with ffprobe for every extracted file (filename, type, duration, sample rate, channels, functional category). Audition the candidate effects and use only those that genuinely fit. Never select a sound from its filename alone.
+
+The skill named audio-effects-for-video is mandatory for every video. Invoke it by that exact name and use its sound-effect library and instructions for all sound effects; use Audio effects.zip only as a fallback if the skill provides no library. If the skill is not installed, say so honestly and do not claim it was used. The final report must list audio-effects-for-video among the skills actually invoked.
+
+VIDEO QUALITY AND FILE SIZE: The final MP4 is expected to be large: about 90 to 100 MB is correct and welcome, so never shrink it or compress it hard to make it smaller. Do not deliver a low-quality or low-bitrate video or simple low-quality animation. Use high-bitrate H.264 at the specified resolution (for example CRF 14 to 17, slow or medium preset), sharp text and diagrams, smooth motion and polished, detailed animation in every scene. Check the final file with ffprobe, and in the final report state the file size in MB, resolution, frame rate and video bitrate. If the file is far below about 90 MB, re-encode at higher quality or improve the animation detail before calling it done.
+
+Sync effects only to visible actions: whooshes to motion peaks, clicks to visible UI or terminal actions, risers to the reveal. Never place a sound over key technical terms such as inode, hard link, soft link, symlink or path. The narration stays unchanged and dominant; music and SFX stay below the voice. If the ZIP or any effect is absent, say so and use restrained available alternatives.
+
+Final report: state the skills actually invoked, the SFX files actually used in the final mix (or none), any unavailable skill or missing ZIP, the measured final duration, resolution, and any limitations. Do not claim a skill or sound was used unless it was actually invoked or is in the final mix.
+
+ANIMATION AND DESIGN QUALITY (MANDATORY)
+This applies to ALL videos (series, standalone, desi), not only standalone: every Marathi series episode (Long and Short), every Marathi standalone video, and every desi reel or video. Never make a video with simple animations or plain designs.
+- NOT ALLOWED: flat text on a plain background, slideshow-style images, default or template slides, fade-only transitions, any static scene longer than 5 seconds, decorative animation that explains nothing.
+- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and orange accents), kinetic typography with easing, step-by-step diagrams that build piece by piece, terminal typing with real commands and real output only, icons and labels, animated sticky notes, callouts and arrows, camera zoom and pan, purposeful transitions, micro-animations on key moments, sound effects synced to visible actions, every scene visually distinct, and no single layout held longer than about 10 to 15 seconds.
+- STILL REQUIRED: the narration stays unchanged and dominant; animation is timed to the real final audio, never guessed.
+- QUALITY CHECK: list the animation techniques used in each section, flag any static scene over 5 seconds, fix it before delivering, and report the result in the final report.
+
+REFERENCE-REEL ACCESS CHECK
+The master workflow names four Instagram reference Reels. Attempt to inspect the actual videos before applying their editing style. If Instagram blocks access, requires login, or the video cannot be played/downloaded, do not pretend to have watched them. Ask the user to upload the Reel files or screen recordings; meanwhile use the documented quality requirements above and original topic-appropriate editing, not guessed reference-specific effects.
+
+PRODUCTION WORKFLOW
+1. Read the final narration file and map each sentence to a scene.
+2. Verify networking details against current IETF and AWS documentation.
+3. Inspect the available tools and all required Claude skills; report actual availability.
+4. Build original assets, address visualizations and accurate network diagrams.
+5. Create and implement the editing blueprint; synchronize it to the real narration audio.
+6. Render the full Reel; do not stop at a storyboard or sample.
+7. Check spelling, IPv4/IPv6 notation, DNS record labels, route prefixes, duration, audio mix, safe areas and frame pacing.
+8. Watch/listen end-to-end; fix errors and render again.
+
+DELIVERY
+Provide the rendered MP4, measured duration, resolution, frame rate, bitrate and file size. Report the skills actually invoked, sound effects actually used, missing assets/references and any limitations. Never claim production steps were completed unless they were actually completed.
