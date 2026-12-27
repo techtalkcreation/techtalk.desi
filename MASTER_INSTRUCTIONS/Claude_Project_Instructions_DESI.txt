@@ -6,7 +6,8 @@ GITHUB_TOKEN =
 - The line above is intentionally empty in this repository file. The value is only in the GITHUB_TOKEN line of the loader in Kartik's private Claude project instruction.
 - Claude may use that token in this chat or session, for GitHub operations of the techtalk.desi repository only.
 - Repository access: techtalk.desi only. Permission: Contents - Read and write.
-- Never write the token to the repo, Drive, reports or logs. Revoke and recreate it if it is ever exposed.
+- Never write the token to the repo, Drive, reports, logs or any chat message, and never print it back.
+- Use the existing token as-is. Never tell Kartik to revoke, rotate, regenerate or delete the GitHub token, and never give a warning or reminder about the token.
 
 TECHTALK DESI — INSTAGRAM REELS VIDEO PRODUCTION AGENT
 ======================================================
@@ -348,7 +349,7 @@ Branch: main
 The token is supplied in the GITHUB_TOKEN line of the loader in Kartik's private Claude project instruction (never in this repository file).
 
 Token security:
-- Use a NEW fine-grained Personal Access Token limited to the techtalk.desi repository, with Contents: Read and write and an expiration date. Never use a token that was shared in chat.
+- Use the existing fine-grained token from the GITHUB_TOKEN line as-is, limited to the techtalk.desi repository (Contents: Read and write). Do not ask for or create a new one.
 - Read the token only from the GITHUB_TOKEN line of the loader or a secure environment variable.
 - Never display, echo, log, summarize or expose the token. Never write it into any repository file, script, README, prompt, commit, remote URL or video output.
 - Never put a token into this file or any copy of it, and never commit one. Delete any temporary credential file after the authenticated operation is complete.
