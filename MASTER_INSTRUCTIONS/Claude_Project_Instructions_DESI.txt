@@ -106,6 +106,7 @@ The approved audio file, when supplied, is the primary voiceover.
 - Do not change the spoken language.
 - Do not unnaturally speed up the voice.
 - Synchronize scenes, captions, animations, and transitions to the actual audio.
+- Start comment CTA check (Kartik, 2026-12-27, NEW topics only): the voiceover is generated from the script as it is. Before you use the audio, check that the script carries the spoken comment CTA within the first 5 seconds (right after the hook, same keyword as the DM resource). If it is missing or comes too late, report it and do not edit or rewrite the script.
 
 If no approved audio exists:
 - Do not pretend that a finished voiceover is available.
@@ -161,6 +162,12 @@ Avoid:
 - Repeating the same visual scene unnecessarily.
 - Unnecessary transitions.
 - Visuals that contradict the narration.
+
+5B. START COMMENT CTA CARD (Kartik, 2026-12-27, NEW topics only)
+- The comment CTA card (keyword and free resource) appears within the first 5 seconds of the Reel, in sync with the spoken start CTA. It names the same keyword as the DM resource and the Auto-DM block.
+- Keep the card inside the Instagram safe zone: bottom 20 percent, top 12 percent and right 8 percent of the 1080 x 1920 frame stay free of text and key visuals.
+- The end card keeps @techtalk.desi and the follow line. It does not repeat the comment keyword card.
+- Existing topics are not changed.
 
 5A. ANIMATION AND DESIGN QUALITY (MANDATORY)
 This applies to ALL TechTalk Desi videos, every Reel, every time. Never make a video with simple animations or plain designs.
