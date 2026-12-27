@@ -1,8 +1,12 @@
 TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
 TOPIC: kill vs pkill vs killall
 CATEGORY: Linux
+DESTINATION: Instagram Reel | Independent topic | @techtalk.desi
+REEL FILE: Kill-vs-pkill-vs-killall-Linux-Instagram-Reel.mp4 at the topic root (topics/kill-vs-pkill-vs-killall/).
+AUDIO: Use the approved narration file topics/kill-vs-pkill-vs-killall/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 110.3 seconds). Do not generate a replacement voice.
+THUMBNAIL: topics/kill-vs-pkill-vs-killall/thumbnails/thumbnail-instagram-kill-vs-pkill-vs-killall-2026-12-27.png (already built; do not regenerate).
 FORMAT: Vertical 9:16, 1080x1920
-TARGET DURATION: Approximately 75–90 seconds; align the final edit to the actual supplied narration.
+TARGET DURATION: 110.3 seconds, the complete approved narration (measured 110.32 s). Scene timings below are aligned to the recorded narration.
 
 ROLE
 Create a premium, high-retention Linux technology Reel. Act as a technology documentary filmmaker, Linux technical educator, 3D motion-graphics artist, VFX supervisor and professional editor. The result must feel polished and cinematic, not like a slideshow or generic AI template.
@@ -16,12 +20,12 @@ Explain that kill sends SIGTERM by default when no signal is specified. SIGTERM 
 Do not imply these commands are interchangeable or that killall has identical behavior on every Unix-like operating system. This video is Linux-focused; mention that implementations/options vary across systems.
 
 SCENE-BY-SCENE PLAN
-1. Hook — Show a realistic Linux production terminal and several process cards. One process is highlighted while the others remain active. Large kinetic text: “PID or PROCESS NAME?” Support the spoken hook; do not show a fake terminal command.
-2. kill — Camera pushes into one process card with PID 2450. Animate a signal packet travelling to that exact PID. Display the real command: kill 2450 and label “SIGTERM by default”. Then briefly show kill -9 2450 with a clear LAST RESORT warning. Explain graceful request versus forced termination.
-3. pkill — Transition from one PID to a process-name search field. Show the real commands pkill -TERM nginx, pkill -x worker, and pkill -u appuser worker as examples. Make clear that name/pattern and filters determine which processes match. Do not fabricate terminal output.
-4. killall — Show several process instances with the same name being selected together. Display killall nginx. Label “all matching process names (Linux)”. Make the scope visually obvious.
-5. Practical scenario — A server worker is stuck. Show pgrep -a worker for inspection, then a carefully chosen termination command, followed by verification with pgrep -a worker. Do not invent output or claim the process definitely exits. The narration says to verify the result.
-6. Payoff and end card — Three clean animated columns: “kill → PID”, “pkill → name/pattern + filters”, “killall → all matching names”. Then CTA card: “Comment PROCESS for the FREE Linux Process Management Cheat Sheet” and “Follow to receive it in DM”. Show @techtalk.desi clearly. State that following is mandatory to receive the free resource through DM.
+1. Hook (0–10s) — Show a realistic Linux production terminal and several process cards. One process is highlighted while the others remain active. Large kinetic text: “PID or PROCESS NAME?” Support the spoken hook; do not show a fake terminal command.
+2. kill (10–29s) — Camera pushes into one process card with PID 2450. Animate a signal packet travelling to that exact PID. Display the real command: kill 2450 and label “SIGTERM by default”. Then briefly show kill -9 2450 with a clear LAST RESORT warning. Explain graceful request versus forced termination.
+3. pkill (29–46s) — Transition from one PID to a process-name search field. Show the real commands pkill -TERM nginx, pkill -x worker, and pkill -u appuser worker as examples. Make clear that name/pattern and filters determine which processes match. Do not fabricate terminal output.
+4. killall (46–61s) — Show several process instances with the same name being selected together. Display killall nginx. Label “all matching process names (Linux)”. Make the scope visually obvious.
+5. Practical scenario (61–75s) — A server worker is stuck. Show pgrep -a worker for inspection, then a carefully chosen termination command, followed by verification with pgrep -a worker. Do not invent output or claim the process definitely exits. The narration says to verify the result.
+6. Payoff and end card (75–110s) — Three clean animated columns: “kill → PID”, “pkill → name/pattern + filters”, “killall → all matching names”. Then CTA card: “Comment PROCESS for the FREE Linux Process Management Cheat Sheet” and “Follow to receive it in DM”. Show @techtalk.desi clearly. State that following is mandatory to receive the free resource through DM.
 
 TECHNICAL ACCURACY
 - Commands must be valid Linux examples.
@@ -36,6 +40,7 @@ TECHNICAL ACCURACY
 
 VISUAL DIRECTION
 Use photorealistic server-room macro shots, 3D process cards, animated PID labels, signal-wave visualizations, process-tree diagrams, terminal close-ups and crisp motion graphics. Use layered parallax, depth, restrained volumetric lighting, dark technology base with teal and orange accents, kinetic typography, purposeful camera moves and clean technical callouts. Keep each scene visually distinct and never hold a static layout for more than about 5 seconds. Do not let effects obscure commands or key terms.
+No subtitles or captions in the video. The narration and the on-screen command text carry the message.
 
 EDITING AND AUDIO
 Use the supplied final narration as the single source of truth. Do not rewrite, replace or generate another voiceover. Time every visual to the actual spoken words. Narration remains dominant; music and SFX stay below it. Use sound only when it matches a visible action.

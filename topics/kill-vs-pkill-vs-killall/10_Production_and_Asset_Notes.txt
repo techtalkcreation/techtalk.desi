@@ -19,7 +19,7 @@ CONTENT NOTES
 - Selected free-resource keyword: PROCESS.
 - Exact promised resource: FREE Linux Process Management Cheat Sheet.
 - The resource text is complete and intended for Claude to convert into a PDF in the video job. ChatGPT does not create or push the PDF.
-- Estimated Reel duration: approximately 75–90 seconds; final duration must be aligned to the actual voiceover.
+- Estimated Reel duration: the approved narration measures about 110.3 seconds (audio/03_Hinglish_Narration_Script.mp3); final duration must be aligned to it.
 - Narration is natural Roman-script Hinglish with English technical sentences mixed in.
 - Technical emphasis: PID vs name/pattern targeting, default SIGTERM, SIGKILL as last resort, and inspecting targets before signaling.
 - Category mapping: Linux.
