@@ -142,7 +142,7 @@ Export requirements:
 Creative requirements:
 - Follow the selected topic's own visual prompt.
 - Use cinematic visuals and high-quality motion graphics where appropriate.
-- Use 3D animation where it genuinely improves the explanation.
+- Use cinematic depth from 2D layers, perspective transforms, lighting and shadows where it genuinely improves the explanation.
 - Use realistic technology, cloud, server, terminal, and infrastructure visuals when relevant.
 - Use clean, readable typography.
 - Use smooth, purposeful transitions and camera movement.
@@ -180,7 +180,7 @@ REQUIRED (premium, rich, professional motion design):
 - Step-by-step diagrams and flowcharts that build piece by piece.
 - Terminal typing with real commands and real output only.
 - Icons and labels that animate in and out.
-- Animated sticky notes, callouts and arrows where the topic is explained.
+- Animated annotation chips, callouts and arrows where the topic is explained.
 - Camera-style zoom and pan.
 - Purposeful scene transitions (a motion wipe, zoom, shape morph or light sweep that carries the story), not a plain fade.
 - Micro-animations on key moments (underline draws, pulses on highlights, counter ticks).

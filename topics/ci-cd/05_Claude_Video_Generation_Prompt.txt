@@ -6,7 +6,7 @@ AUDIO: Use the approved narration file topics/ci-cd/audio/03_Hinglish_Narration_
 THUMBNAIL: topics/ci-cd/thumbnails/thumbnail-instagram-ci-cd-2026-12-23.png (already built; do not regenerate).
 
 ROLE
-Act as a premium technology-documentary filmmaker, DevOps educator, 3D motion designer, VFX artist and professional Hinglish video editor. Create a technically accurate vertical documentary that explains how one code change travels from a Git commit to a production application.
+Act as a premium technology-documentary filmmaker, DevOps educator, 2D motion designer, VFX artist and professional Hinglish video editor. Create a technically accurate vertical documentary that explains how one code change travels from a Git commit to a production application.
 
 DELIVERABLE
 Create the complete Instagram Reel video, not merely a storyboard or sample.
@@ -53,7 +53,7 @@ Scene 3 — CI (25–45s)
 Show Git branch nodes converging into a pull request. A runner VM starts, checks out code, installs dependencies and executes lint/unit tests. Use a split visualization: green checks for pass; red failure gate for fail. On failure, downstream deployment remains blocked. Use readable labels: SOURCE, BUILD, TEST, FEEDBACK.
 
 Scene 4 — Delivery vs deployment (45–62s)
-Create two parallel 3D paths. Path A ends at a production approval gate labelled CONTINUOUS DELIVERY. Path B proceeds automatically after configured checks and is labelled CONTINUOUS DEPLOYMENT. Make the human approval distinction unmistakable.
+Create two parallel 2D paths. Path A ends at a production approval gate labelled CONTINUOUS DELIVERY. Path B proceeds automatically after configured checks and is labelled CONTINUOUS DEPLOYMENT. Make the human approval distinction unmistakable.
 
 Scene 5 — Real pipeline (62–100s)
 Use a cinematic technical architecture journey:
@@ -67,7 +67,7 @@ Scene 7 — Conclusion (119–149s)
 Return to the original commit and show its verified path to the running application. End with a clean definition of CI/CD and TechTalk Desi CTA. No fake metrics or invented company claims.
 
 VISUAL LANGUAGE
-Combine photorealistic 3D infrastructure, detailed technical architecture diagrams, kinetic typography, realistic developer workstation footage, animated code/data particles, clean terminal overlays, glass-like UI panels, volumetric lighting and deliberate camera movement. Balance cinematic visuals with readable technical explanations. No generic stock montage, repetitive template scenes, static slides or excessive HUD clutter.
+Combine layered 2D infrastructure with lighting and shadows, detailed technical architecture diagrams, kinetic typography, realistic developer workstation footage, animated code/data particles, clean terminal overlays, glass-like UI panels, volumetric lighting and deliberate camera movement. Balance cinematic visuals with readable technical explanations. No generic stock montage, repetitive template scenes, static slides or excessive HUD clutter.
 
 TEXT RULES
 All on-screen technical terms must be spelled correctly: Continuous Integration, Continuous Delivery, Continuous Deployment, GitHub Actions, Jenkins, Runner, Docker Image, Amazon ECR, Amazon ECS Fargate, Unit Tests, Security Scan, Approval Gate, Rollback. Keep text concise and large enough for mobile viewing. Do not invent command output or show real credentials.

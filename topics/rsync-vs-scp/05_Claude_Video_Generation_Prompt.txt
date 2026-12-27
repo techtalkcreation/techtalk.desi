@@ -13,7 +13,7 @@ OUTPUT
 - Target duration: 119.1 seconds, the complete approved narration (measured 119.09 s). Do not shorten the narration to fit an edit; align the final duration to the actual voiceover rather than padding or rushing it.
 - Use the supplied narration file unchanged as the only voiceover.
 - Do not generate a replacement voice.
-- High-quality cinematic 3D visuals, crisp typography, readable terminal UI and professional sound design.
+- High-quality cinematic 2D visuals with depth from layers, lighting and shadows, crisp typography, readable terminal UI and professional sound design.
 - Do not create a slideshow or generic AI-looking sequence.
 
 CORE MESSAGE
@@ -82,7 +82,7 @@ PRODUCTION WORKFLOW
 3. Inspect all required skills and invoke relevant available ones.
 4. Search for Audio effects.zip and existing extracted SFX; create an ffprobe manifest if found.
 5. Build an editing blueprint with scene timing, narration phrase, visual action, camera treatment, text, SFX filename/timing/level and music treatment.
-6. Create original 3D assets, terminal graphics and data-transfer visualizations.
+6. Create original 2D assets, terminal graphics and data-transfer visualizations.
 7. Render the complete Reel; do not stop at a storyboard.
 8. Watch and listen to the full render. Check duration, legibility, sync, safe areas, audio levels and technical accuracy.
 9. Export high-quality H.264 and report actual measured duration, resolution, frame rate, bitrate and file size.

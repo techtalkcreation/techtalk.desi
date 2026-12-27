@@ -7,7 +7,7 @@ Target duration: Approximately 2 minutes 20 seconds to 2 minutes 45 seconds. Mat
 Output requested: Complete rendered Instagram Reel using the supplied narration audio. Do not generate or replace voiceover.
 
 ROLE
-Act as a senior Linux systems educator, technology documentary filmmaker, cinematic 3D motion-graphics artist and professional short-form video editor. Build a premium, technically accurate visual explanation, not a static slideshow.
+Act as a senior Linux systems educator, technology documentary filmmaker, cinematic 2D motion-graphics artist and professional short-form video editor. Build a premium, technically accurate visual explanation, not a static slideshow.
 
 SOURCE OF TRUTH
 Use the final narration audio supplied by the creator as the primary voiceover. Preserve it unchanged. Do not invent, regenerate or replace narration. If audio is missing, prepare the project assets and report the missing input; do not claim a finished synchronized video.
@@ -36,7 +36,7 @@ SCENE-BY-SCENE VISUAL DIRECTION — FOLLOW NARRATION
 9. CTA END CARD: Show exact text: “Comment SUDO”, “FREE sudo vs su Linux Admin Interview Cheat Sheet”, “Follow @techtalk.desi to receive it in DM”. Following is required to receive the resource. Keep branding discreet and do not say the handle aloud if the narration already mentions the spoken brand name.
 
 VISUAL LANGUAGE
-- Photorealistic 3D Linux server environment, terminal glass panels and controlled camera moves.
+- Linux server environment built from 2D layers with lighting and shadows, terminal glass panels and controlled camera moves.
 - High-quality command-line typography, readable on a phone.
 - Use a consistent visual identity for the invoking user, target user and root identity.
 - Animate privilege elevation as a scoped permission path; animate su as a user-context transition.

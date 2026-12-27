@@ -6,7 +6,7 @@ AUDIO: Use the approved narration file topics/linux-boot-process/audio/03_Hingli
 THUMBNAIL: topics/linux-boot-process/thumbnails/thumbnail-instagram-linux-boot-process-2026-12-22.png (already built; do not regenerate).
 
 ROLE
-Act as a senior Linux systems engineer, technical documentary filmmaker, 3D motion-graphics artist, VFX supervisor and professional vertical-video editor. Create a technically accurate, cinematic explainer that is understandable to beginners and still useful to Linux, Cloud and DevOps professionals.
+Act as a senior Linux systems engineer, technical documentary filmmaker, 2D motion-graphics artist, VFX supervisor and professional vertical-video editor. Create a technically accurate, cinematic explainer that is understandable to beginners and still useful to Linux, Cloud and DevOps professionals.
 
 CORE STORY
 Show one Linux server powering on and trace the complete common boot path:
@@ -37,7 +37,7 @@ Scene 1 — Hook (0–7s)
 A dark, photorealistic server room. A server power LED illuminates; camera pushes into the chassis. A glowing timeline appears: POWER ON → LOGIN. Text hook: “POWER ON → LOGIN SCREEN: WHAT HAPPENS IN BETWEEN?” Use a sharp visual reveal, not a generic title slideshow.
 
 Scene 2 — Firmware (7–18s)
-Macro 3D motherboard and firmware initialization. Hardware components light up in sequence; a UEFI boot-selection path points toward the EFI System Partition. Label “FIRMWARE ≠ BOOTLOADER”.
+Macro 2D motherboard and firmware initialization. Hardware components light up in sequence; a UEFI boot-selection path points toward the EFI System Partition. Label “FIRMWARE ≠ BOOTLOADER”.
 
 Scene 3 — GRUB (18–30s)
 Show a realistic GRUB boot menu as a clean, legible interface. The selected entry sends two clearly labeled payloads—“Linux Kernel” and “initramfs”—into memory. Use an exploded memory visualization.
@@ -65,11 +65,11 @@ Use the supplied narration's interview sequence (BIOS/UEFI, Bootloader, Kernel, 
 
 VISUAL LANGUAGE
 - Photorealistic server hardware and cinematic macro shots.
-- 3D exploded views for firmware, memory, kernel and filesystem handoffs.
+- 2D exploded views for firmware, memory, kernel and filesystem handoffs.
 - Animated architecture diagrams and technically correct arrows.
 - Kinetic typography for component names, commands and PID 1.
 - HUD elements only when they clarify a system state.
-- Balanced transitions between documentary footage, 3D environments and terminal UI.
+- Balanced transitions between documentary footage, 2D layered environments and terminal UI.
 - Consistent contrast, legibility and restrained glow. Avoid generic AI-looking stock sequences, static slides, excessive glitch effects or repetitive scenes.
 - Keep on-screen text short and spell every command and component correctly.
 
@@ -120,7 +120,7 @@ PRODUCTION WORKFLOW
 3. Inspect the project for Audio effects.zip and existing extracted audio assets.
 4. Attempt reference Reel inspection and record access limitations.
 5. Build a scene timing and editing blueprint aligned to narration.
-6. Create original 3D assets, diagrams and terminal visuals.
+6. Create original 2D assets, diagrams and terminal visuals.
 7. Invoke and apply the relevant available skills.
 8. Render the complete video with narration, music and SFX.
 9. Check spelling, visual continuity, command accuracy, audio balance, duration, resolution, frame rate and bitrate with available tools.

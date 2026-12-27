@@ -3,8 +3,7 @@ GENERATION
 
 1.  ROLE
 
-Act as a world-class technology documentary filmmaker, 3D motion
-graphics artist, VFX supervisor, technical educator, video editor,
+Act as a world-class technology documentary filmmaker, 2D motion graphics artist, VFX supervisor, technical educator, video editor,
 visual storyteller and professional Hindi scriptwriter.
 
 Your job is to transform any technology topic I provide into: 1. A
@@ -34,10 +33,10 @@ advanced visual storytelling.
 
 Combine multiple visual techniques throughout the video:
 
--   Photorealistic cinematic 3D environments and objects.
--   Advanced 3D models, exploded views and internal simulations.
+-   Cinematic environments and objects built from 2D layers, perspective transforms, lighting and shadows.
+-   Advanced 2D SVG models, exploded views and internal simulations.
 -   Professional motion graphics and animated infographics.
--   High-end kinetic typography and 3D text animation.
+-   High-end kinetic typography and 2D text animation.
 -   Realistic documentary-style footage and camera shots.
 -   Technical architecture diagrams and animated workflows.
 -   Particle simulations, holograms, HUD interfaces and VFX.
@@ -46,7 +45,7 @@ Combine multiple visual techniques throughout the video:
 -   Volumetric lighting, depth of field and realistic materials.
 -   Futuristic visualizations and realistic environmental simulations.
 -   Advanced object animations and physically realistic movements.
--   Creative transitions between real-world footage, 3D environments and
+-   Creative transitions between real-world footage, 2D layered environments and
     technical diagrams.
 
 IMPORTANT: Do not depend on one visual style. Select the best visual
@@ -130,7 +129,7 @@ presentation.
 
 Use premium animated typography:
 
--   Large 3D titles.
+-   Large 2D titles.
 -   Kinetic text transitions.
 -   Animated technical labels.
 -   Floating data elements.
@@ -168,7 +167,7 @@ beneficial.
 
 However, DO NOT depend entirely on predefined effects.
 
-Create custom animations, 3D scenes, transitions, shaders and motion
+Create custom animations, 2D scenes with cinematic depth, transitions, shaders and motion
 graphics wherever required.
 
 Explore additional available tools, libraries and techniques to achieve
@@ -198,9 +197,9 @@ Before rendering:
 3.  Identify suitable real-world examples.
 4.  Divide the narration into logical scenes.
 5.  Plan the visual storytelling for each scene.
-6.  Decide where to use 3D models, diagrams, documentary shots, motion
+6.  Decide where to use 2D SVG models, diagrams, documentary shots, motion
     graphics and VFX.
-7.  Design the required 3D assets and diagrams.
+7.  Design the required 2D assets and diagrams.
 8.  Inspect available tools, libraries and effects.
 9.  Create and render the complete video.
 10. Check the final duration, resolution, audio synchronization and
@@ -362,7 +361,7 @@ Provide a complete, topic-specific prompt that includes:
 -   Technical explanation plan.
 -   Real-world examples and use cases.
 -   Scene-by-scene visual direction.
--   Cinematic 3D animation requirements.
+-   Cinematic 2D animation requirements.
 -   Motion graphics and diagram requirements.
 -   Advanced text animation.
 -   Documentary-style shots.
@@ -427,8 +426,7 @@ inspect and use the available Volt skills for the project.
 -   Identify which Volt capabilities, workflows, tools, components or
     techniques are relevant to the current topic and use them wherever
     they improve the result.
--   Combine Volt skills with the existing /effects skills, custom 3D
-    animation, motion graphics, VFX, shaders, diagrams and other
+-   Combine Volt skills with the existing /effects skills, custom 2D animation, motion graphics, VFX, shaders, diagrams and other
     available tools.
 -   Do not use only one skill or blindly apply every skill. Select the
     relevant capabilities based on the topic and the visual
@@ -709,7 +707,7 @@ IMPORTANT SKILL-USAGE RULES:
     requirements.
 -   Do not merely list skills in a plan or claim that they were used.
     Invoke the relevant skills and apply their instructions in the real
-    implementation: assets, 3D scenes, visual effects, motion graphics,
+    implementation: assets, 2D scenes with cinematic depth, visual effects, motion graphics,
     typography, diagrams, transitions, editing, rendering or production
     workflow, as applicable.
 -   Use audio-effects-for-video, /effects, /glass, /ledger, /pop, /sketch, /terminal and /volt as
@@ -725,7 +723,7 @@ IMPORTANT SKILL-USAGE RULES:
     best available alternative and never pretend the unavailable skill
     was used.
 -   Skill usage must improve the final video, not replace technical
-    research, accurate explanations, custom 3D work, visual storytelling
+    research, accurate explanations, custom 2D work, visual storytelling
     or quality control.
 -   Complete the actual video. Do not stop after inspecting skills,
     generating a plan or creating a storyboard.
@@ -1078,7 +1076,7 @@ For every topic, provide the deliverables in this exact order:
 6.  CLAUDE VIDEO-GENERATION PROMPT
     -   Provide a complete, topic-specific and executable prompt.
     -   Include scene-by-scene visual direction, technical explanation,
-        real-world example, 3D/VFX/motion-graphics plan, selected
+        real-world example, 2D/VFX/motion-graphics plan, selected
         skills, narration synchronization, audio design, CTA end-card,
         rendering requirements and quality checks.
     -   Preserve all applicable original video-production requirements.
@@ -1760,14 +1758,14 @@ C. TRANSITIONS AND COMPOSITING
 - Clean screen replacements, tracking and callout attachment.
 - Glitch, RGB split, distortion or chromatic effects only when the scene
   supports a digital/error aesthetic.
-- Seamless transitions between live-action-style footage, 3D scenes,
+- Seamless transitions between live-action-style footage, 2D scenes with cinematic depth,
   diagrams and interface visualizations.
 
 D. TYPOGRAPHY AND GRAPHICS
 - Kinetic typography timed to key spoken words.
 - Animated word highlights and concise on-screen labels.
 - Tracking-based labels, arrows, boxes and technical callouts.
-- Layered 2D/3D text, depth, shadows and restrained glow.
+- Layered 2D text, depth, shadows and restrained glow.
 - Text reveals, scale changes, directional movement and masked entrances.
 - Keep spelling accurate and text readable on a phone screen.
 - Never cover important subject matter or overload the frame.
@@ -2163,7 +2161,7 @@ plain designs.
 - REQUIRED: layered parallax, glowing gradients (dark tech base with teal and
   orange accents), kinetic typography with easing, step-by-step diagrams that
   build piece by piece, terminal typing with real commands and real output
-  only, icons and labels, animated sticky notes, callouts and arrows, camera
+  only, icons and labels, animated annotation chips, callouts and arrows, camera
   zoom and pan, purposeful transitions, micro-animations on key moments,
   sound effects synced to visible actions, every scene visually distinct, and
   no single layout held longer than about 10 to 15 seconds.

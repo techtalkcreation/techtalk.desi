@@ -9,7 +9,7 @@ THUMBNAIL: topics/ipv4-vs-ipv6/thumbnails/thumbnail-instagram-ipv4-vs-ipv6-2026-
 Target duration: 139.9 seconds, the complete approved narration (measured 139.86 s). Scene timings below are scaled to it. Scene timings follow the narration order: scene 7 (about 74–88s) plays before scene 6 (about 88–116s).
 
 ROLE
-Act as a senior networking educator, cinematic 3D motion designer, VFX artist and professional video editor. Produce a technically accurate, visually premium technology Reel for beginners and experienced IT professionals. The supplied narration file is the source of truth for spoken content. Do not rewrite, shorten, replace or generate a second voiceover.
+Act as a senior networking educator, cinematic 2D motion designer, VFX artist and professional video editor. Produce a technically accurate, visually premium technology Reel for beginners and experienced IT professionals. The supplied narration file is the source of truth for spoken content. Do not rewrite, shorten, replace or generate a second voiceover.
 
 CORE STORY
 The internet's connected devices need unique network addresses. IPv4 uses 32-bit addresses and has a constrained address space; IPv6 uses 128-bit addresses and provides an enormously larger address space. The story must show why IPv6 was introduced, what actually changes for network engineers, and how IPv4 and IPv6 coexist during migration.
@@ -37,8 +37,8 @@ SCENE PLAN — ADAPT TO THE FINAL AUDIO
 
 VISUAL LANGUAGE
 - Vertical 9:16, 1080×1920, clean safe areas for mobile.
-- Dark premium technology environment with teal and orange accents, realistic network hardware, layered 3D packet paths, animated address blocks and legible technical callouts.
-- Mix photorealistic server/network scenes, 3D address-space visualization, crisp architecture diagrams, animated terminal/DNS panels and kinetic typography.
+- Dark premium technology environment with teal and orange accents, realistic network hardware, layered 2D packet paths, animated address blocks and legible technical callouts.
+- Mix photorealistic server/network scenes, 2D address-space visualization, crisp architecture diagrams, animated terminal/DNS panels and kinetic typography.
 - Every visual must teach something. No static slide sequence, generic stock montage or decorative HUD overload.
 - Keep IPv4 and IPv6 visually distinct but consistent throughout. Use accurate colons, dots, bit counts, DNS labels and route prefixes.
 - Avoid tiny text. Use concise labels and large legible address examples.
@@ -67,7 +67,7 @@ Final report: state the skills actually invoked, the SFX files actually used in 
 ANIMATION AND DESIGN QUALITY (MANDATORY)
 This applies to ALL videos (series, standalone, desi), not only standalone: every Marathi series episode (Long and Short), every Marathi standalone video, and every desi reel or video. Never make a video with simple animations or plain designs.
 - NOT ALLOWED: flat text on a plain background, slideshow-style images, default or template slides, fade-only transitions, any static scene longer than 5 seconds, decorative animation that explains nothing.
-- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and orange accents), kinetic typography with easing, step-by-step diagrams that build piece by piece, terminal typing with real commands and real output only, icons and labels, animated sticky notes, callouts and arrows, camera zoom and pan, purposeful transitions, micro-animations on key moments, sound effects synced to visible actions, every scene visually distinct, and no single layout held longer than about 10 to 15 seconds.
+- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and orange accents), kinetic typography with easing, step-by-step diagrams that build piece by piece, terminal typing with real commands and real output only, icons and labels, animated annotation chips, callouts and arrows, camera zoom and pan, purposeful transitions, micro-animations on key moments, sound effects synced to visible actions, every scene visually distinct, and no single layout held longer than about 10 to 15 seconds.
 - STILL REQUIRED: the narration stays unchanged and dominant; animation is timed to the real final audio, never guessed.
 - QUALITY CHECK: list the animation techniques used in each section, flag any static scene over 5 seconds, fix it before delivering, and report the result in the final report.
 

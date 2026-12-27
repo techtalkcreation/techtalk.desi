@@ -7,7 +7,7 @@ Target duration: Approximately 2 minutes 30 seconds to 3 minutes. Match the supp
 Output requested from Claude: Create the complete video using the supplied narration audio and available assets. Do not generate or replace the voiceover.
 
 ROLE
-Act as a senior technology documentary filmmaker, 3D motion-graphics artist, networking educator and professional short-form video editor. Create a visually premium, technically accurate Instagram Reel. This is not a static slideshow.
+Act as a senior technology documentary filmmaker, 2D motion-graphics artist, networking educator and professional short-form video editor. Create a visually premium, technically accurate Instagram Reel. This is not a static slideshow.
 
 SOURCE OF TRUTH
 Use the supplied narration audio as the primary voiceover. Preserve it unchanged. Match every visual beat to the actual spoken words. If the narration audio is not supplied, stop before final rendering and report the missing input; do not invent a replacement voice.
@@ -32,7 +32,7 @@ VISUAL STORYBOARD — FOLLOW THE COMPLETE NARRATION IN ORDER
 8. Conclusion and CTA: Recap “HTTP = request/response” and “HTTPS = HTTP over TLS”. End card must display @techtalk.desi, “Comment HTTPS”, “FREE HTTP vs HTTPS Interview Cheat Sheet”, and “Follow to receive it in DM”. Clearly communicate that following is required to receive the resource.
 
 VISUAL LANGUAGE
-- Premium 3D browser, server and network environments.
+- Premium 2D browser, server and network environments with depth from layers and shadows.
 - Crisp motion graphics and animated protocol diagrams.
 - Restrained cinematic lighting, depth, parallax and controlled camera movement.
 - Kinetic typography for HTTP, HTTPS, TLS, ENCRYPTION, AUTHENTICATION, INTEGRITY, :80 and :443.

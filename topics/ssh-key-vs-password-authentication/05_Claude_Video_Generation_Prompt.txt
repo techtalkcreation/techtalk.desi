@@ -4,7 +4,7 @@ BRAND: TechTalk Desi | @techtalk.desi
 FORMAT: Vertical 9:16, 1080x1920, premium technology documentary, minimum 120 seconds.
 
 ROLE
-Act as a technology documentary filmmaker, Linux security educator, 3D motion designer, VFX supervisor and professional editor. Produce a technically accurate, visually rich vertical documentary using the supplied narration file 03_Hinglish_Narration_Script.txt as the sole voiceover source.
+Act as a technology documentary filmmaker, Linux security educator, 2D motion designer, VFX supervisor and professional editor. Produce a technically accurate, visually rich vertical documentary using the supplied narration file 03_Hinglish_Narration_Script.txt as the sole voiceover source.
 
 SOURCE AND WORKFLOW
 1. Read all files in this topic folder before production.
@@ -32,7 +32,7 @@ Scene 10 — Lockout warning: administrator tests key access and retains a recov
 Scene 11 — Conclusion: password proves knowledge of a secret; public-key authentication proves possession of the corresponding private key. End with TechTalk Desi identity and Hinglish CTA.
 
 VISUAL LANGUAGE
-Use photorealistic server rooms, realistic Linux workstations, detailed 3D key objects, exploded cryptographic workflow visualizations, kinetic typography, clean architecture diagrams, macro terminal shots, volumetric lighting, depth of field and purposeful transitions. Mix cinematic 3D with clean explanatory motion graphics. Avoid generic AI imagery, static slides, repetitive terminal footage and unreadable UI.
+Use photorealistic server rooms, realistic Linux workstations, detailed 2D key objects, exploded cryptographic workflow visualizations, kinetic typography, clean architecture diagrams, macro terminal shots, volumetric lighting, depth of field and purposeful transitions. Mix cinematic 2D layers with clean explanatory motion graphics. Avoid generic AI imagery, static slides, repetitive terminal footage and unreadable UI.
 
 ON-SCREEN TECHNICAL DETAILS
 Show only accurate, legible commands:

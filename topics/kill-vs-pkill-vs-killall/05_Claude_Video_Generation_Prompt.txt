@@ -9,7 +9,7 @@ FORMAT: Vertical 9:16, 1080x1920
 TARGET DURATION: 110.3 seconds, the complete approved narration (measured 110.32 s). Scene timings below are aligned to the recorded narration.
 
 ROLE
-Create a premium, high-retention Linux technology Reel. Act as a technology documentary filmmaker, Linux technical educator, 3D motion-graphics artist, VFX supervisor and professional editor. The result must feel polished and cinematic, not like a slideshow or generic AI template.
+Create a premium, high-retention Linux technology Reel. Act as a technology documentary filmmaker, Linux technical educator, 2D motion-graphics artist, VFX supervisor and professional editor. The result must feel polished and cinematic, not like a slideshow or generic AI template.
 
 CORE TEACHING OBJECTIVE
 Teach the precise difference:
@@ -39,7 +39,7 @@ TECHNICAL ACCURACY
 - Encourage inspecting the target before sending a signal.
 
 VISUAL DIRECTION
-Use photorealistic server-room macro shots, 3D process cards, animated PID labels, signal-wave visualizations, process-tree diagrams, terminal close-ups and crisp motion graphics. Use layered parallax, depth, restrained volumetric lighting, dark technology base with teal and orange accents, kinetic typography, purposeful camera moves and clean technical callouts. Keep each scene visually distinct and never hold a static layout for more than about 5 seconds. Do not let effects obscure commands or key terms.
+Use photorealistic server-room macro shots, glass-style process cards, animated PID labels, signal-wave visualizations, process-tree diagrams, terminal close-ups and crisp motion graphics. Use layered parallax, depth, restrained volumetric lighting, dark technology base with teal and orange accents, kinetic typography, purposeful camera moves and clean technical callouts. Keep each scene visually distinct and never hold a static layout for more than about 5 seconds. Do not let effects obscure commands or key terms.
 No subtitles or captions in the video. The narration and the on-screen command text carry the message.
 
 EDITING AND AUDIO
@@ -83,7 +83,7 @@ plain designs.
 - REQUIRED: layered parallax, glowing gradients (dark tech base with teal and
   orange accents), kinetic typography with easing, step-by-step diagrams that
   build piece by piece, terminal typing with real commands and real output
-  only, icons and labels, animated sticky notes, callouts and arrows, camera
+  only, icons and labels, animated annotation chips, callouts and arrows, camera
   zoom and pan, purposeful transitions, micro-animations on key moments,
   sound effects synced to visible actions, every scene visually distinct, and
   no single layout held longer than about 10 to 15 seconds.

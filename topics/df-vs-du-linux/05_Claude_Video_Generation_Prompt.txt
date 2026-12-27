@@ -10,7 +10,7 @@ Create a polished, high-retention vertical technology Reel explaining the differ
 
 FORMAT AND VISUAL QUALITY
 - Vertical 9:16, 1080x1920, 30 FPS.
-- Premium cinematic 3D technology documentary look; not a slideshow or generic AI montage.
+- Premium cinematic technology documentary look built from 2D layers, lighting and shadows; not a slideshow or generic AI montage.
 - Use realistic Linux server-room imagery, terminal close-ups, filesystem visualizations, animated storage blocks, clean technical diagrams and restrained HUD elements.
 - Keep terminal commands large, correctly spelled and readable on a phone.
 - Maintain visual continuity, clear contrast, polished lighting and smooth motion.
@@ -38,7 +38,7 @@ Edit: Split-screen wipe; subtle pop on the two command names.
 
 SCENE 3 — DF
 Narration: “df filesystem ka overall space batata hai…”
-Visual: 3D filesystem volume divided into total, used and available blocks; mounted filesystem labels appear. Terminal command: df -hT. Explain total/used/available and filesystem type. Do not imply df identifies the largest directory.
+Visual: 2D filesystem volume divided into total, used and available blocks; mounted filesystem labels appear. Terminal command: df -hT. Explain total/used/available and filesystem type. Do not imply df identifies the largest directory.
 
 SCENE 4 — DU
 Narration: “du directories ke andar files ko scan karke…”

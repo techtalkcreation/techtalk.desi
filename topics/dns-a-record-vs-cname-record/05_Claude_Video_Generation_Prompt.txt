@@ -7,7 +7,7 @@ DURATION: Minimum 120 seconds. Build to the complete approved narration duration
 AUDIO: Use the separately supplied approved narration unchanged as the primary voiceover. If no approved audio is present, do not invent or synthesize a replacement; report the missing source and prepare the project only.
 
 OBJECTIVE
-Create a premium, technically accurate technology documentary explaining DNS A Record versus CNAME Record. Use cinematic 3D environments, clean network diagrams, motion graphics, terminal/browser visuals and readable kinetic typography. The video must teach the DNS resolution flow, not merely show decorative server imagery.
+Create a premium, technically accurate technology documentary explaining DNS A Record versus CNAME Record. Use cinematic 2D environments with depth from layers, lighting and shadows, clean network diagrams, motion graphics, terminal/browser visuals and readable kinetic typography. The video must teach the DNS resolution flow, not merely show decorative server imagery.
 
 TECHNICAL STORY
 A Record: maps a hostname to an IPv4 address.
@@ -54,7 +54,7 @@ Add a small AAAA note: IPv6 address.
 End with TechTalk Desi and @techtalk.desi.
 
 VISUAL DESIGN
-Use a minimal premium dark charcoal/deep-navy palette with restrained cyan and warm-white accents. Use realistic server/network objects, crisp 3D labels, subtle depth of field, precise arrows and clean typography. Avoid generic AI-looking stock sequences, excessive neon, clutter, repeated server-room shots, unreadable text and static slides. Maintain vertical mobile-safe composition.
+Use a minimal premium dark charcoal/deep-navy palette with restrained cyan and warm-white accents. Use realistic server/network objects, crisp 2D labels, subtle depth of field, precise arrows and clean typography. Avoid generic AI-looking stock sequences, excessive neon, clutter, repeated server-room shots, unreadable text and static slides. Maintain vertical mobile-safe composition.
 
 ANIMATION AND ACCURACY
 - Animate DNS query and response directions correctly.
