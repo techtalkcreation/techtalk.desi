@@ -423,3 +423,21 @@ Steps:
    Ye lo tumhare Notes 📘
    Neeche diye link se download kar lo.
    LINK BUTTON NAME: <Reel topic> Notes (e.g. File Hierarchy Notes; if unclear, Get Notes)
+
+13. FINAL CHECKLIST (END OF EVERY JOB)
+--------------------------------------
+Kartik's rule (2026-12-28). Applies to every topic job. The Marathi project has the same rule in its own file (section 12A).
+
+1. WHEN: this is the very last message of the job, sent after the push and after section 12 is done (or skipped). It covers only that topic.
+2. CHECK FIRST: read the topic folder topics/<topic>/ on the latest main of techtalkcreation/techtalk.desi. Mark ✅ only for a file that exists on main now, and name that file. Mark ⬜ for everything else. Never mark from memory, from the plan or from local copies.
+3. LINES, in this order, one line each:
+   - Audio: audio/<name>.mp3
+   - Thumbnail: thumbnails/<name>.png
+   - 05 prompt fix: 05_Claude_Video_Generation_Prompt.txt, on main with the fix
+   - Scripts: 03_Hinglish_Narration_Script.txt (and the other topic script files that exist)
+   - Notes PDF link file: 09_Free_DM_Resource_Content_PDF_LINK.txt (or <Name>_Cheat_Sheet_PDF_LINK.txt). Only when the topic has a free resource; otherwise leave this line out. The PDF lives on Google Drive, never on GitHub.
+   - Reel video: <Topic-Name>-Instagram-Reel.mp4 in the topic root, only if it is on main
+   - Reel uploaded to Instagram: ⬜ always. Kartik uploads by hand, so Claude never marks this ✅.
+   - Tracker Metadata box: ✅ only when the tracker run after the push has ticked it; if not yet, ⬜ with the words "tracker not ticked yet".
+4. LAST LINE, always: "Next remaining step: <the first ⬜ Claude can still do; if only the manual upload is left, say that>".
+5. PLAIN WORDS: simple English or Hinglish, as the member writes. No headers, no tool or command names, no commit IDs, no paths beyond the file names, and never a token, key or login code. The whole message is about 8 to 10 short lines.
