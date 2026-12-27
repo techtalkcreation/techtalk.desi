@@ -400,7 +400,7 @@ Steps:
      <link dm text>
      LINK BUTTON NAME: <topic> Notes
      (The tool's own link field is the Drive link above.)
-   - Use the DESI template below. Its wording stays exactly as given. Only the link button name changes: it uses the reel's topic name (for example File Hierarchy Notes; if the topic is unclear, use Get Notes). The handle stays @techtalk.desi.
+   - Use the DESI template below. Its wording stays as given, except for three placeholders that Claude fills from the reel's topic: <Category> is the topic's category (section 12, step 3, for example Networking); <KEYWORD> is the comment keyword used in that reel's narration and caption (for example IPGUIDE; if the topic has none or they disagree, ask Kartik); and the link button name uses the reel's topic name (for example File Hierarchy Notes; if the topic is unclear, use Get Notes). The handle stays @techtalk.desi.
    - The request to follow goes into the opening DM, because the follow-before-link setting is a Pro feature.
    - Keep every emoji in the template. Do not remove any.
    - The block never contains the GitHub token or any GitHub detail (username, repository name, path, commit id, checksum).
@@ -414,5 +414,5 @@ Steps:
    LINK DM:
    Ye lo tumhare Notes 📘
    Neeche diye link se download kar lo.
-   Aise aur Linux notes chahiye to reels follow karte raho aur comment me "NOTES" likhna 🚀
+   Aise aur <Category> notes chahiye to reels follow karte raho aur comment me "<KEYWORD>" likhna 🚀
    LINK BUTTON NAME: <Reel topic> Notes (e.g. File Hierarchy Notes; if unclear, Get Notes)
