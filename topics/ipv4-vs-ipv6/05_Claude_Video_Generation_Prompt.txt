@@ -2,6 +2,11 @@ TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
 TOPIC: IPv4 vs IPv6
 OUTPUT: One vertical educational technology Reel
 BRAND: TechTalk Desi | @techtalk.desi
+DESTINATION: Instagram Reel | Independent topic | @techtalk.desi
+REEL FILE: IPv4-vs-IPv6-Networking-Instagram-Reel.mp4 at the topic root (topics/ipv4-vs-ipv6/).
+AUDIO: Use the approved narration file topics/ipv4-vs-ipv6/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 139.9 seconds). Do not generate a replacement voice.
+THUMBNAIL: topics/ipv4-vs-ipv6/thumbnails/thumbnail-instagram-ipv4-vs-ipv6-2026-12-27.png (already built; do not regenerate).
+Target duration: 139.9 seconds, the complete approved narration (measured 139.86 s). Scene timings below are scaled to it. Scene timings follow the narration order: scene 7 (about 74–88s) plays before scene 6 (about 88–116s).
 
 ROLE
 Act as a senior networking educator, cinematic 3D motion designer, VFX artist and professional video editor. Produce a technically accurate, visually premium technology Reel for beginners and experienced IT professionals. The supplied narration file is the source of truth for spoken content. Do not rewrite, shorten, replace or generate a second voiceover.
@@ -21,14 +26,14 @@ TECHNICAL ACCURACY — REQUIRED
 - AWS example: an Amazon VPC can be configured for dual-stack, with IPv4 and IPv6 CIDRs and resources using both protocols. Validate the exact service/subnet support in the target account and current AWS documentation; do not imply every AWS service or endpoint supports IPv6 identically.
 
 SCENE PLAN — ADAPT TO THE FINAL AUDIO
-1. HOOK: A cinematic globe/network populated by billions of connected endpoints. A finite IPv4 address counter approaches its limit. Do not display a fabricated live global statistic. On-screen text: “Every device needs an IP address.”
-2. IPV4: Build a clean 32-bit address strip and transform it into four decimal octets: 192.0.2.10. Show 2^32 as the theoretical address count, with a small caveat “not all publicly assignable.”
-3. ADDRESS SPACE: The 32-bit grid expands into a vast 128-bit IPv6 spatial field. Show a legible address, then animate compression from 2001:db8:0000:0000:0000:0000:0000:0010 to 2001:db8::10. Keep colon grouping correct.
-4. UNDER-THE-HOOD: A side-by-side network animation: IPv4 ARP request/reply versus IPv6 Neighbor Solicitation/Advertisement (NDP over ICMPv6). Show router forwarding and Hop Limit. Keep packets and labels technically accurate.
-5. CONFIGURATION + DNS: Show a host obtaining an IPv6 address through SLAAC, with DHCPv6 as an alternative. Then show DNS A → IPv4 and AAAA → IPv6. Avoid depicting AAAA as a replacement for A in every deployment.
-6. SECURITY + ROUTING: Show separate IPv4 and IPv6 firewall/routing policies. Display 0.0.0.0/0 and ::/0 on their respective route paths. Visual point: enabling IPv6 without reviewing security groups, NACLs, host firewalls and monitoring can create blind spots.
-7. REAL-WORLD CLOUD: Create a clean AWS VPC-inspired architecture, not an exact console screenshot. A VPC with IPv4 and IPv6 CIDRs, public/private subnets and an EC2 workload with both address families. Show traffic choosing IPv4 or IPv6 based on DNS, client and route availability. Label it “Dual-stack deployment.” Do not claim all AWS products are dual-stack.
-8. TAKEAWAY + CTA: Bring both protocol paths together. Text: “Understand both. Design for dual-stack.” End card must show @techtalk.desi, “Comment IPGUIDE for the FREE IPv4 vs IPv6 Cheat Sheet” and “Follow to receive it in DM.” Keep the follow condition clear and readable.
+1. HOOK (0–13s): A cinematic globe/network populated by billions of connected endpoints. A finite IPv4 address counter approaches its limit. Do not display a fabricated live global statistic. On-screen text: “Every device needs an IP address.”
+2. IPV4 (13–26s): Build a clean 32-bit address strip and transform it into four decimal octets: 192.0.2.10. Show 2^32 as the theoretical address count, with a small caveat “not all publicly assignable.”
+3. ADDRESS SPACE (26–42s): The 32-bit grid expands into a vast 128-bit IPv6 spatial field. Show a legible address, then animate compression from 2001:db8:0000:0000:0000:0000:0000:0010 to 2001:db8::10. Keep colon grouping correct.
+4. UNDER-THE-HOOD (42–59s): A side-by-side network animation: IPv4 ARP request/reply versus IPv6 Neighbor Solicitation/Advertisement (NDP over ICMPv6). Show router forwarding and Hop Limit. Keep packets and labels technically accurate.
+5. CONFIGURATION + DNS (59–74s): Show a host obtaining an IPv6 address through SLAAC, with DHCPv6 as an alternative. Then show DNS A → IPv4 and AAAA → IPv6. Avoid depicting AAAA as a replacement for A in every deployment.
+6. SECURITY + ROUTING (88–116s): Show separate IPv4 and IPv6 firewall/routing policies. Display 0.0.0.0/0 and ::/0 on their respective route paths. Visual point: enabling IPv6 without reviewing security groups, NACLs, host firewalls and monitoring can create blind spots.
+7. REAL-WORLD CLOUD (74–88s): Create a clean AWS VPC-inspired architecture, not an exact console screenshot. A VPC with IPv4 and IPv6 CIDRs, public/private subnets and an EC2 workload with both address families. Show traffic choosing IPv4 or IPv6 based on DNS, client and route availability. Label it “Dual-stack deployment.” Do not claim all AWS products are dual-stack.
+8. TAKEAWAY + CTA (116–140s): Bring both protocol paths together. Text: “Understand both. Design for dual-stack.” End card must show @techtalk.desi, “Comment IPGUIDE for the FREE IPv4 vs IPv6 Cheat Sheet” and “Follow to receive it in DM.” Keep the follow condition clear and readable.
 
 VISUAL LANGUAGE
 - Vertical 9:16, 1080×1920, clean safe areas for mobile.
@@ -40,6 +45,7 @@ VISUAL LANGUAGE
 
 EDITING AND AUDIO
 - Use the supplied narration as the only voice track. Align every visual change to the actual words and recorded timing.
+- No subtitles or captions in the video. The narration and the on-screen command text carry the message.
 - Use restrained cinematic music and purposeful sound effects below narration. Do not place loud SFX over terms such as Neighbor Discovery, ICMPv6, SLAAC, DHCPv6, AAAA or dual-stack.
 - Build an editing blueprint with time range, narration beat, visual action, camera/motion treatment, transition, on-screen text, SFX filename or none, timing/level and reason.
 - Check all labels and address strings character by character. Watch and listen to the complete render before delivery.

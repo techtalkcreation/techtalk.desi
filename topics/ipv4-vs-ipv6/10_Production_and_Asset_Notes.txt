@@ -33,7 +33,7 @@ PRODUCTION STATUS
 - The four Instagram reference Reels must be opened and inspected as actual video. If inaccessible, ask Kartik to upload the four files or screen recordings; do not claim they were analyzed.
 - No SFX file is claimed as used.
 - No PDF is claimed as created or uploaded. Claude must generate it from 09_Free_DM_Resource_Content.txt and follow section 79's Google Drive/GitHub link-file workflow.
-- Final video duration must fit the narration and the topic's dynamic duration; estimate 85–100 seconds, then measure the rendered file.
+- Final video duration must fit the narration and the topic's dynamic duration; the approved narration measures about 139.9 seconds (audio/03_Hinglish_Narration_Script.mp3), then measure the rendered file.
 - Final render report must include measured duration, resolution, frame rate, bitrate, file size, skills actually invoked, SFX actually used, missing assets and limitations.
 
 QUALITY CHECK
