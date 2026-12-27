@@ -369,7 +369,7 @@ Do not publish to Instagram automatically.
 
 12. DM RESOURCE NOTES: PDF, GOOGLE DRIVE AND LINK FILE (MANDATORY)
 ------------------------------------------------------------------
-Some topics promise a free resource to viewers through Instagram DM. ChatGPT writes the notes as a text file and pushes it to GitHub. After the Reel is produced, Claude makes the PDF from that text, uploads the PDF to Google Drive, and handles GitHub as below.
+Some topics promise a free resource to viewers through Instagram DM. ChatGPT writes the notes as a text file and pushes it to GitHub. After the Reel is produced, Claude makes the PDF from that text, uploads the PDF to Google Drive, and handles GitHub as below. The Reel is the only video for TechTalk Desi, so the PDF and the link file are made only in the Reel job (the same Short-job-only rule as Marathi), never in any other job, and a rerun never makes a second copy.
 
 Files (topic root folder, same base name):
 - Notes txt (written by ChatGPT): topics/<topic>/09_Free_DM_Resource_Content.txt
