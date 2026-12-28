@@ -1,0 +1,19 @@
+TOPIC: Docker vs Virtual Machine
+
+SELECTED TEXT HOOK
+Docker vs VM: Same goal, completely different architecture.
+
+SELECTED VERBAL HOOK
+“Docker container aur Virtual Machine dono applications isolate karte hain… but andar se dono ka architecture completely different hai.”
+
+OPENING COMMENT CTA
+“Comment DOCKER for the FREE Docker vs VM comparison cheat sheet!”
+
+PRIMARY COMMENT KEYWORD
+DOCKER
+
+PROMISED FREE RESOURCE
+Docker vs Virtual Machine Comparison Cheat Sheet
+
+CTA CONSISTENCY
+Use the same keyword DOCKER and the exact resource name “FREE Docker vs VM comparison cheat sheet” in the opening spoken CTA, first-five-second on-screen CTA card and Instagram caption. The closing spoken CTA must not repeat the keyword or resource offer.
