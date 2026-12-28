@@ -1,0 +1,14 @@
+TOPIC: Docker vs Virtual Machine
+CATEGORY: DevOps
+
+KEY AUDIENCE INSIGHTS
+
+- Main confusion: Docker containers and virtual machines both run applications in isolated environments, so beginners often assume they are the same technology.
+- Core question: If both provide isolation, why does a container usually start faster and use fewer resources?
+- Common misconception: A Docker container is a lightweight VM. More accurately, containers isolate processes while sharing the host operating-system kernel; a conventional VM runs a guest OS on virtualized hardware.
+- Practical decision: Choose containers for portable application packaging and fast deployment; choose VMs when a separate guest OS/kernel boundary or OS-level compatibility is required.
+- Experienced-professional angle: Understand the architecture boundary, kernel sharing, hypervisor role, resource overhead, security trade-offs, persistent storage, networking and when both technologies are used together.
+- Desired outcome: Viewers should be able to explain the difference clearly in an interview and choose an appropriate deployment model for a real workload.
+
+CENTRAL LESSON
+Containers virtualize the operating-system environment; virtual machines virtualize hardware. They solve related but different isolation and deployment needs, and they can run together.
