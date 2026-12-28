@@ -8,6 +8,8 @@ name: Sync Progress Tracker
 # What it does:
 #   - ticks a checklist item when its folder has a real file (empty files, .gitkeep and README do not count);
 #   - adds a section for every new episode or topic folder it finds;
+#   - writes the topic queue from TOPIC_LIST.md (root) into a "Next reels (topic queue)" section, with
+#     "Already made" folded into a collapsed block; ticks follow TOPIC_LIST.md and are never removed;
 #   - adds the manual "uploaded" items unticked: they are never ticked from files, a person ticks them;
 #   - never unticks anything, except Metadata (it follows its DM PDF link file both ways)
 #     and never deletes a line a person wrote;
@@ -56,6 +58,10 @@ jobs:
           #   - a checklist item is ticked when its folder holds a real file
           #     (empty files, .gitkeep and README files do not count);
           #   - a folder that is not in the issue yet gets a new section at the end;
+          #   - the topic queue: the "Next reels" and "Already made" items of TOPIC_LIST.md (root) are written into a
+          #     generated "## Next reels (topic queue)" section; "Already made" sits in a collapsed <details> block.
+          #     A box is ticked when TOPIC_LIST.md ticks it or the issue already has it ticked, so nothing is unticked.
+          #     That section is rebuilt on every run: text typed inside it by hand is not kept (ticks are).
           #   - ticks are never removed, except Metadata: it is ticked only while its DM PDF link
           #     file exists (<name>_PDF_LINK.txt, or an older .pdf in metadata/ for Marathi), and it is
           #     unticked again when that file is gone. No line a person wrote is deleted.
@@ -93,6 +99,8 @@ jobs:
           HEADING_RE = re.compile(r"^##\s+(.*?)\s*$")
           PLACEHOLDER_NAMES = {".gitkeep", ".ds_store"}
           DONE_RE = re.compile(r"^\s*<!--\s*done:\s*(.*?)\s*-->\s*$", re.I)
+          QUEUE_FILE = "TOPIC_LIST.md"
+          QUEUE_HEADING = "## Next reels (topic queue)"
 
 
           def top_level(rel):
@@ -290,7 +298,40 @@ jobs:
               return bool(boxes) and all(m.group(1) != " " for m in boxes)
 
 
-          def update_region(region, units):
+          def read_topic_queue(root):
+              """(next, made) lists of (ticked, text) from TOPIC_LIST.md; None when the file is missing or has no items."""
+              path = os.path.join(root, QUEUE_FILE)
+              if not os.path.isfile(path):
+                  return None
+              with open(path, encoding="utf-8") as f:
+                  text = f.read().replace("\r\n", "\n")
+              next_items, made_items = [], []
+              target = None
+              for line in text.split("\n"):
+                  if line.startswith("## "):
+                      low = line.lower()
+                      target = next_items if "next reels" in low else made_items if "already made" in low else None
+                      continue
+                  m = CHECK_RE.match(line)
+                  if m and target is not None:
+                      target.append((m.group(1) != " ", m.group(2)))
+              if not next_items and not made_items:
+                  return None
+              return next_items, made_items
+
+
+          def queue_block(next_items, made_items, ticked):
+              def box(checked, text):
+                  return "- [%s] %s" % ("x" if checked or text in ticked else " ", text)
+              block = [QUEUE_HEADING] + [box(c, t) for c, t in next_items]
+              if made_items:
+                  block += ["", "<details>", "<summary>Already made (%d)</summary>" % len(made_items), ""]
+                  block += [box(c, t) for c, t in made_items]
+                  block += ["", "</details>"]
+              return block
+
+
+          def update_region(region, units, queue):
               region = drop_retired(region)
               done = read_done(region)
               region = [line for line in region if not DONE_RE.match(line)]
@@ -302,6 +343,19 @@ jobs:
                       sections[-1].append(line)
                   else:
                       preamble.append(line)
+
+              prev_ticked = set()
+              if queue is not None:
+                  kept = []
+                  for sec in sections:
+                      if sec[0].strip() == QUEUE_HEADING:
+                          for line in sec:
+                              m = CHECK_RE.match(line)
+                              if m and m.group(1) != " ":
+                                  prev_ticked.add(m.group(2))
+                      else:
+                          kept.append(sec)
+                  sections = kept
 
               by_key = {u["key"]: u for u in units}
               present = set()
@@ -334,6 +388,9 @@ jobs:
                   if block:
                       blocks.append(block)
 
+              if queue is not None:
+                  blocks.append(queue_block(queue[0], queue[1], prev_ticked))
+
               out = []
               if done:
                   out.append("<!-- done: %s -->" % ", ".join(done))
@@ -345,7 +402,7 @@ jobs:
               return out
 
 
-          def rebuild_body(body, units):
+          def rebuild_body(body, units, queue):
               lines = body.replace("\r\n", "\n").split("\n")
               starts = [i for i, l in enumerate(lines) if l.strip() == START]
               if starts:
@@ -361,7 +418,7 @@ jobs:
               header = strip_blank_edges(header)
               if header:
                   header.append("")
-              region = update_region(region, units)
+              region = update_region(region, units, queue)
               return "\n".join(header + [START] + region + [END] + footer)
 
 
@@ -398,11 +455,14 @@ jobs:
 
               units = find_units(args.root)
               summarize(units)
+              queue = read_topic_queue(args.root)
+              if queue is not None:
+                  print("topic queue: %d next, %d already made" % (len(queue[0]), len(queue[1])))
 
               if args.body_file:
                   with open(args.body_file, encoding="utf-8") as f:
                       old = f.read()
-                  new = rebuild_body(old, units)
+                  new = rebuild_body(old, units, queue)
                   if args.out:
                       with open(args.out, "w", encoding="utf-8") as f:
                           f.write(new)
@@ -416,7 +476,7 @@ jobs:
               url = "https://api.github.com/repos/%s/issues/%s" % (repo, number)
               issue = api("GET", url, token)
               old = issue.get("body") or ""
-              new = rebuild_body(old, units)
+              new = rebuild_body(old, units, queue)
               if new.strip() == old.replace("\r\n", "\n").strip():
                   print("issue #%s is already up to date, no edit" % number)
                   return
