@@ -1,0 +1,15 @@
+Docker container aur Virtual Machine dono applications isolate karte hain… but andar se dono ka architecture completely different hai.
+
+Comment DOCKER for the FREE Docker vs VM comparison cheat sheet!
+
+A Virtual Machine ek complete virtual computer ki tarah hoti hai. Hypervisor virtual CPU, RAM, storage aur network provide karta hai. Uske upar guest operating system boot hota hai, phir application run hoti hai. Isliye ek VM ke andar apna kernel aur OS environment hota hai.
+
+Docker container ka approach different hai. Container host operating system ka kernel share karta hai, lekin namespaces processes, network aur filesystem views ko isolate karte hain. Cgroups CPU aur memory jaise resources ko control karne mein help karte hain. Container image application aur uski dependencies package karti hai; container us image ka running instance hota hai.
+
+Socho company ke paas ek Node.js application hai. Docker image build karke registry mein push ki, phir development, testing aur production servers par same image run kar di. Environment consistency improve hoti hai aur deployment fast ho sakta hai.
+
+VM tab useful hai jab separate guest OS chahiye, different kernel ya OS compatibility required ho, ya workload ko VM-level boundary chahiye. Containers lightweight aur fast deployment ke liye popular hain, but security automatically guaranteed nahi hoti. Dono ko production mein saath bhi use karte hain: cloud VM ke andar Docker containers run ho sakte hain.
+
+Simple rule yaad rakho: VM hardware ko virtualize karti hai; container OS-level isolation provide karta hai.
+
+Aise practical tech breakdowns ke liye Instagram par Tech Talk dot Desi ko follow karo. Free resource DM mein paane ke liye page follow karna zaroori hai. Video useful laga toh like aur share zaroor karna!
