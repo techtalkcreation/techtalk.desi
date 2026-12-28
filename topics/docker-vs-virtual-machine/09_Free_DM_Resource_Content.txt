@@ -1,0 +1,176 @@
+DOCKER VS VIRTUAL MACHINE — COMPARISON CHEAT SHEET
+Topic: Containerization and virtualization for DevOps
+
+TechTalk Desi | @techtalk.desi
+
+1. THE CORE DIFFERENCE
+
+- Virtual Machine (VM): A software-defined computer that receives virtual CPU, memory, storage and network devices from a hypervisor. It boots a guest operating system with its own kernel.
+- Container: An isolated application process environment that shares the host operating-system kernel. It packages an application and its dependencies, while kernel features provide isolation and resource controls.
+- Memory aid: A VM virtualizes hardware; a container provides operating-system-level process isolation.
+
+2. ARCHITECTURE AT A GLANCE
+
+Virtual Machine stack:
+
+Physical server hardware
+  -> Hypervisor
+    -> Virtual CPU, RAM, disk and network
+      -> Guest operating system + its kernel
+        -> Application + dependencies
+
+Container stack:
+
+Physical or virtual host
+  -> Host operating system kernel
+    -> Container runtime / engine
+      -> Container isolation (namespaces and cgroups)
+        -> Application + dependencies
+
+Important: Multiple VMs can run on one physical host. Multiple containers can run on one host kernel. A common production pattern is to run containers inside VMs.
+
+3. HOW A VIRTUAL MACHINE WORKS
+
+1. A hypervisor creates and manages virtual machines using the host's physical resources.
+2. Each VM receives virtual hardware such as vCPU, memory, storage and network interfaces.
+3. A guest operating system boots and runs its own kernel.
+4. Applications run inside that guest OS.
+5. The hypervisor schedules VM workloads onto the physical CPU and manages memory and device virtualization.
+
+Common hypervisor examples:
+- Type 1 (bare-metal): Runs directly on server hardware, such as VMware ESXi, Microsoft Hyper-V (in its hypervisor role) and KVM-based virtualization.
+- Type 2 (hosted): Runs as an application on a host operating system, such as VirtualBox or VMware Workstation.
+
+4. HOW A CONTAINER WORKS
+
+1. A developer builds an image containing application code, runtime and required dependencies.
+2. A container runtime prepares the container's filesystem and execution environment.
+3. Linux namespaces provide isolated views of selected resources, such as process IDs, networking, mount points and users.
+4. Linux cgroups account for and can limit/control resource consumption such as CPU and memory.
+5. The application runs as processes on the host kernel. Containers do not each boot a separate guest kernel.
+6. The container can be stopped and recreated from its image. Data that must survive container replacement should be stored in a volume or external persistent service.
+
+Important terms:
+- Image: A read-only, layered template used to create containers.
+- Container: A created/running instance of an image, with a writable container layer by default.
+- Runtime: The software responsible for setting up and running containers.
+- Namespace: Kernel mechanism that isolates a process's view of selected system resources.
+- Cgroup: Linux kernel mechanism for tracking and controlling groups of processes' resource use.
+- Volume: Persistent storage managed outside the container's writable layer.
+
+5. SIDE-BY-SIDE COMPARISON
+
+Aspect | Virtual Machine | Container
+Virtualizes | Hardware | Operating-system process environment
+Kernel | Guest OS has its own kernel | Shares host kernel
+Operating system | Full guest OS required | Packages app and dependencies; uses host kernel
+Startup | Usually slower because guest OS boots | Usually faster because no guest OS boot
+Resource use | Typically higher per instance | Typically lower per instance
+Isolation boundary | VM/hypervisor boundary | OS-kernel mechanisms and runtime configuration
+Portability | VM image includes guest OS environment | Image can run on compatible container hosts
+Best fit | Different OS/kernel needs, legacy workloads, VM-level separation | App packaging, repeatable deployments, microservices and CI/CD
+Persistent data | Virtual disks and attached storage | Volumes or external persistent storage
+
+These are general tendencies, not universal performance guarantees. Actual startup time and resource use depend on workload, configuration and platform.
+
+6. WHEN SHOULD YOU CHOOSE WHICH?
+
+Choose a VM when:
+- The workload requires a different guest operating system or kernel.
+- You need to run legacy software tied to a particular OS environment.
+- You need a VM-level isolation boundary for the workload.
+- You need to manage a full OS, including its kernel and system services.
+
+Choose containers when:
+- You want to package an application and dependencies consistently.
+- You need repeatable development, test and production environments.
+- You want fast application deployment and efficient workload density.
+- Your applications fit the host-kernel compatibility model.
+
+Use both when:
+- You deploy containers on cloud virtual machines.
+- You want VM-level infrastructure boundaries and container-based application packaging.
+- Your orchestration platform schedules containers across VM worker nodes.
+
+7. PRACTICAL DOCKER WORKFLOW
+
+Build an image from a Dockerfile in the current directory:
+
+  docker build -t sample-app:1.0 .
+
+List local images:
+
+  docker images
+
+Run a container in the background:
+
+  docker run -d --name sample-web sample-app:1.0
+
+List running containers:
+
+  docker ps
+
+View container logs:
+
+  docker logs sample-web
+
+Stop the container:
+
+  docker stop sample-web
+
+Remove the stopped container:
+
+  docker rm sample-web
+
+Note: These commands assume a valid Dockerfile and an image that starts a long-running process. Replace sample-app with your own image name. Do not put secrets into an image layer.
+
+8. INTERVIEW-READY ANSWER
+
+Question: What is the difference between Docker containers and virtual machines?
+
+Strong answer:
+“A virtual machine virtualizes hardware through a hypervisor and runs a full guest operating system with its own kernel. A Docker container packages an application and its dependencies, then runs as an isolated process while sharing the host OS kernel. Linux namespaces isolate views of resources, and cgroups help control resource usage. Containers are generally lighter for application deployment, while VMs are useful when a separate guest OS or kernel is required. In production, containers often run inside VMs, so the two technologies are complementary.”
+
+Scenario question:
+A company has a legacy application that requires a specific operating system, and a new stateless API that is deployed many times per day. What would you consider?
+
+Reasoning:
+- Consider a VM for the legacy application if it needs a dedicated guest OS/kernel or OS-specific configuration.
+- Consider a container image for the stateless API to make builds and deployments repeatable.
+- Validate security, resource limits, storage, networking, observability and operational requirements before choosing.
+- A containerized API may run on VM-based cloud worker nodes.
+
+9. COMMON MISCONCEPTIONS
+
+- “A container is just a small VM.” Not accurate: a container does not normally boot its own guest kernel.
+- “Containers have no isolation.” Incorrect: they use OS-kernel isolation mechanisms, although their boundary differs from a VM boundary.
+- “Containers are always faster.” Too absolute: performance depends on workload and configuration.
+- “VMs and containers are alternatives.” Not always: containers commonly run inside VMs.
+- “A container's writable layer is permanent storage.” Do not rely on it for important data; use volumes or external storage.
+- “Docker Desktop on macOS runs Linux containers directly on the macOS kernel.” Not generally: Docker Desktop commonly uses a lightweight Linux VM for Linux containers.
+
+10. SECURITY AND OPERATIONS CHECKLIST
+
+- Keep host OS, guest OS, Docker Engine and container runtime patched.
+- Use trusted, maintained base images and scan images for vulnerabilities.
+- Run containers as a non-root user where practical.
+- Apply least privilege; avoid privileged containers unless essential.
+- Set CPU and memory limits appropriate to the workload.
+- Avoid mounting sensitive host paths unnecessarily.
+- Store secrets using an appropriate secret-management mechanism, not in the image.
+- Use volumes or managed storage for persistent application data.
+- Restrict network exposure and publish only required ports.
+- Remember that sharing the host kernel makes host-kernel security important.
+
+11. QUICK REVISION
+
+- VM = virtual hardware + guest OS + own guest kernel.
+- Container = isolated processes + shared host kernel.
+- Hypervisor manages VMs.
+- Container runtime runs containers.
+- Namespaces isolate resource views.
+- Cgroups account for and control resource usage.
+- Image is a template; container is an instance.
+- VM and container technologies can be combined in one production architecture.
+
+TechTalk Desi | @techtalk.desi
