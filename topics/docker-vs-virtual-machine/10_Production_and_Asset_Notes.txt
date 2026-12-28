@@ -1,0 +1,49 @@
+TOPIC: Docker vs Virtual Machine
+SLUG: docker-vs-virtual-machine
+CATEGORY: DevOps
+REPOSITORY: techtalkcreation/techtalk.desi
+BRANCH: main
+TOPIC PATH: topics/docker-vs-virtual-machine/
+
+DELIVERABLES
+- 01_Key_Audience_Insights.txt
+- 02_Selected_Hooks.txt
+- 03_Hinglish_Narration_Script.txt
+- 04_Retention_Analysis.txt
+- 05_Claude_Video_Generation_Prompt.txt
+- 06_SEO_Keywords.txt
+- 07_Instagram_Caption.txt
+- 08_Hashtags.txt
+- 09_Free_DM_Resource_Content.txt
+- 10_Production_and_Asset_Notes.txt
+
+CONTENT DECISIONS
+- Category: DevOps.
+- Primary keyword: DOCKER.
+- Free resource: Docker vs VM comparison cheat sheet.
+- Opening CTA is after the short hook and must be spoken/on-screen within the first five seconds.
+- Closing narration says “Tech Talk dot Desi” exactly once; do not speak the literal @ handle.
+- Closing CTA does not repeat DOCKER or the resource offer.
+- Estimated narration/video duration: approximately 75–90 seconds; verify actual audio before final render.
+- No unsupported performance benchmarks or absolute security claims.
+
+TECHNICAL NOTES
+- VM architecture includes hypervisor-provided virtual hardware and a guest OS/kernel.
+- Containers share the host kernel; Linux namespaces isolate resource views and cgroups account for/control resource usage.
+- A container image is a template; a container is an instance.
+- Containers and VMs can be used together, including containers running inside cloud VMs.
+- Docker Desktop on macOS/Windows commonly uses a lightweight Linux VM for Linux containers.
+- The DM resource includes architecture diagrams in text form, a comparison table, practical commands, interview answer, scenario and security checklist.
+
+PRODUCTION / ASSET STATUS
+- ChatGPT prepared the topic text deliverables and published them to GitHub.
+- No MP4, voiceover audio, SFX manifest, rendered video, PDF or Google Drive upload was produced in this task.
+- Claude must inspect the installed skills and actually invoke relevant available skills. Do not claim skills were invoked until execution confirms it.
+- audio-effects-for-video is mandatory for video production; inspect its actual SKILL.md and use its library first.
+- Search for Audio effects.zip and inspect/extract safely only if present. Do not invent asset metadata or claim an effect was used without auditioning and placing it in the final mix.
+- Instagram reference Reels have not been inspected in this task. Claude must attempt access and request uploaded video files/screen recordings if blocked.
+- Claude must render, inspect and report actual duration, resolution, frame rate, bitrate, file size, SFX used, skills invoked and limitations.
+
+PUBLISHING
+- Existing folder did not exist when checked; created this independent topic folder.
+- Existing repository structure and topic list were inspected. Docker vs Virtual Machine is already listed as the first queued topic; the queue was not modified because creating content files is not the same as completing and publishing the final Reel.
