@@ -1,12 +1,15 @@
 PROJECT: SERVER KI MEMORY FULL? OOM KILLER KYA KARTA HAI?
 BRAND: TechTalk Desi | @techtalk.desi
-OUTPUT: Vertical 9:16, 1080x1920, minimum 120 seconds. Premium technical documentary, not a slideshow.
+REEL FILE: Server-Memory-OOM-Killer-Instagram-Reel.mp4 at the topic root (topics/13-server-memory-full-oom-killer/).
+AUDIO: Use the approved narration file topics/13-server-memory-full-oom-killer/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 155.8 seconds, fast reel pace). Do not generate a replacement voice.
+THUMBNAIL: topics/13-server-memory-full-oom-killer/thumbnails/thumbnail-instagram-server-memory-full-oom-killer-2026-12-30.png (already built; do not regenerate).
+OUTPUT: Vertical 9:16, 1080x1920, about 156 seconds to match the final narration track (at least 120 seconds). Premium technical documentary, not a slideshow.
 
 OBJECTIVE
 Create a visually rich, technically accurate Linux troubleshooting documentary explaining what happens when a Linux system experiences severe memory pressure, how the kernel OOM Killer can terminate a process, how to confirm an OOM event, and why container/cgroup OOM events differ from host-level OOM.
 
 NARRATION
-Use the supplied file 03_Hinglish_Narration_Script.txt as the exact, unchanged voiceover. Do not generate, rewrite, shorten or replace narration. Time every visual transition to the actual final voice track. Keep narration dominant over music and sound effects.
+Use the approved narration audio 03_Hinglish_Narration_Script.mp3 (about 155.8 seconds) as the exact, unchanged voiceover; its text is the supplied 03_Hinglish_Narration_Script.txt. Do not generate, rewrite, shorten or replace narration. Time every visual transition to the actual final voice track. Keep narration dominant over music and sound effects.
 
 TECHNICAL FACTS THAT MUST BE PRESERVED
 - Linux uses memory for applications and reclaimable page cache; high reported RAM use alone is not proof of OOM.
@@ -63,7 +66,7 @@ This applies to ALL videos (series, standalone, desi), not only standalone: ever
 - QUALITY CHECK: list the animation techniques used in each section, flag any static scene over 5 seconds, fix it before delivering, and report the result in the final report.
 
 RENDERING AND QUALITY CHECK
-- Verify duration is at least 120 seconds, resolution 1080x1920, frame rate and bitrate using ffprobe.
+- Verify duration matches the narration track (about 155.8 seconds, at least 120 seconds), resolution 1080x1920, frame rate and bitrate using ffprobe.
 - Check every command for exact spelling and ensure terminal output is legible.
 - Confirm CTA card matches the spoken keyword and resource exactly and appears immediately after the hook.
 - Confirm every paragraph in narration contains Roman Hindi/Hinglish and at least 40% of narration sentences are Roman Hindi/blended.
