@@ -1,0 +1,40 @@
+TOPIC: Server ki Memory Full? OOM Killer Kya Karta Hai?
+
+NARRATIVE FLOW
+1. Incident hook: a process disappears without a manual kill.
+2. Promise: explain OOM Killer and show how to verify it.
+3. Define memory pressure and OOM condition.
+4. Correct misconception: high RAM usage is not automatically OOM.
+5. Explain reclaim and swap, including swap's limitations.
+6. Walk through a Node.js production traffic-spike scenario.
+7. Explain victim selection at a useful beginner level.
+8. Show kernel log and process-score commands.
+9. Add container/cgroup OOM nuance.
+10. Close with an evidence-first troubleshooting checklist and follow CTA.
+
+RETENTION DEVICES
+- Open on a terminal with a service unexpectedly stopped; delay the explanation briefly.
+- Reveal the kernel log line as the turning point.
+- Use a simple memory-pressure gauge to distinguish cache from unreclaimable pressure.
+- Build the OOM decision flow piece by piece: allocation request → reclaim → allocation still fails → victim selection → process termination.
+- Show a host-versus-container memory boundary comparison.
+- Change visual environment between server room, memory map, terminal and container diagram.
+
+KEY PAYOFFS
+- OOM Killer is not triggered merely because a dashboard says 95% RAM.
+- The kernel can kill a process to recover from a severe memory-allocation failure.
+- A container can hit its own memory limit while the host has spare RAM.
+- Kernel logs are the evidence; do not assume an OOM event from an app crash alone.
+
+TECHNICAL COMMANDS TO SHOW
+free -h
+vmstat 1
+journalctl -k -g 'Out of memory|Killed process'
+dmesg -T | grep -i -E 'out of memory|killed process'
+cat /proc/<PID>/oom_score
+cat /proc/<PID>/oom_score_adj
+
+PACING
+Keep the first explanation concise, then spend the most time on the production example and investigation commands. Avoid long static terminal shots. Show only plausible command output; do not fabricate a real incident log and present it as a user's system output.
+
+TechTalk Desi | @techtalk.desi
