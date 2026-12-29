@@ -1,0 +1,17 @@
+Server par kisi ne process kill nahi kiya… phir bhi application achanak band kaise ho gayi? Comment OOM, Linux Memory Troubleshooting Cheat Sheet FREE mein milegi.
+
+Iska reason ho sakta hai Linux ka OOM Killer, yaani Out Of Memory Killer. Jab server par memory pressure bahut zyada ho jaata hai aur kernel memory reclaim karne ke baad bhi required memory allocate nahi kar paata, tab OOM condition trigger ho sakti hai. Aise situation mein system ko completely freeze hone se bachane ke liye kernel kisi process ko terminate kar sakta hai.
+
+Lekin ek important baat: RAM ka 90 ya 95 percent use hona automatically OOM nahi hota. Linux free memory ka use file cache ke liye bhi karta hai, aur zarurat padne par cache reclaim kar sakta hai. Isliye sirf memory percentage dekhkar conclusion mat nikalo.
+
+Pehle command run karo: free -h. Isse total, used, available memory aur swap ka overview milega. Phir vmstat 1 se memory pressure aur swap activity observe karo. Agar swap continuously in aur out ho raha hai, toh system slow ho sakta hai. Swap RAM ka magic replacement nahi hai.
+
+Ab maan lo production server par Node.js application chal rahi hai. Traffic spike ke baad application memory consume karti jaati hai. Kernel reclaim try karta hai, lekin memory allocation fail hoti hai. OOM Killer ek process ko victim select karke terminate kar sakta hai. Iska matlab ye nahi ki hamesha sabse bada process hi kill hoga. Process ka memory usage aur oom_score_adj jaise factors selection ko influence karte hain.
+
+Evidence check karne ke liye command hai: journalctl -k -g 'Out of memory|Killed process'. Ya dmesg mein OOM related messages search kar sakte ho, agar permissions allow karti hain. Logs mein killed process ka naam, PID aur memory details mil sakti hain. Specific process ka score dekhne ke liye cat /proc/PID/oom_score aur oom_score_adj check karo.
+
+Containers mein ek aur twist hai. Docker ya Kubernetes container ki cgroup memory limit hit ho sakti hai, even jab host machine par memory available ho. Isliye container OOM aur poore host ka OOM same cheez nahi hain. Container ka memory limit, usage aur events bhi inspect karo.
+
+Production troubleshooting mein blindly process restart karna solution nahi hai. Pehle logs dekho, memory leak investigate karo, application limits aur traffic pattern samjho, aur zarurat ke hisaab se memory capacity tune karo. Swap, monitoring aur alerting help karte hain, lekin root cause fix karna zaroori hai.
+
+Toh yaad rakho: OOM Killer Linux ka emergency mechanism hai, normal memory manager nahi. Agar process unexpectedly disappear ho, toh guess mat karo — kernel logs se evidence nikalo. Aise practical Linux aur DevOps concepts ke liye TechTalk Desi ko follow karo.
