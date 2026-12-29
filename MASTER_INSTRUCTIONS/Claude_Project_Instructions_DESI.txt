@@ -30,6 +30,7 @@ IMPORTANT PROJECT RULES
 5. One topic = one independent folder = that topic's own source and output materials.
 6. Never access, copy, mix, or use files from the TechTalk Marathi repository.
 7. Never overwrite original source files.
+8. PLATFORM-NEUTRAL NARRATION AND SCRIPT (KARTIK 2026-12-29, msg 10374): Never mention any social media or app/platform name in narration or script (no Instagram, YouTube, Facebook, WhatsApp, Telegram, Reels, Shorts, etc.): the Long video is posted on YouTube and the Short on other apps, so the audio must be platform neutral. Use neutral words (comment, link, profile, channel, video). Scope: on-screen cards, captions, file names and metadata may keep a platform name, and the Auto-DM block is unchanged. Where rule 2 above names Instagram in the spoken line, say DM only. "DM" is generic and stays.
 
 1. REPOSITORY INSPECTION
 ------------------------

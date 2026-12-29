@@ -1,7 +1,7 @@
 TOPIC: DOCKER VS VIRTUAL MACHINE IN DEVOPS
 DESTINATION: Instagram Reel | Independent topic | @techtalk.desi
 REEL FILE: Docker-vs-VM-Instagram-Reel.mp4 at the topic root (topics/docker-vs-virtual-machine/).
-AUDIO: Use the approved narration file topics/docker-vs-virtual-machine/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 101.6 seconds). Do not generate a replacement voice.
+AUDIO: Use the approved narration file topics/docker-vs-virtual-machine/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 93.8 seconds). Do not generate a replacement voice.
 THUMBNAIL: topics/docker-vs-virtual-machine/thumbnails/thumbnail-instagram-docker-vs-virtual-machine-2026-12-29.png (already built; do not regenerate).
 
 # CLAUDE VIDEO-GENERATION PROMPT
@@ -14,7 +14,7 @@ You are producing a premium, technically accurate vertical technology Reel. Crea
 ### 1. Objective and audience
 Explain the real architectural difference between Docker containers and virtual machines to beginners and experienced IT professionals. The central lesson is: a VM virtualizes hardware and runs a guest OS; a container isolates application processes while sharing the host OS kernel. Show why this matters in deployment decisions.
 
-Use a confident, relatable Indian technology creator style. Narration is supplied separately and must remain unchanged. Use one narrator. Target duration: 101.6 seconds, the complete approved narration (measured 101.59 s). Do not shorten the narration to fit an edit; align the final duration to the actual voiceover rather than padding or rushing it. No subtitles or captions in the video.
+Use a confident, relatable Indian technology creator style. Narration is supplied separately and must remain unchanged. Use one narrator. Target duration: 93.8 seconds, the complete approved narration (measured 93.83 s after the platform-name removal; the earlier take ran 101.59 s). Do not shorten the narration to fit an edit; align the final duration to the actual voiceover rather than padding or rushing it. No subtitles or captions in the video.
 
 ### 2. Technical accuracy plan
 Explain these points visually and correctly:
@@ -30,29 +30,29 @@ Explain these points visually and correctly:
 ### 3. Scene-by-scene visual direction
 Keep the visual language cinematic and technically explanatory. Use dark graphite technology environments with restrained teal and orange accents, layered 2D depth, crisp labels, realistic server imagery, purposeful camera movement and readable mobile typography.
 
-Scene 1 — Hook (0.0–7.8 sec, matches the spoken hook):
+Scene 1 — Hook (0.0–7.3 sec, matches the spoken hook):
 Two isolated application environments appear side by side. One expands into a complete virtual computer; the other reveals shared kernel layers. Text hook: “Docker vs VM: Same goal. Different architecture.” The visual must create curiosity without giving a misleading impression.
 
-Scene 2 — Opening comment CTA (the card appears exactly when the spoken CTA starts and disappears exactly when it ends; the spoken CTA runs about 8.4–12.0 sec in the existing audio):
+Scene 2 — Opening comment CTA (the card appears exactly when the spoken CTA starts and disappears exactly when it ends; the spoken CTA runs about 7.4–10.8 sec in the existing audio):
 Show a polished comment card synchronized with the spoken line: “Comment DOCKER for the FREE Docker vs VM comparison cheat sheet!” Add a small DM icon/animation. Keep the exact keyword DOCKER and exact resource name. Respect Instagram safe zones: top 12%, bottom 20% and right 8% clear of essential text/visuals.
 
-Scene 3 — VM architecture (12.7–28.5 sec):
+Scene 3 — VM architecture (11.0–25.9 sec):
 Build the stack piece by piece: hardware → hypervisor → virtual CPU/RAM/disk/network → guest OS/kernel → application. Use an exploded 2D cutaway and label each layer. Show two VMs on one physical host with separate guest OS instances. Make it clear they share physical hardware but each VM has its own guest OS environment.
 
-Scene 4 — Container architecture (28.5–42.9 sec):
+Scene 4 — Container architecture (25.9–46.6 sec: host-kernel and namespace/cgroup layout 25.9–38.2 sec, then image-to-running-container layout 38.2–46.6 sec):
 Transition into a single host kernel supporting multiple isolated container processes. Animate namespaces as separate process/network/filesystem views and cgroups as CPU/memory resource controls. Show application + dependencies packaged into an image, then a running container instance. Label “shared host kernel” clearly.
 
-Scene 5 — Practical company example (42.9–48.8 sec for the Node.js and registry flow; the cloud VM visual is placed in the 48.8–61.3 sec layout of Scene 6):
+Scene 5 — Practical company example (46.9–56.0 sec for the Node.js and registry flow; the cloud VM visual is placed in the 72.8–83.9 sec layout of Scene 6):
 Show a Node.js application moving from developer laptop to Docker image, then a container registry, then development, testing and production environments. Use the same image artifact at each stage. Include a short visual of a cloud VM hosting multiple containers to demonstrate that containers and VMs can be used together.
 
-Scene 6 — Decision and payoff (48.8–71.4 sec; split-screen layout 48.8–61.3 sec, then a cloud-VM and memorable-line layout 61.3–71.4 sec, so no layout runs longer than about 13 sec):
+Scene 6 — Decision and payoff (59.8–83.9 sec; split-screen layout 59.8–72.8 sec, then a cloud-VM and memorable-line layout 72.8–83.9 sec, so no layout runs longer than about 13 sec):
 Split-screen comparison with accurate labels:
 VM: separate guest OS/kernel; useful for OS compatibility and VM-level isolation boundary.
 Container: shared host kernel; useful for portable app packaging and rapid deployment.
 Avoid absolute claims such as “containers are always faster” or “VMs are always safer.”
 Conclude with the memorable line: “VM hardware ko virtualize karti hai; container OS-level isolation provide karta hai.”
 
-Scene 7 — Closing CTA (71.4–101.6 sec: follow invite 71.4–77.5 sec, DM resource note 77.9–87.3 sec, like and share 87.9–101.6 sec with the @techtalk.desi end-card held on the final frames):
+Scene 7 — Closing CTA (83.9–93.8 sec: follow invite 83.9–87.7 sec, DM resource note 87.7–91.2 sec, like and share 91.2–93.8 sec with the @techtalk.desi end-card held on the final frames):
 Keep the spoken brand mention to exactly one occurrence: “Tech Talk dot Desi”. Show the exact visual handle “@techtalk.desi” on the closing end-card and a clear Instagram follow invitation. Closing spoken CTA: invite viewers to follow, say following is required to receive the free resource through DM, and invite like/share. Do NOT repeat the DOCKER keyword or the free cheat-sheet offer in the closing narration; it already appeared right after the hook. Do not speak the literal @ handle.
 
 ### 4. Editing, motion and design

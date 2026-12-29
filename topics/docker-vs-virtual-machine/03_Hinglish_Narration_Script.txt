@@ -12,4 +12,4 @@ VM tab useful hai jab separate guest OS chahiye, different kernel ya OS compatib
 
 Simple rule yaad rakho: VM hardware ko virtualize karti hai; container OS-level isolation provide karta hai.
 
-Aise practical tech breakdowns ke liye Instagram par Tech Talk dot Desi ko follow karo. Free resource DM mein paane ke liye page follow karna zaroori hai. Video useful laga toh like aur share zaroor karna!
+Aise practical tech breakdowns ke liye Tech Talk dot Desi ko follow karo. Free resource DM mein paane ke liye page follow karna zaroori hai. Video useful laga toh like aur share zaroor karna!
