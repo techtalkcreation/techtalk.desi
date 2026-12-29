@@ -197,7 +197,7 @@ jobs:
               if os.path.isdir(topics):
                   for t in sorted(os.listdir(topics)):
                       tdir = os.path.join(topics, t)
-                      if os.path.isdir(tdir) and not t.startswith("."):
+                      if os.path.isdir(tdir) and t == "13-server-memory-full-oom-killer":
                           add({
                               "key": ("topic", t),
                               "slug": t,
