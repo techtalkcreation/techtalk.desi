@@ -1,0 +1,30 @@
+PRIMARY KEYWORDS
+Linux OOM Killer
+Linux Out of Memory
+Linux server memory full
+Linux memory troubleshooting
+OOM Killer explained
+Linux process killed automatically
+
+SECONDARY KEYWORDS
+Linux memory pressure
+Linux kernel OOM
+oom_score
+oom_score_adj
+Linux swap memory
+journalctl kernel logs
+dmesg OOM
+cgroup OOM
+Docker memory limit
+Kubernetes OOMKilled
+Linux production troubleshooting
+DevOps Linux commands
+
+SEARCH PHRASES
+Why Linux kills processes
+How to check OOM Killer logs in Linux
+What happens when server RAM is full
+How to troubleshoot OOMKilled containers
+Linux server memory usage commands
+
+TechTalk Desi | @techtalk.desi
