@@ -8,7 +8,7 @@ OPENING CURIOSITY
 The hook establishes that both technologies isolate applications, then opens the question of why their internal architecture differs.
 
 EARLY CTA
-Immediately after the short hook, the spoken DOCKER resource CTA appears within the first five seconds. The on-screen card uses the identical keyword and resource name.
+Immediately after the hook, the spoken DOCKER resource CTA comes early, right after the hook line. The on-screen card uses the identical keyword and resource name.
 
 VALUE BUILD
 Explain a VM from virtual hardware through hypervisor, guest OS and application. Contrast this with a container sharing the host kernel while namespaces and cgroups provide process and resource isolation.

@@ -33,7 +33,7 @@ Keep the visual language cinematic and technically explanatory. Use dark graphit
 Scene 1 — Hook (0.0–7.8 sec, matches the spoken hook):
 Two isolated application environments appear side by side. One expands into a complete virtual computer; the other reveals shared kernel layers. Text hook: “Docker vs VM: Same goal. Different architecture.” The visual must create curiosity without giving a misleading impression.
 
-Scene 2 — Opening comment CTA (on-screen card visible by 4.5 sec, inside the first 5 seconds; the spoken CTA runs 8.4–12.0 sec):
+Scene 2 — Opening comment CTA (the card appears exactly when the spoken CTA starts and disappears exactly when it ends; the spoken CTA runs about 8.4–12.0 sec in the existing audio):
 Show a polished comment card synchronized with the spoken line: “Comment DOCKER for the FREE Docker vs VM comparison cheat sheet!” Add a small DM icon/animation. Keep the exact keyword DOCKER and exact resource name. Respect Instagram safe zones: top 12%, bottom 20% and right 8% clear of essential text/visuals.
 
 Scene 3 — VM architecture (12.7–28.5 sec):
@@ -53,7 +53,7 @@ Avoid absolute claims such as “containers are always faster” or “VMs are a
 Conclude with the memorable line: “VM hardware ko virtualize karti hai; container OS-level isolation provide karta hai.”
 
 Scene 7 — Closing CTA (71.4–101.6 sec: follow invite 71.4–77.5 sec, DM resource note 77.9–87.3 sec, like and share 87.9–101.6 sec with the @techtalk.desi end-card held on the final frames):
-Keep the spoken brand mention to exactly one occurrence: “Tech Talk dot Desi”. Show the exact visual handle “@techtalk.desi” on the closing end-card and a clear Instagram follow invitation. Closing spoken CTA: invite viewers to follow, say following is required to receive the free resource through DM, and invite like/share. Do NOT repeat the DOCKER keyword or the free cheat-sheet offer in the closing narration; it already appeared in the first five seconds. Do not speak the literal @ handle.
+Keep the spoken brand mention to exactly one occurrence: “Tech Talk dot Desi”. Show the exact visual handle “@techtalk.desi” on the closing end-card and a clear Instagram follow invitation. Closing spoken CTA: invite viewers to follow, say following is required to receive the free resource through DM, and invite like/share. Do NOT repeat the DOCKER keyword or the free cheat-sheet offer in the closing narration; it already appeared right after the hook. Do not speak the literal @ handle.
 
 ### 4. Editing, motion and design
 - Vertical 9:16, 1080×1920, crisp text and diagrams.

@@ -21,7 +21,7 @@ CONTENT DECISIONS
 - Category: DevOps.
 - Primary keyword: DOCKER.
 - Free resource: Docker vs VM comparison cheat sheet.
-- Opening CTA is after the short hook and must be spoken/on-screen within the first five seconds.
+- Opening CTA comes right after the hook; the on-screen card appears and disappears exactly with the spoken CTA line (about 8.4 to 12.0 sec in the existing audio).
 - Closing narration says “Tech Talk dot Desi” exactly once; do not speak the literal @ handle.
 - Closing CTA does not repeat DOCKER or the resource offer.
 - Estimated narration/video duration: approximately 75–90 seconds; verify actual audio before final render.

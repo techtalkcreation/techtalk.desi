@@ -1282,7 +1282,7 @@ mandatory hai. Video useful laga ho toh like aur share zaroor karna!”
 
 The exact wording should vary naturally with the topic and script tone.
 
-From 2026-12-27, for NEW topics only: PART N applies. The comment keyword ask moves to the first 5 seconds of the Reel, so the final CTA above does not repeat the comment keyword line. The follow line and the Like and Share invitations stay at the end.
+From 2026-12-27, for NEW topics only: PART N applies. The comment keyword ask moves early in the Reel, right after the hook, so the final CTA above does not repeat the comment keyword line. The follow line and the Like and Share invitations stay at the end.
 
 48. SPOKEN BRAND NAME — ONLY ONE MENTION, NO DUPLICATION
 
@@ -2335,27 +2335,27 @@ END OF PART M
 ===============================================================================
 
 ===============================================================================
-PART N: COMMENT CTA IN THE FIRST 5 SECONDS, SPOKEN AND ON SCREEN (HIGHEST PRIORITY, NEW TOPICS ONLY)
+PART N: COMMENT CTA EARLY, RIGHT AFTER THE HOOK, SPOKEN AND ON SCREEN (HIGHEST PRIORITY, NEW TOPICS ONLY)
 ===============================================================================
 SCOPE (Kartik, 2026-12-27): this Part applies only to topics created from 2026-12-27. Existing topics, and their scripts, audio, prompts, metadata, PDFs and videos, are NOT changed. Where this Part conflicts with sections 25, 31, 32, 41, 46, 47 or 49 on the position of the comment CTA, this Part wins.
 
 80. START COMMENT CTA IN THE SCRIPT (SPOKEN)
-- Every NEW Reel script must carry the comment CTA at the START of the narration: one spoken sentence right after the hook line, fully spoken within the first 5 seconds of the voiceover.
-- Keep the hook short (about 1 to 2 seconds of speech) so that the CTA ends before 5.0 seconds.
+- Every NEW Reel script must carry the comment CTA at the START of the narration: CTA comes early, right after the hook line (the first spoken sentence or two of the voiceover).
+- Keep the hook short so that the CTA comes early. Timings are taken from the real audio, never a fixed second count.
 - Use the same single keyword as the DM resource and the Instagram Auto-DM block. Name the free resource in the same sentence. Example pattern: "Comment mein [KEYWORD] likho, [TOPIC-SPECIFIC FREE RESOURCE] FREE mein milega."
 - The start CTA does not say the account name. The single spoken brand mention (section 48) stays in the end line.
 - The END of the script does NOT repeat the comment CTA or the keyword. The end keeps its own closing line: the follow line and, where natural, the Like and Share invitations (section 47 pattern without the comment-keyword sentence).
 - Length targets and the dynamic duration rules (sections 27, 33 and 45) are unchanged.
 
 81. START COMMENT CTA ON SCREEN (VIDEO PROMPT)
-- The Claude video prompt of every NEW Reel must show the comment CTA card within the first 5 seconds, in sync with the spoken start CTA: the same moment, the same keyword, and the exact free resource named on the card.
+- The Claude video prompt of every NEW Reel must show the comment CTA card early, right after the hook: the on-screen start card appears and disappears exactly with the spoken CTA line, with the same keyword and the exact free resource named on the card. Timings are taken from the real audio, never a fixed second count.
 - Place the card inside the Instagram safe zone of the 1080 x 1920 frame: keep the bottom 20 percent, the top 12 percent and the right 8 percent free of text and key visuals.
 - The video prompt must name the keyword and the resource on that start card.
 - The end card keeps @techtalk.desi and the follow line. It does not repeat the comment keyword card.
 - The Instagram caption repeats the same keyword and resource offer (section 49).
 
 82. AUDIO AND CLAUDE CHECK
-- The voiceover is generated from the script as it is. Claude checks, before using the audio, that the script carries the start comment CTA within the first 5 seconds.
+- The voiceover is generated from the script as it is. Claude checks, before using the audio, that the script carries the start comment CTA early, right after the hook line.
 - If the start CTA is missing or comes too late, Claude reports it. Claude does not edit the script to add it.
 
 ===============================================================================
