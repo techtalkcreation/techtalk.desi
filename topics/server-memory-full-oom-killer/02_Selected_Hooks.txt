@@ -1,0 +1,19 @@
+TOPIC: Server ki Memory Full? OOM Killer Kya Karta Hai?
+
+SELECTED HOOK
+"Server par kisi ne process kill nahi kiya… phir bhi application achanak band kaise ho gayi?"
+
+START COMMENT CTA
+"Comment OOM, Linux Memory Troubleshooting Cheat Sheet FREE mein milegi."
+
+ALTERNATIVE HOOKS
+1. "Linux server ki RAM khatam ho jaaye, toh kernel khud decide karta hai kisko maarna hai!"
+2. "Production server slow hai, aur ek process gayab? Ho sakta hai OOM Killer active hua ho."
+3. "RAM full hone par Linux randomly process kill nahi karta. Iske peeche ek mechanism hai."
+
+WHY THE SELECTED HOOK WORKS
+- Starts with a familiar production mystery.
+- Creates curiosity without claiming every application crash is an OOM event.
+- Leads naturally into kernel logs and practical troubleshooting.
+
+TechTalk Desi | @techtalk.desi
