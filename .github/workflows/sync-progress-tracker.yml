@@ -377,7 +377,8 @@ jobs:
                       present.add(k)
                       block = settle(fill_section(sec, by_key[k]), by_key[k])
                   else:
-                      block = strip_blank_edges(sec)
+                      # Desi tracker intentionally keeps only the active OOM topic section.
+                      block = strip_blank_edges(sec) if sec[0].strip() == "## 13-server-memory-full-oom-killer" else []
                   if block:
                       blocks.append(block)
 
