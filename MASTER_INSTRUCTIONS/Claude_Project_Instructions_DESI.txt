@@ -112,6 +112,7 @@ The approved audio file, when supplied, is the primary voiceover.
 - Do not rewrite, remove, skip, or reorder spoken sentences.
 - Do not change the spoken language.
 - Do not unnaturally speed up the voice.
+- Reel pace (KARTIK 2026-12-29, msg 10676): a new reel narration is generated with faster delivery, see section 5C. Approved audio that already exists is never re-speeded.
 - Synchronize scenes, captions, animations, and transitions to the actual audio.
 - Start comment CTA check (Kartik, 2026-12-27, NEW topics only): the voiceover is generated from the script as it is. Before you use the audio, check that the script carries the spoken comment CTA early, right after the hook (the first spoken sentence or two), with the same keyword as the DM resource. Timings come from the real audio, never a fixed second count. If it is missing or comes too late, report it and do not edit or rewrite the script.
 
@@ -248,6 +249,21 @@ Never claim to have created 3D animation when the output is actually 2D.
 Exception (creator decision): the Linux penguin mascot stays allowed as a clean 2D vector mascot (animated with the techniques above); every other cartoon illustration remains banned.
 
 This section overrides any earlier line that asks for sticky notes, paper cards, other cartoon illustrations or generic presentation layouts.
+
+5C. FAST REEL PACE AND SIMPLE WORDS (KARTIK 2026-12-29, msg 10676)
+
+Scope: EVERY Instagram Reel in this repository (the desi project makes reels only). It applies to every reel made from 2026-12-29 on. Existing topics, scripts, audio and videos are NOT changed.
+
+1. FAST PACE: the voiceover is delivered quickly (tez, fast pace). Never slow, never whispered, never monotone.
+2. TIGHT SCENE CHANGES: cut to a new visual often. No still scene lasts more than 3 seconds. No dead air: no empty gap, no long pause, no long intro.
+3. HOOK IN THE FIRST LINE: the first spoken line is the hook, and the first visual supports it.
+4. SHORT SENTENCES: one idea per sentence. No long lists and no filler.
+5. SIMPLE WORDS: explain every idea in plain everyday Hinglish. Avoid heavy jargon. If a technical term must be used, explain it in one short, simple line right after it.
+6. SIMPLE ON-SCREEN TEXT: cards and labels are short and simple, a few plain words each. The existing caption and subtitle rules of section 6 stay as they are.
+7. VOICE-OVER (for the audio maker): a new reel narration is delivered with faster delivery (tez, fast pace), always with the male voice gemini:Achird. Still clear: never slow, never whispered, no monotone.
+8. LONG VIDEOS (if any is ever made): normal pace. Only rule 5 (simple words) applies to them.
+9. LENGTH: the reel length target in the topic's own instructions stays. If the faster pace makes a reel fall short of it, report it. Do not add filler and do not cut the central idea.
+
 
 6. THUMBNAILS, CAPTIONS AND METADATA
 ------------------------------------

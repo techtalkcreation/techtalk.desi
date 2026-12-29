@@ -2363,3 +2363,30 @@ SCOPE (Kartik, 2026-12-27): this Part applies only to topics created from 2026-1
 ===============================================================================
 END OF PART N
 ===============================================================================
+
+===============================================================================
+PART O: FAST REEL PACE AND SIMPLE WORDS (KARTIK 2026-12-29, msg 10676)
+===============================================================================
+SCOPE: every Instagram Reel script and reel video for techtalk.desi, from 2026-12-29 on. Existing topics, scripts, audio, prompts and videos are NOT changed. Part M (Roman Hinglish only, no Devanagari in the narration) and the caption rules still apply in full.
+
+84. FAST PACE FOR REELS
+- The reel narration is written for fast delivery: short sentences, one idea per line, the hook in the first line, no slow intro, no repeated point, no filler.
+- Write each sentence so it can be said quickly and clearly (tez, never slow, never whispered).
+- The reel video prompt uses tighter scene changes: cut to a new visual often, no still scene longer than 3 seconds, no dead air.
+
+85. SIMPLE WORDS (REELS, AND ANY LONG VIDEO IF ONE IS EVER MADE)
+- Explain every idea in plain everyday Hinglish. Use common words and avoid heavy jargon.
+- If a technical term must be used, keep the English term and add one short simple line right after it. Example: "Command ka matlab hai computer ko di gayi ek seedhi instruction."
+- On-screen text (cards and labels) is short and simple: a few plain words each.
+
+86. VOICE-OVER DETAIL FOR AUDIO MAKERS
+- Reel narration: faster delivery (tez, fast pace), always with the male voice gemini:Achird. Never slow, never whispered, no monotone.
+- Long video narration (if any is ever made): normal pace with the same voice. Only rule 85 applies to it.
+- Existing approved audio is never re-speeded with an effect.
+
+87. LENGTH
+- The reel length target of each topic stays. If the faster pace makes a reel fall short of it, report it. Do not add filler and do not cut the central idea.
+
+===============================================================================
+END OF PART O
+===============================================================================
