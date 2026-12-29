@@ -1,0 +1,16 @@
+Server par process khud se band ho gaya? Ho sakta hai Linux OOM Killer ne memory pressure ke time us process ko terminate kiya ho. 👀
+
+Linux ka OOM Killer kab activate hota hai? Kya RAM 95% hone ka matlab OOM hai? Aur Docker container host ki RAM free hone ke bawajood OOM kaise hit kar sakta hai?
+
+Is reel mein samjho:
+- OOM Killer ka role
+- Memory reclaim aur swap
+- Kernel OOM logs kaise check karein
+- oom_score aur oom_score_adj
+- Container/cgroup OOM vs host OOM
+
+💬 Comment **OOM** and get the FREE Linux Memory Troubleshooting Cheat Sheet.
+
+Follow @techtalk.desi for practical Linux, Cloud and DevOps content.
+
+#Linux #OOMKiller #LinuxAdmin #DevOps #SysAdmin #LinuxCommands #CloudComputing #Docker #Kubernetes #TechTalkDesi
