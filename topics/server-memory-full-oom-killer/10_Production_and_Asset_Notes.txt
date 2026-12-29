@@ -1,0 +1,34 @@
+CATEGORY: Linux
+
+TOPIC: Server ki Memory Full? OOM Killer Kya Karta Hai?
+FOLDER: topics/server-memory-full-oom-killer/
+
+DELIVERABLES
+- 01_Key_Audience_Insights.txt
+- 02_Selected_Hooks.txt
+- 03_Hinglish_Narration_Script.txt
+- 04_Retention_Analysis.txt
+- 05_Claude_Video_Generation_Prompt.txt
+- 06_SEO_Keywords.txt
+- 07_Instagram_Caption.txt
+- 08_Hashtags.txt
+- 09_Free_DM_Resource_Content.txt
+- 10_Production_and_Asset_Notes.txt
+
+PRODUCTION NOTES
+- Vertical 9:16, 1080x1920, minimum 120 seconds.
+- Narration is Roman-script Hinglish, single narrator, and must remain unchanged during video production.
+- Free DM resource keyword: OOM.
+- Free DM resource title: Linux Memory Troubleshooting Cheat Sheet.
+- The spoken comment CTA appears directly after the hook and names the keyword and resource.
+- Keep the technical distinction between high memory usage, host-level OOM and cgroup/container OOM.
+- Use clearly labeled illustrative terminal output only; never imply fabricated logs came from a real production server.
+- Verify the final video duration, resolution, frame rate, bitrate, audio synchronization and animation quality with actual tools.
+- Report skills and sound effects only if actually used.
+
+GITHUB / DRIVE WORKFLOW
+- The free DM resource is supplied as this TXT file for the configured production workflow.
+- Do not create or push a PDF from ChatGPT.
+- The video production workflow is responsible for generating the PDF, uploading it to Google Drive, verifying public Viewer access, publishing the PDF link file, and only then deleting the TXT if all checks pass.
+
+TechTalk Desi | @techtalk.desi
