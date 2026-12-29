@@ -2390,3 +2390,26 @@ SCOPE: every Instagram Reel script and reel video for techtalk.desi, from 2026-1
 ===============================================================================
 END OF PART O
 ===============================================================================
+
+===============================================================================
+PART P: TOPIC FOLDER NUMBERING AND APPEND ORDER (KARTIK, 2026-12-29)
+===============================================================================
+
+87. EXISTING TOPIC FOLDER ORDER
+- Keep all topic folders inside the repository's topics/ directory.
+- Prefix every topic folder with a two-digit sequence number followed by a hyphen.
+- The sequence is chronological: oldest topic first and newest topic last.
+- Existing topics must retain their established creation order when numbering or organizing folders.
+- Preserve every file, subfolder, filename, and file content when renaming a topic folder. Only the parent topic-folder path changes.
+- Do not alphabetically sort topic folders and do not reorder older topics when a new topic is added.
+
+88. ADDING A NEW TOPIC
+- Every new topic must be created in the next available sequence number and placed at the end of topics/.
+- Never insert a new topic between existing folders.
+- Example: if the latest folder is 13-topic-name, the next new topic folder is 14-new-topic-name.
+- Keep the numeric prefix in all future links, paths, scripts, references, and GitHub publishing instructions.
+- Update references or repository documentation only when they point to a renamed topic path; do not modify unrelated topic assets.
+
+===============================================================================
+END OF PART P
+===============================================================================
