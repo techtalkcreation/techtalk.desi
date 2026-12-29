@@ -11,7 +11,7 @@ Updated: 2026-12-28
 
 ## Next reels (queue)
 
-- [ ] 01. Docker vs Virtual Machine | DevOps
+- [x] 01. Docker vs Virtual Machine | DevOps
 - [ ] 02. Server ki memory full? OOM Killer kya karta hai | Linux
 - [ ] 03. Git merge vs Git rebase | DevOps
 - [ ] 04. Nginx vs Apache | Linux
