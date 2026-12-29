@@ -1,0 +1,32 @@
+TOPIC: Server ki Memory Full? OOM Killer Kya Karta Hai?
+
+TARGET AUDIENCE
+- Linux beginners, junior system administrators, DevOps learners and cloud support engineers.
+- People who manage Linux VMs, EC2 instances, containers and production applications.
+- Viewers who have seen a server become unresponsive or a process unexpectedly disappear.
+
+CORE AUDIENCE PROBLEM
+- An application suddenly gets killed even though nobody ran a kill command.
+- SSH becomes slow or the server stops responding when RAM is exhausted.
+- Teams confuse high memory usage with a confirmed out-of-memory event.
+- Engineers do not know where to find kernel OOM evidence or how to identify the process involved.
+
+KEY LEARNING OUTCOME
+By the end, viewers should understand memory pressure, Linux memory reclamation, swap, the kernel OOM Killer, victim selection basics, container/cgroup OOM events and the first commands to investigate safely.
+
+KNOWLEDGE LEVEL
+Beginner to intermediate. Explain terms simply, then show real Linux commands and production context.
+
+CONTENT ANGLE
+A production incident mystery: a Node.js service disappears, system logs reveal an OOM kill, and the engineer traces the memory pressure instead of blindly restarting services.
+
+TECHNICAL ACCURACY GUARDRAILS
+- High RAM usage alone does not prove an OOM kill; Linux uses RAM for page cache and may reclaim memory.
+- OOM means the kernel cannot satisfy memory allocation after reclaim attempts in the relevant memory domain.
+- Swap can provide additional backing but is not a guaranteed fix and can cause severe performance degradation.
+- OOM victim selection is influenced by memory usage and oom_score_adj; it is not simply “the biggest process always dies.”
+- A cgroup/container memory limit can trigger a cgroup OOM even when the host still has free memory.
+- Distinguish kernel OOM Killer from userspace tools such as systemd-oomd.
+- Never advise disabling the OOM Killer as a routine fix.
+
+TechTalk Desi | @techtalk.desi
