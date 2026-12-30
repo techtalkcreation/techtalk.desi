@@ -1,0 +1,19 @@
+Git merge aur git rebase dono branches ko combine karte hain… but history ka game bilkul alag hai!
+
+Comment REBASE, Git Merge vs Rebase Cheat Sheet FREE mein milegi.
+
+Imagine karo, aap feature branch par login feature bana rahe ho. Tab tak main branch par team ne naye commits push kar diye. Ab aapko latest main changes apni branch mein laane hain. Yahin par merge aur rebase ka difference samajhna important hai.
+
+Pehle git merge. Ye current branch mein doosri branch ke changes integrate karta hai. Agar histories directly fast-forward ho sakti hain, toh Git simply branch pointer aage move kar sakta hai. Lekin jab dono branches par alag commits hote hain, Git usually ek merge commit banata hai. Is commit ke two parents hote hain, aur history clearly dikhati hai ki branches kahan combine hui.
+
+Ab git rebase. Ye aapke feature branch commits ko naye base ke upar dobara apply karta hai. Matlab feature branch ke commits ko latest main ke baad replay kiya jata hai. Result? History zyada linear aur clean dikhti hai. Lekin dhyan do: replay hone ke baad commits ke hashes change ho jaate hain, kyunki commit identity mein parent aur metadata bhi matter karte hain.
+
+Simple example: main par A aur B commits hain. Aapki feature branch par C aur D hain. Merge karoge toh Git histories ko join karega, zarurat padne par merge commit M ke through. Rebase karoge toh C aur D ke naye versions, C-prime aur D-prime, B ke baad create honge.
+
+Conflicts dono operations mein aa sakte hain. Merge mein conflict resolve karke merge complete karte ho. Rebase mein har conflicting commit ke liye resolve karke git rebase --continue chalana pad sakta hai.
+
+Toh use kab karein? Shared branch ya public history ko safely preserve karna hai, toh merge usually better choice hai. Apni private feature branch ko updated main ke upar clean rakhna hai, toh rebase useful hai. Already shared commits ko bina coordination rebase mat karo, warna teammates ki history mismatch ho sakti hai.
+
+Ek line yaad rakho: merge history ko join karta hai; rebase commits ko naye base par replay karta hai.
+
+Aise practical DevOps concepts ke liye Tech Talk dot Desi ko follow karo. Video useful laga toh like aur share bhi karna!
