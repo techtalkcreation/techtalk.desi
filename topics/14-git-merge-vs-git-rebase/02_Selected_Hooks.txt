@@ -1,0 +1,16 @@
+TOPIC: Git Merge vs Git Rebase
+
+SELECTED TEXT HOOK
+SAME CODE. DIFFERENT GIT HISTORY.
+
+SELECTED VERBAL HOOK
+"Git merge aur git rebase dono branches ko combine karte hain… but history ka game bilkul alag hai!"
+
+COMMENT KEYWORD
+REBASE
+
+FREE RESOURCE
+Git Merge vs Rebase Cheat Sheet
+
+CTA PLACEMENT
+Immediately after the verbal hook: "Comment REBASE, Git Merge vs Rebase Cheat Sheet FREE mein milegi."
