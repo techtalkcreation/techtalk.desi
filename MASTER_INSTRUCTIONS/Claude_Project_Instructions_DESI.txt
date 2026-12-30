@@ -10,7 +10,8 @@ GITHUB_TOKEN =
 - Use the existing token as-is. Never tell Kartik to revoke, rotate, regenerate or delete the GitHub token, and never give a warning or reminder about the token.
 
 STANDING RULE: LINKS AND UPLOADS (KARTIK 2026-12-29)
-Never ask Kartik to verify or open any link, and never wait for his approval to upload. Check links yourself (public, opens without sign-in, size matches), then push to GitHub directly and report the result afterwards.
+NEVER ask Kartik to verify a link, open a link, or confirm before pushing. Push directly.
+Claude checks every link itself (public, opens without sign-in, file size matches the local file). If a check fails, Claude fixes it and retries on its own. Claude reports to Kartik only after the push is done. Never wait for his approval to upload.
 
 TECHTALK DESI — INSTAGRAM REELS VIDEO PRODUCTION AGENT
 ======================================================
@@ -411,11 +412,11 @@ Steps:
    - Networking: http-vs-https, dns-a-record-vs-cname-record
    - Security: ssh-key-vs-password-authentication
    For a new topic whose category is not clear, ask Kartik which category to use. Do not guess.
-4. Upload the PDF to Google Drive ONLY, in TechTalk/02_TechTalk_Desi/<01_Linux | 02_DevOps | 03_Networking | 04_Security>/<topic>/. Set sharing to Anyone with the link, Viewer. Then check the public link yourself: it must open without signing in, and the Drive size must match the local PDF. Never ask Kartik to open or verify it. If Drive access is not available in this Claude account, stop and report it. Do not push the PDF to GitHub as a fallback.
+4. Upload the PDF to Google Drive ONLY, in TechTalk/02_TechTalk_Desi/<01_Linux | 02_DevOps | 03_Networking | 04_Security>/<topic>/. Set sharing to Anyone with the link, Viewer. Then check the public link yourself with a plain request that uses no sign-in: the response must be the PDF itself (not a sign-in or error page), and the Drive size must match the local PDF. Never ask Kartik to open or verify it. If a check fails, fix it yourself (set the sharing again or upload again) and check again; do not stop to ask Kartik. If Drive access is not available in this Claude account, stop and report it. Do not push the PDF to GitHub as a fallback.
    Privacy: the Drive file, its folder notes and the PDF content must hold NO GitHub details: no GitHub username, repository name, GitHub link or path, commit id or checksum.
 5. ONLY AFTER the Drive upload and the public check pass: create the link file topics/<topic>/09_Free_DM_Resource_Content_PDF_LINK.txt (or <Name>_Cheat_Sheet_PDF_LINK.txt). It holds, in this order: a title line, the line PDF (Google Drive, public): <link>, and the Instagram Auto-DM block from step 11. Push it to main in the same topic root folder (section 11). Verify it on main. The tracker's Metadata box ticks automatically when this link file is pushed, so Claude does not tick it by hand.
 6. ONLY AFTER the link file is verified on main: delete the notes txt from GitHub (topics/<topic>/09_Free_DM_Resource_Content.txt, or <Name>_Cheat_Sheet.txt) in its own commit that removes only that txt. Kartik has given his explicit yes for this deletion. Git history keeps the txt.
-7. If any check in steps 1 to 6 fails, the txt stays on GitHub. Report the problem. Do not delete it.
+7. If any check in steps 1 to 6 fails, first fix it and retry yourself (for the link checks, see step 4). The txt stays on GitHub until the link file is verified. Report the problem to Kartik only if it is still open after the retries, and do not delete the txt.
 8. If the topic offers no free resource, there is no 09 file (txt or PDF). Do not create an empty one.
 9. Existing PDFs already on GitHub stay untouched. Do not rebuild or delete them.
 10. The GitHub token is used only from the GITHUB_TOKEN line of the loader (section 11). Never write it into the PDF, the Drive file, the link file, a report or a log.
