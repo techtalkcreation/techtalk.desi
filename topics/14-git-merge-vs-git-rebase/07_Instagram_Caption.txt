@@ -1,0 +1,11 @@
+Same code, but Git history alag! 👀
+
+Git merge branches ki history ko join karta hai. Git rebase commits ko latest base ke upar replay karta hai — aur naye commit hashes banata hai.
+
+Feature branch ko clean rakhna hai? Rebase useful ho sakta hai. Shared history ko preserve karna hai? Merge often safer choice hai.
+
+Comment **REBASE** and get the FREE **Git Merge vs Rebase Cheat Sheet**.
+
+Follow @techtalk.desi for practical Linux, Git and DevOps concepts.
+
+#Git #GitMerge #GitRebase #DevOps #GitWorkflow
