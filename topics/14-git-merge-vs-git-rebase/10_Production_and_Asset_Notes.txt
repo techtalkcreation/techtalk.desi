@@ -1,0 +1,37 @@
+TOPIC: Git Merge vs Git Rebase
+CATEGORY: DevOps
+TOPIC FOLDER: topics/14-git-merge-vs-git-rebase/
+BRAND: TechTalk Desi | @techtalk.desi
+
+DELIVERABLES
+- 01_Key_Audience_Insights.txt: audience and technical framing.
+- 02_Selected_Hooks.txt: selected text/verbal hooks and CTA.
+- 03_Hinglish_Narration_Script.txt: final single-narrator script.
+- 04_Retention_Analysis.txt: hook, payoff and pacing notes.
+- 05_Claude_Video_Generation_Prompt.txt: production-ready prompt with storyboard, accuracy checks, animation quality block and audio/skills requirements.
+- 06_SEO_Keywords.txt: search keywords.
+- 07_Instagram_Caption.txt: caption with matching REBASE CTA.
+- 08_Hashtags.txt: hashtags.
+- 09_Free_DM_Resource_Content.txt: complete Git Merge vs Rebase Cheat Sheet text for Claude to convert to PDF and upload to Google Drive under the standing workflow.
+- No video, audio, thumbnail or other binary asset was created by this task.
+
+TECHNICAL REVIEW
+- Clarifies fast-forward merge versus merge commit.
+- Clarifies rebase replays commits and creates new hashes.
+- Includes conflict resolution and shared-branch safety.
+- Category: DevOps.
+
+NARRATION CHECK
+- Roman-script Hinglish with natural English technical terms.
+- Comment CTA follows the hook immediately.
+- REBASE is the one keyword across narration, caption and resource.
+- Single spoken brand mention near the end.
+- Fast, short-sentence reel delivery; no filler.
+- Estimated spoken duration depends on voiceover pace; Claude must align the final render to actual audio and report if it falls outside the useful reel duration.
+
+CLAUDE PRODUCTION REQUIREMENTS
+- Invoke only installed, relevant /volt and /effects skills by their exact available names.
+- Use actual audio-effects assets only if present and inspected.
+- Do not claim video rendering, skills, SFX usage or Google Drive upload until actually completed and verified.
+- Check the final video with ffprobe and report measured duration, resolution, frame rate, bitrate and file size.
+- Verify all final files are readable and non-empty.
