@@ -2261,6 +2261,11 @@ Google Drive and then deletes the txt. Follow these rules for every topic:
    repository name, GitHub link, path, commit id, checksum) goes onto Google
    Drive, including inside the PDF and inside any Drive info file. The link file
    going TO GitHub is fine and wanted.
+8. Links and uploads (Kartik, 2026-12-29): Claude NEVER asks Kartik to verify a
+   link, open a link, or confirm before pushing. Claude checks the Drive link and
+   the file size itself with a plain request that uses no sign-in. If a check
+   fails, Claude fixes it and retries on its own. It pushes to GitHub directly,
+   and reports to Kartik only after the push is done.
 
 ===============================================================================
 END OF PART L
