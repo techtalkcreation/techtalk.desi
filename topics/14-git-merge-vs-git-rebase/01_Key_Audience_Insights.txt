@@ -1,0 +1,31 @@
+TOPIC: Git Merge vs Git Rebase
+CATEGORY: DevOps
+
+TARGET AUDIENCE
+- Beginners learning Git and developers who already use branches.
+- DevOps learners preparing for interviews and working with Git-based CI/CD workflows.
+- Engineers who need to understand team collaboration and clean commit history.
+
+VIEWER PROBLEM
+Many developers know the commands but are unsure when to merge and when to rebase. They may rebase shared branches and rewrite history unexpectedly, or merge every feature branch and create a noisy history.
+
+CORE VALUE
+Explain the actual graph difference: merge joins histories with a merge commit when needed; rebase replays commits onto a new base and creates new commit IDs.
+
+INTERVIEW VALUE
+Viewers should be able to explain:
+- Whether each operation rewrites existing commit history.
+- What a merge commit records.
+- Why rebased commits receive new hashes.
+- Why rebasing shared/public commits can disrupt collaborators.
+- Which workflow is safer for feature branches and team integration.
+
+PRACTICAL SCENARIO
+A developer creates feature/login from main. While the feature is in progress, main receives new commits. Show how merge incorporates main while preserving branch history, and how rebase replays the feature commits on top of the updated main.
+
+IMPORTANT ACCURACY NOTES
+- git merge does not always create a merge commit; fast-forward merges are possible.
+- git rebase does not move the original commits; it creates new commits with equivalent changes on a different base.
+- Rebase can encounter conflicts and may require resolving them commit by commit.
+- Rebase is generally suitable for local/private feature-branch cleanup. Avoid rewriting commits that teammates may already have based work on.
+- A merge preserves the existing branch ancestry; a rebase produces a linearized history for the rebased commits.
