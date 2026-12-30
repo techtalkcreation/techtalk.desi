@@ -1,0 +1,98 @@
+TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
+TOPIC: Git Merge vs Git Rebase
+CATEGORY: DevOps
+FORMAT: Instagram Reel, vertical 9:16, 1080x1920.
+TARGET DURATION: Match the supplied final narration audio; select the shortest duration that delivers the full explanation clearly. Fast-paced reel editing, no dead air.
+BRAND: TechTalk Desi | @techtalk.desi
+
+OBJECTIVE
+Create a premium, technically accurate visual explanation of Git merge versus Git rebase. The central visual idea is two different ways of integrating a feature branch after main has advanced. The video must teach the actual commit-graph difference, not merely show command names.
+
+SOURCE OF TRUTH
+Use the supplied 03_Hinglish_Narration_Script.txt and its generated voiceover as the exact narration. Do not rewrite, shorten, paraphrase, regenerate or reorder the narration. Time all visuals to the actual audio waveform and spoken words.
+
+OPENING HOOK
+Selected verbal hook: "Git merge aur git rebase dono branches ko combine karte hain… but history ka game bilkul alag hai!"
+Selected text hook: "SAME CODE. DIFFERENT GIT HISTORY."
+Open with a dramatic Git commit graph: two diverging luminous paths, then freeze just before they combine. Make the visual immediately communicate that the resulting history differs.
+
+EARLY COMMENT CTA — REQUIRED
+Immediately after the spoken hook, show a compact animated CTA card synchronized exactly to this spoken line:
+"Comment REBASE, Git Merge vs Rebase Cheat Sheet FREE mein milegi."
+Card text:
+COMMENT REBASE
+FREE GIT MERGE VS REBASE CHEAT SHEET
+Do not show the CTA before the hook or repeat the keyword card at the end. Keep all text inside Instagram safe zones: top 12%, bottom 20% and right 8% clear of text/key visuals.
+
+TECHNICAL STORYBOARD — CUTS FOLLOW THE REAL AUDIO
+1. Hook: branching commit graph, two paths diverging from a common ancestor. Kinetic typography emphasizes MERGE and REBASE.
+2. CTA: clean resource card, animated comment bubble and REBASE keyword; disappear exactly with the spoken CTA.
+3. Scenario: realistic developer workstation. Feature/login branch is active while teammates add commits to main. Show branch labels clearly.
+4. Merge: visualize main commits A and B and feature commits C and D diverging from a common ancestor. Animate git merge main while on feature/login. Show two accurate outcomes:
+   - Fast-forward is possible when the current branch has no divergent commits and can simply advance.
+   - When both branches have diverged, show a merge commit M with two parent connections joining the histories.
+   Never imply every merge creates a merge commit.
+5. Rebase: return to the diverged graph. Animate feature commits being replayed on top of updated main. Show B followed by C-prime and D-prime. Make clear that the new commits have new hashes; do not show the old C/D objects magically moving unchanged.
+6. Side-by-side comparison: merge graph preserves the original branch ancestry and may show a merge node; rebase graph shows a linear sequence after replay. Keep labels legible.
+7. Conflict handling: show a conflict marker in a code editor. Merge path: resolve, stage, complete merge. Rebase path: resolve, git add, git rebase --continue; repeat as needed for subsequent conflicting commits. Do not suggest conflicts are guaranteed.
+8. Team safety: show a shared branch and collaborator warning. Explain visually that rewriting commits already used by teammates can make their local history diverge. Contrast with a private feature branch where rebase is commonly useful.
+9. Conclusion: one strong split-screen graph and the takeaway: "MERGE = JOIN HISTORY" / "REBASE = REPLAY COMMITS". End card with @techtalk.desi and follow line; no repeated comment keyword.
+
+VISUAL LANGUAGE
+Use a dark, premium developer-tool environment with glowing gradients, teal and orange accents, layered parallax, crisp 2D commit nodes, animated branch lines and subtle depth. Combine terminal realism, technical diagrams, cinematic macro shots and kinetic typography. Every visual must explain the narration. Keep the screen uncluttered and use short labels.
+
+ACCURACY REQUIREMENTS
+- Git merge integrates histories; it may fast-forward or create a merge commit depending on graph and options.
+- A merge commit has multiple parents (normally two for a standard two-branch merge).
+- Rebase replays commits onto a new base and creates new commit objects with new hashes.
+- Rebase can require conflict resolution; git rebase --continue proceeds after a conflict is resolved and staged.
+- Avoid rebasing public/shared commits unless the team explicitly coordinates the history rewrite.
+- Do not describe rebase as simply moving existing commit objects.
+- Do not use fake terminal output. If showing terminal commands, use valid commands and plausible output.
+
+COMMAND VISUALS
+Show these commands only when the narration context supports them:
+git switch feature/login
+git merge main
+git rebase main
+git status
+git add <resolved-file>
+git rebase --continue
+Use a safe illustrative repository. Do not execute destructive commands or force-push in the demonstration.
+
+ANIMATION AND DESIGN QUALITY (MANDATORY)
+This applies to ALL videos (series, standalone, desi): every Marathi series episode (Long and Short), every Marathi standalone video, and every desi reel or video. Never make a video with simple animations or plain designs.
+- NOT ALLOWED: flat text on a plain background, slideshow-style images, default or template slides, fade-only transitions, any static scene longer than 5 seconds, decorative animation that explains nothing.
+- REQUIRED: layered parallax, glowing gradients (dark tech base with teal and orange accents), kinetic typography with easing, step-by-step diagrams that build piece by piece, terminal typing with real commands and real output only, icons and labels, animated annotation chips, callouts and arrows, camera zoom and pan, purposeful transitions, micro-animations on key moments, sound effects synced to visible actions, every scene visually distinct, and no single layout held longer than about 10 to 15 seconds.
+- STILL REQUIRED: the narration stays unchanged and dominant; animation is timed to the real final audio, never guessed.
+- QUALITY CHECK: list the animation techniques used in each section, flag any static scene over 5 seconds, fix it before delivering, and report the result in the final report.
+
+EDITING AND AUDIO
+- Fast reel pace: short visual beats, frequent meaningful cuts, no still scene longer than 3 seconds, no dead air.
+- Maintain clear voice priority. Music and SFX stay below narration.
+- Use sound effects only when synchronized to visible actions (commit node placement, branch connection, terminal keystroke, conflict resolution).
+- Never place a sound over key technical terms or spoken explanations.
+- Inspect installed /effects and /volt skills and invoke only relevant skills using the exact available Claude skill names. Read their instructions and apply them to actual scenes/assets. Do not claim a skill was used unless actually invoked.
+- Inspect the user-provided audio-effects library if available. If a ZIP is supplied, inspect its contents and metadata; use suitable actual effects only. If absent, report that limitation and use restrained available sound design.
+- Do not invent skill names, asset files or tool capabilities.
+
+PRODUCTION WORKFLOW
+1. Read the complete narration and generate/inspect its voiceover.
+2. Verify Git semantics and the commit graph before animation.
+3. Create a phrase-by-phrase timing map from the actual audio.
+4. Build the commit graph assets as reusable vector layers.
+5. Produce merge and rebase sequences with clear, consistent commit IDs.
+6. Create the remaining scenes, transitions, labels and sound design.
+7. Render the full reel; do not stop at a storyboard or sample.
+8. Check audio sync, spelling, technical correctness, safe zones and visual continuity.
+9. Verify final duration, 1080x1920 resolution, frame rate and bitrate with ffprobe.
+10. Fix any static scene over 5 seconds and any unclear graph before export.
+
+FINAL QUALITY CHECK
+- Narration is unchanged and dominant.
+- Hook and early comment CTA appear in the correct order and are synchronized to speech.
+- Merge fast-forward and merge-commit outcomes are both represented accurately.
+- Rebase shows replayed commits with new identities.
+- Conflict handling and shared-branch warning are correct.
+- Every scene has purposeful motion; no still scene exceeds 5 seconds, and reel pacing avoids still scenes over 3 seconds.
+- Report actual duration, resolution, frame rate, bitrate, file size, invoked skills and SFX files actually used. State unavailable assets/skills honestly.
