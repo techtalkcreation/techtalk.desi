@@ -1,0 +1,25 @@
+TOPIC: Git Merge vs Git Rebase
+
+STRUCTURE
+Hook → immediate resource CTA → relatable team scenario → merge explanation → rebase explanation → commit graph example → conflict handling → safe-use rule → concise takeaway and creator CTA.
+
+OPENING CURIOSITY
+The hook establishes that both commands combine branch work but produce different history. This creates a clear reason to watch for the distinction.
+
+EARLY CTA
+Immediately after the hook, the narration asks viewers to comment REBASE for the Git Merge vs Rebase Cheat Sheet. The offer is specific and matches the resource file.
+
+VALUE DELIVERY
+The feature/login branch scenario gives viewers a realistic reason to integrate updated main changes. Merge is explained first, including fast-forward and merge-commit outcomes. Rebase follows with replayed commits and changed hashes.
+
+MID-VIDEO REHOOK / PAYOFF
+The A-B-C-D graph example makes the abstract difference visible: merge joins branch ancestry; rebase creates replacement commits C-prime and D-prime after B.
+
+TECHNICAL TRUST
+The script avoids claiming every merge creates a merge commit. It also clarifies that rebase creates new commit IDs and that conflicts can occur in either workflow.
+
+ENDING
+A practical decision rule distinguishes shared/public history from a private feature branch. The final one-line contrast reinforces recall before the follow/like/share CTA.
+
+PACE
+Fast delivery, short sentences, one idea at a time. No slow introduction, repeated explanations or filler.
