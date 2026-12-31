@@ -197,7 +197,7 @@ jobs:
               if os.path.isdir(topics):
                   for t in sorted(os.listdir(topics)):
                       tdir = os.path.join(topics, t)
-                      if os.path.isdir(tdir) and t == "13-server-memory-full-oom-killer":
+                      if os.path.isdir(tdir) and re.match(r"^\d+-", t) and int(t.split("-", 1)[0]) >= 13:
                           add({
                               "key": ("topic", t),
                               "slug": t,
