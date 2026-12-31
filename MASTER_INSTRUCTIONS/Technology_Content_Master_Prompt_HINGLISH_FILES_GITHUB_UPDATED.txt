@@ -2202,7 +2202,7 @@ Google Drive and then deletes the txt. Follow these rules for every topic:
    (public link, checked). It is NEVER pushed to GitHub. Claude then pushes a
    small link file to the same topic root folder:
    topics/<topic>/09_Free_DM_Resource_Content_PDF_LINK.txt
-   It holds the title and one line: PDF (Google Drive, public): <link>. Then it
+   It holds the title, then one line "PDF (Google Drive, public): <link>", and directly below it the line "YouTube channel: https://youtube.com/@techtalk.marathi" (the clean channel link). Then it
    deletes the txt (see item 5).
    The PDF design (what Claude produces, and what the text is prepared for): A4
    pages, a brand header band showing the channel name, a big title and a
