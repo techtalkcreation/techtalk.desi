@@ -2,14 +2,18 @@ TECHTALK DESI — CLAUDE VIDEO GENERATION PROMPT
 TOPIC: Git Merge vs Git Rebase
 CATEGORY: DevOps
 FORMAT: Instagram Reel, vertical 9:16, 1080x1920.
-TARGET DURATION: Match the supplied final narration audio; select the shortest duration that delivers the full explanation clearly. Fast-paced reel editing, no dead air.
+TARGET DURATION: About 117.6 seconds, matching the approved narration audio exactly. Fast-paced reel editing, no dead air.
 BRAND: TechTalk Desi | @techtalk.desi
+REEL FILE: Git-Merge-vs-Git-Rebase-Instagram-Reel.mp4 at the topic root (topics/14-git-merge-vs-git-rebase/).
+AUDIO: Use the approved narration file topics/14-git-merge-vs-git-rebase/audio/03_Hinglish_Narration_Script.mp3 unchanged as the primary voiceover (about 117.6 seconds, fast reel pace). Do not generate a replacement voice.
+THUMBNAIL: topics/14-git-merge-vs-git-rebase/thumbnails/thumbnail-instagram-git-merge-vs-git-rebase-2026-12-31.png (already built; do not regenerate).
+SUBTITLES: None. Do not add subtitles or burned-in captions; the narration is the only spoken text.
 
 OBJECTIVE
 Create a premium, technically accurate visual explanation of Git merge versus Git rebase. The central visual idea is two different ways of integrating a feature branch after main has advanced. The video must teach the actual commit-graph difference, not merely show command names.
 
 SOURCE OF TRUTH
-Use the supplied 03_Hinglish_Narration_Script.txt and its generated voiceover as the exact narration. Do not rewrite, shorten, paraphrase, regenerate or reorder the narration. Time all visuals to the actual audio waveform and spoken words.
+Use the supplied 03_Hinglish_Narration_Script.txt and the approved voiceover audio/03_Hinglish_Narration_Script.mp3 as the exact narration. Do not rewrite, shorten, paraphrase, regenerate or reorder the narration. Time all visuals to the actual audio waveform and spoken words.
 
 OPENING HOOK
 Selected verbal hook: "Git merge aur git rebase dono branches ko combine karte hain… but history ka game bilkul alag hai!"
@@ -17,7 +21,7 @@ Selected text hook: "SAME CODE. DIFFERENT GIT HISTORY."
 Open with a dramatic Git commit graph: two diverging luminous paths, then freeze just before they combine. Make the visual immediately communicate that the resulting history differs.
 
 EARLY COMMENT CTA — REQUIRED
-Immediately after the spoken hook, show a compact animated CTA card synchronized exactly to this spoken line:
+Immediately after the spoken hook, show a compact animated CTA card synchronized exactly to this spoken line (4.99–8.66 s of the audio):
 "Comment REBASE, Git Merge vs Rebase Cheat Sheet FREE mein milegi."
 Card text:
 COMMENT REBASE
@@ -25,18 +29,18 @@ FREE GIT MERGE VS REBASE CHEAT SHEET
 Do not show the CTA before the hook or repeat the keyword card at the end. Keep all text inside Instagram safe zones: top 12%, bottom 20% and right 8% clear of text/key visuals.
 
 TECHNICAL STORYBOARD — CUTS FOLLOW THE REAL AUDIO
-1. Hook: branching commit graph, two paths diverging from a common ancestor. Kinetic typography emphasizes MERGE and REBASE.
-2. CTA: clean resource card, animated comment bubble and REBASE keyword; disappear exactly with the spoken CTA.
-3. Scenario: realistic developer workstation. Feature/login branch is active while teammates add commits to main. Show branch labels clearly.
-4. Merge: visualize main commits A and B and feature commits C and D diverging from a common ancestor. Animate git merge main while on feature/login. Show two accurate outcomes:
+1. Hook (0.00–4.64 s): branching commit graph, two paths diverging from a common ancestor. Kinetic typography emphasizes MERGE and REBASE.
+2. CTA (4.99–8.66 s): clean resource card, animated comment bubble and REBASE keyword; appear at 4.99 s and disappear exactly at 8.66 s with the spoken CTA.
+3. Scenario (9.01–20.39 s): realistic developer workstation. Feature/login branch is active while teammates add commits to main. Show branch labels clearly.
+4. Merge (20.74–40.47 s): visualize main commits A and B and feature commits C and D diverging from a common ancestor. Animate git merge main while on feature/login. Show two accurate outcomes:
    - Fast-forward is possible when the current branch has no divergent commits and can simply advance.
    - When both branches have diverged, show a merge commit M with two parent connections joining the histories.
    Never imply every merge creates a merge commit.
-5. Rebase: return to the diverged graph. Animate feature commits being replayed on top of updated main. Show B followed by C-prime and D-prime. Make clear that the new commits have new hashes; do not show the old C/D objects magically moving unchanged.
-6. Side-by-side comparison: merge graph preserves the original branch ancestry and may show a merge node; rebase graph shows a linear sequence after replay. Keep labels legible.
-7. Conflict handling: show a conflict marker in a code editor. Merge path: resolve, stage, complete merge. Rebase path: resolve, git add, git rebase --continue; repeat as needed for subsequent conflicting commits. Do not suggest conflicts are guaranteed.
-8. Team safety: show a shared branch and collaborator warning. Explain visually that rewriting commits already used by teammates can make their local history diverge. Contrast with a private feature branch where rebase is commonly useful.
-9. Conclusion: one strong split-screen graph and the takeaway: "MERGE = JOIN HISTORY" / "REBASE = REPLAY COMMITS". End card with @techtalk.desi and follow line; no repeated comment keyword.
+5. Rebase (40.82–59.34 s): return to the diverged graph. Animate feature commits being replayed on top of updated main. Show B followed by C-prime and D-prime. Make clear that the new commits have new hashes; do not show the old C/D objects magically moving unchanged.
+6. Side-by-side comparison (59.69–77.50 s): merge graph preserves the original branch ancestry and may show a merge node; rebase graph shows a linear sequence after replay. Keep labels legible.
+7. Conflict handling (77.85–88.80 s): show a conflict marker in a code editor. Merge path: resolve, stage, complete merge. Rebase path: resolve, git add, git rebase --continue; repeat as needed for subsequent conflicting commits. Do not suggest conflicts are guaranteed.
+8. Team safety (89.15–105.37 s): show a shared branch and collaborator warning. Explain visually that rewriting commits already used by teammates can make their local history diverge. Contrast with a private feature branch where rebase is commonly useful.
+9. Conclusion (105.72–117.60 s): one strong split-screen graph and the takeaway: "MERGE = JOIN HISTORY" / "REBASE = REPLAY COMMITS". End card with @techtalk.desi and follow line; no repeated comment keyword.
 
 VISUAL LANGUAGE
 Use a dark, premium developer-tool environment with glowing gradients, teal and orange accents, layered parallax, crisp 2D commit nodes, animated branch lines and subtle depth. Combine terminal realism, technical diagrams, cinematic macro shots and kinetic typography. Every visual must explain the narration. Keep the screen uncluttered and use short labels.

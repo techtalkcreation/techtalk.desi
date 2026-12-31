@@ -13,7 +13,7 @@ DELIVERABLES
 - 07_Instagram_Caption.txt: caption with matching REBASE CTA.
 - 08_Hashtags.txt: hashtags.
 - 09_Free_DM_Resource_Content.txt: complete Git Merge vs Rebase Cheat Sheet text for Claude to convert to PDF and upload to Google Drive under the standing workflow.
-- No video, audio, thumbnail or other binary asset was created by this task.
+- The narration audio and the Instagram thumbnail were produced for this topic; no video was created by this task.
 
 TECHNICAL REVIEW
 - Clarifies fast-forward merge versus merge commit.
