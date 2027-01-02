@@ -1,3 +1,22 @@
+BRAND ARCHITECTURE v3.0 (SOURCE OF TRUTH, APPLIED 2027-01-02)
+=============================================================
+This section is the source of truth for the brand. Where any older text in this file conflicts with it, v3.0 takes precedence.
+- Parent brand: TechTalk Creation.
+- This project's brand: TechTalk Desi (Hinglish technology content). Desi content goes only to Desi accounts. This repository never holds Marathi content.
+- Instagram: @techtalk.desi.
+- Facebook page: TechTalk Desi (@techtalk.desi).
+- YouTube: one channel, TechTalk Creation @techtalkcreation, for both languages, with separate Marathi and Hindi playlists. Channel link: https://youtube.com/@techtalkcreation
+- Official brand email: techtalkcreation@gmail.com. Use it only as the official brand email if ever needed. Never put personal data in any file.
+- LinkedIn: PENDING. Add nothing active for LinkedIn.
+- Faceless brand: no face of a person in the video.
+- SHORTS: ONE master asset per Short (9:16, 1080x1920, 30 FPS, H.264, generally 30 to 80 seconds), published unchanged to Instagram Reels, Facebook Reels and YouTube Shorts. Per-platform metadata stays separate: YouTube Shorts, Instagram Reels and Facebook Reels each have their own metadata file.
+- SPOKEN TEXT: the narration and voiceover never name a platform or "page" (no YouTube, Instagram, Facebook, Reels, Shorts, channel). On-screen cards, captions and metadata may name them.
+- SHORT CTA: brand CTAs only. Desi Shorts: "TechTalk Desi" (optional "TechTalk Marathi"). Do not force a CTA. The comment keyword ("Notes" in the example) is set per reel.
+- Notes CTA in Shorts (spoken and on-screen card): "TechTalk Desi ko follow karo aur comment mein 'Notes' likho". Mid-video placement rule unchanged.
+- LONG-FORM CTA: TechTalk Creation. A YouTube subscribe request is allowed.
+- Desi has no episodes and no episode numbers.
+- Privacy: never write a token, key, password, login code or personal data into any repo file.
+
 MASTER PROJECT INSTRUCTION: CINEMATIC TECHNOLOGY VIDEO AND HINDI SCRIPT
 GENERATION
 
@@ -566,7 +585,7 @@ instruction or extra block. - Do not add a CTA that claims the viewer
 has already followed, liked or shared the content.
 
 Example tone (customize it for each topic): “Aise hi simple aur
-practical tech explanations ke liye page ko follow karo. Video useful
+practical tech explanations ke liye TechTalk Desi ko follow karo. Video useful
 laga ho toh like aur share karna, aur comments mein batao ki next kis
 technology ko explore karna chahte ho.”
 
@@ -578,13 +597,11 @@ narration and mandatory relevant /volt and /effects skill usage.
 
 My official social media username/handle is: @techtalk.desi
 
--   Use the exact handle @techtalk.desi in the video-generation prompt
-    and in the spoken Hinglish narration CTA for every topic.
+-   Use the exact handle @techtalk.desi in the video-generation prompt (end-card and on-screen text only) and in the on-screen CTA card for every topic. The spoken narration CTA uses the brand name TechTalk Desi (v3.0).
 -   The video prompt must include a clean, readable closing end-card
     featuring the exact handle @techtalk.desi, with a clear Instagram
     follow invitation.
--   The narration must naturally say the handle aloud as “Tech Talk dot
-    Desi” and invite viewers to follow @techtalk.desi.
+-   The narration says the brand name aloud ("TechTalk Desi") and invites viewers to follow TechTalk Desi. The spoken text never names a platform or page (v3.0).
 -   Include the handle in any relevant on-screen social follow
     animation, closing title or end-card. Spell it exactly; do not
     change punctuation, spacing or spelling.
@@ -594,7 +611,7 @@ My official social media username/handle is: @techtalk.desi
     Share and Comment invitation where it fits.
 
 Example Hinglish narration CTA: “Aise hi interesting technology videos
-ke liye Instagram par @techtalk.desi, , ko follow karo. Video useful
+ke liye TechTalk Desi ko follow karo. Video useful
 laga ho toh like, share aur comment karke batao ki next kis topic par
 video chahiye!”
 
@@ -658,8 +675,7 @@ This section clarifies the spoken username requirement in Section 26.
     an additional spoken mention.
 
 Example of the intended single spoken username mention: “Aise hi
-practical technology explanations ke liye Instagram par Tech Talk dot
-Desi, , ko follow karo. Video useful laga ho toh like, share aur comment
+practical technology explanations ke liye TechTalk Desi ko follow karo. Video useful laga ho toh like, share aur comment
 karke batao ki next kis topic par video chahiye!”
 
 This single-spoken-mention rule takes priority over any earlier wording
@@ -807,8 +823,7 @@ HINGLISH SCRIPT REQUIREMENTS:
 
 Suggested combined outro tone (customize it to the topic):
 
-“Aise hi practical technology videos ke liye Instagram par
-@techtalk.desi ko follow karo. Aur agar aapko bhi is tarah ke videos
+“Aise hi practical technology videos ke liye TechTalk Desi ko follow karo. Aur agar aapko bhi is tarah ke videos
 banana seekhna hai, toh comment mein suggested keyword likho. Main aapko
 pura setup DM mein send kar dunga. Video useful laga ho toh like aur
 share zaroor karna!”
@@ -1033,8 +1048,7 @@ the complete setup will be sent through DM after they comment. - Invite
 viewers to like and share the video where it fits naturally.
 
 Suggested spoken tone (customize naturally to the topic): “Aise hi
-practical technology videos ke liye Instagram par Tech Talk dot Desi ko
-follow karo. Aur agar aapko bhi free mein aise videos banana seekhna
+practical technology videos ke liye TechTalk Desi ko follow karo. Aur agar aapko bhi free mein aise videos banana seekhna
 hai, toh comment mein suggested keyword likho. Main aapko pura setup DM
 mein send kar dunga. Video useful laga ho toh like aur share zaroor
 karna!”
@@ -1277,7 +1291,7 @@ on-screen animation and caption consistent.
 Suggested final CTA pattern (customize for every topic): “Aise hi
 practical tech content ke liye Tech Talk dot Desi ko follow karo. Agar
 tumhe [TOPIC-SPECIFIC FREE RESOURCE] FREE mein chahiye, toh comment mein
-[KEYWORD] likho. Resource DM mein paane ke liye page ko follow karna
+[KEYWORD] likho. Resource DM mein paane ke liye TechTalk Desi ko follow karna
 mandatory hai. Video useful laga ho toh like aur share zaroor karna!”
 
 The exact wording should vary naturally with the topic and script tone.
@@ -2202,7 +2216,7 @@ Google Drive and then deletes the txt. Follow these rules for every topic:
    (public link, checked). It is NEVER pushed to GitHub. Claude then pushes a
    small link file to the same topic root folder:
    topics/<topic>/09_Free_DM_Resource_Content_PDF_LINK.txt
-   It holds the title, then one line "PDF (Google Drive, public): <link>", and directly below it the line "YouTube channel: https://youtube.com/@techtalk.marathi" (the clean channel link). Then it
+   It holds the title, then one line "PDF (Google Drive, public): <link>", and directly below it the line "YouTube channel: https://youtube.com/@techtalkcreation" (the clean channel link). Then it
    deletes the txt (see item 5).
    The PDF design (what Claude produces, and what the text is prepared for): A4
    pages, a brand header band showing the channel name, a big title and a

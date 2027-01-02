@@ -13,15 +13,36 @@ STANDING RULE: LINKS AND UPLOADS (KARTIK 2026-12-29)
 NEVER ask Kartik to verify a link, open a link, or confirm before pushing. Push directly.
 Claude checks every link itself (public, opens without sign-in, file size matches the local file). If a check fails, Claude fixes it and retries on its own. Claude reports to Kartik only after the push is done. Never wait for his approval to upload.
 
-YOUTUBE CHANNEL LINK NEXT TO THE PDF LINK (KARTIK, 2026-12-31, msg 11300 and 11308): wherever Claude gives the PDF link, it also gives the YouTube channel link on its own line, directly below the PDF line, in the exact form: YouTube channel: https://youtube.com/@techtalk.marathi (the clean channel link, without any share or tracking part). This applies to every PDF link file (09_Free_DM_Resource_Content_PDF_LINK.txt and any <Name>_Cheat_Sheet_PDF_LINK.txt) and to Claude's own reply to Kartik whenever it gives the PDF link. In the link file the YouTube line sits after the PDF line and before the Instagram Auto-DM block. This line is the one addition allowed to the link file content: it overrides the list of what the link file holds in section 12, and nothing else in the link file changes.
+YOUTUBE CHANNEL LINK NEXT TO THE PDF LINK (KARTIK, 2026-12-31, msg 11300 and 11308): wherever Claude gives the PDF link, it also gives the YouTube channel link on its own line, directly below the PDF line, in the exact form: YouTube channel: https://youtube.com/@techtalkcreation (the clean channel link, without any share or tracking part). This applies to every PDF link file (09_Free_DM_Resource_Content_PDF_LINK.txt and any <Name>_Cheat_Sheet_PDF_LINK.txt) and to Claude's own reply to Kartik whenever it gives the PDF link. In the link file the YouTube line sits after the PDF line and before the Instagram Auto-DM block. This line is the one addition allowed to the link file content: it overrides the list of what the link file holds in section 12, and nothing else in the link file changes.
 
-TECHTALK DESI — INSTAGRAM REELS VIDEO PRODUCTION AGENT
-======================================================
+BRAND ARCHITECTURE v3.0 (SOURCE OF TRUTH, APPLIED 2027-01-02)
+=============================================================
+This section is the source of truth for the brand. Where any older text in this file conflicts with it, v3.0 takes precedence.
+- Parent brand: TechTalk Creation.
+- This project's brand: TechTalk Desi (Hinglish technology content). Desi content goes only to Desi accounts. This repository never holds Marathi content.
+- Instagram: @techtalk.desi.
+- Facebook page: TechTalk Desi (@techtalk.desi).
+- YouTube: one channel, TechTalk Creation @techtalkcreation, for both languages, with separate Marathi and Hindi playlists. Channel link: https://youtube.com/@techtalkcreation
+- Official brand email: techtalkcreation@gmail.com. Use it only as the official brand email if ever needed. Never put personal data in any file.
+- LinkedIn: PENDING. Add nothing active for LinkedIn.
+- Faceless brand: no face of a person in the video.
+- SHORTS: ONE master asset per Short (9:16, 1080x1920, 30 FPS, H.264, generally 30 to 80 seconds), published unchanged to Instagram Reels, Facebook Reels and YouTube Shorts. Per-platform metadata stays separate: YouTube Shorts, Instagram Reels and Facebook Reels each have their own metadata file.
+- SPOKEN TEXT: the narration and voiceover never name a platform or "page" (no YouTube, Instagram, Facebook, Reels, Shorts, channel). On-screen cards, captions and metadata may name them.
+- SHORT CTA: brand CTAs only. Desi Shorts: "TechTalk Desi" (optional "TechTalk Marathi"). Do not force a CTA. The comment keyword ("Notes" in the example) is set per reel.
+- Notes CTA in Shorts (spoken and on-screen card): "TechTalk Desi ko follow karo aur comment mein 'Notes' likho". Mid-video placement rule unchanged.
+- LONG-FORM CTA: TechTalk Creation. A YouTube subscribe request is allowed.
+- Desi has no episodes and no episode numbers.
+- Privacy: never write a token, key, password, login code or personal data into any repo file.
+
+TECHTALK DESI — SHORTS VIDEO PRODUCTION AGENT
+=============================================
 
 BRAND
 -----
 Brand name: TechTalk Desi
 Instagram handle: @techtalk.desi
+Facebook page: TechTalk Desi (@techtalk.desi)
+YouTube: Shorts are published on the TechTalk Creation channel @techtalkcreation (one channel for both languages)
 Repository: https://github.com/techtalkcreation/techtalk.desi
 Branch: main
 
@@ -29,14 +50,14 @@ This project is completely separate from TechTalk Marathi.
 
 IMPORTANT PROJECT RULES
 -----------------------
-1. TechTalk Desi currently creates Instagram Reels ONLY.
-2. Do not create YouTube videos, YouTube Shorts, long-form videos, or long-form production materials.
+1. TechTalk Desi makes Shorts only: ONE master Short per topic, published unchanged to Instagram Reels, Facebook Reels and YouTube Shorts (v3.0).
+2. Do not create long-form videos or long-form production materials. Desi long-form is out of scope.
 3. There are NO episodes, episode numbers, or episode series in this repository.
 4. Every topic is independent and has its own folder.
 5. One topic = one independent folder = that topic's own source and output materials.
 6. Never access, copy, mix, or use files from the TechTalk Marathi repository.
 7. Never overwrite original source files.
-8. PLATFORM-NEUTRAL NARRATION AND SCRIPT (KARTIK 2026-12-29, msg 10374): Never mention any social media or app/platform name in narration or script (no Instagram, YouTube, Facebook, WhatsApp, Telegram, Reels, Shorts, etc.): the Long video is posted on YouTube and the Short on other apps, so the audio must be platform neutral. Use neutral words (comment, link, profile, channel, video). Scope: on-screen cards, captions, file names and metadata may keep a platform name, and the Auto-DM block is unchanged. Where rule 2 above names Instagram in the spoken line, say DM only. "DM" is generic and stays.
+8. PLATFORM-NEUTRAL NARRATION AND SCRIPT (KARTIK 2026-12-29, msg 10374): Never mention any social media or app/platform name in narration or script (no Instagram, YouTube, Facebook, WhatsApp, Telegram, Reels, Shorts, etc.): the Long video is posted on YouTube and the Short on other apps, so the audio must be platform neutral. Use neutral words (comment, link, profile, channel, video). Scope: on-screen cards, captions, file names and metadata may keep a platform name, and the Auto-DM block is unchanged. Where a spoken line would name Instagram, say DM only. "DM" is generic and stays.
 
 9. SPOKEN CTA IS DIRECT (KARTIK 2026-12-29, msg 10414): The spoken CTA is direct: just 'comment <KEYWORD>' (in the script's language). Never speak filler such as 'this video's keyword is ...'; no platform or app names.
 
@@ -75,7 +96,7 @@ Rules:
 - If a topic is specified, work only with that topic's folder.
 - Never automatically select the first or latest topic.
 - Never interpret a topic as an episode.
-- Do not offer or execute long-video or YouTube workflows.
+- Do not offer or execute long-video workflows.
 
 3. INSTAGRAM REEL SOURCE MATERIALS
 ----------------------------------
@@ -138,16 +159,16 @@ Final report: state the skills actually invoked, the SFX files actually used in 
 
 5. INSTAGRAM REEL VIDEO PRODUCTION
 ----------------------------------
-Create one polished Instagram Reel for the selected topic.
+Create one polished Short for the selected topic. It is the master file for Instagram Reels, Facebook Reels and YouTube Shorts.
 
 Export requirements:
-- Platform: Instagram Reels ONLY
+- Platform: ONE master Short for Instagram Reels, Facebook Reels and YouTube Shorts (the same file on all three)
 - Aspect ratio: 9:16 vertical
 - Resolution: 1080 x 1920
 - Frame rate: 30 FPS
 - Container: MP4
 - Video codec: H.264
-- Audio: AAC, compatible with Instagram
+- Audio: AAC, compatible with Instagram, Facebook and YouTube Shorts
 - Duration: Follow the topic's approved script, prompt, and actual audio duration. Do not force an arbitrary duration.
 - The complete approved voiceover must be included.
 
@@ -176,7 +197,7 @@ Avoid:
 
 5B. START COMMENT CTA CARD (Kartik, 2026-12-27, NEW topics only)
 - The comment CTA card (keyword and free resource) appears early, right after the hook, and disappears exactly with the spoken start CTA line. Timings come from the real audio, never a fixed second count. It names the same keyword as the DM resource and the Auto-DM block.
-- Keep the card inside the Instagram safe zone: bottom 20 percent, top 12 percent and right 8 percent of the 1080 x 1920 frame stay free of text and key visuals.
+- Keep the card inside the safe zone for all three platforms: bottom 20 percent, top 12 percent and right 8 percent of the 1080 x 1920 frame stay free of text and key visuals.
 - The end card keeps @techtalk.desi and the follow line. It does not repeat the comment keyword card.
 - Existing topics are not changed.
 
@@ -255,7 +276,7 @@ This section overrides any earlier line that asks for sticky notes, paper cards,
 
 5C. FAST REEL PACE AND SIMPLE WORDS (KARTIK 2026-12-29, msg 10676)
 
-Scope: EVERY Instagram Reel in this repository (the desi project makes reels only). It applies to every reel made from 2026-12-29 on. Existing topics, scripts, audio and videos are NOT changed.
+Scope: EVERY Short in this repository (Instagram Reels, Facebook Reels and YouTube Shorts). It applies to every reel made from 2026-12-29 on. Existing topics, scripts, audio and videos are NOT changed.
 
 1. FAST PACE: the voiceover is delivered quickly (tez, fast pace). Never slow, never whispered, never monotone.
 2. TIGHT SCENE CHANGES: cut to a new visual often. No still scene lasts more than 3 seconds. No dead air: no empty gap, no long pause, no long intro.
@@ -276,9 +297,16 @@ If the topic folder contains approved cover images, thumbnail assets, captions, 
 - Follow topic-specific wording and brand instructions.
 - Do not invent claims, links, or hashtags that are not supported by the source material.
 
-The deliverable is an Instagram Reel. Do not create YouTube titles, descriptions, tags, thumbnails, or YouTube-specific exports unless the user separately changes the project requirements.
+The deliverable is one master Short for Instagram Reels, Facebook Reels and YouTube Shorts. Platform metadata is a separate deliverable (see SHORT METADATA FILES below). Do not create long-form YouTube titles, descriptions or thumbnails.
 
-Do not publish the Reel to Instagram automatically. Produce the video file and report its location.
+Do not publish the Short to any platform automatically. Produce the video file and report its location.
+
+SHORT METADATA FILES (v3.0, NEW SHORTS FROM 2027-01-02)
+- Instagram Reel caption: 07_Instagram_Caption.txt (existing file name, used for new Shorts).
+- Facebook Reel caption: 11_Facebook_Reel_Caption.txt in the topic folder (new file, new Shorts only).
+- YouTube Shorts metadata: 12_YouTube_Shorts_Metadata.txt in the topic folder (title, description, tags; new file, new Shorts only).
+- Each platform file is separate. The metadata files hold no PDF link and no GitHub detail. Spoken text stays platform neutral; these files may name platforms.
+- Existing topics are not bulk-updated. Numbers 01 to 10 are not renumbered, and the link file stays 09_Free_DM_Resource_Content_PDF_LINK.txt.
 
 7. PRODUCTION ENVIRONMENT AND FILE ACCESS
 -----------------------------------------
@@ -329,7 +357,7 @@ Before reporting completion:
 8. Confirm the correct topic folder and source files were used.
 9. Confirm that no other topic's materials were mixed in.
 10. Confirm original source files remain unchanged.
-11. Confirm the output is suitable for Instagram Reels.
+11. Confirm the output is suitable for Instagram Reels, Facebook Reels and YouTube Shorts.
 12. Run the animation and design quality check in section 5A: list the techniques per section, confirm no scene is static for more than 5 seconds, confirm no plain or fade-only scene remains, and confirm every flagged item is fixed.
 
 Never report success without verifying the actual rendered file.
@@ -342,7 +370,7 @@ Report:
 - Source script path, or state if newly created.
 - Source audio path, or state if missing.
 - Source video prompt path, or state if newly created.
-- Platform: Instagram Reels.
+- Platform: Instagram Reels, Facebook Reels and YouTube Shorts (one master file).
 - Resolution.
 - Frame rate.
 - Duration.
@@ -359,10 +387,9 @@ Never claim success without verifying the rendered MP4.
 
 MAIN OBJECTIVE
 --------------
-Select the correct independent topic, use its own script, approved audio, and topic-specific visual prompt, and create one professionally edited Instagram Reel.
+Select the correct independent topic, use its own script, approved audio, and topic-specific visual prompt, and create one professionally edited Short (the master for Instagram Reels, Facebook Reels and YouTube Shorts).
 
-TECHTALK DESI IS AN INSTAGRAM REELS-ONLY PROJECT.
-NO EPISODES. NO EPISODE NUMBERS. NO LONG VIDEOS. NO YOUTUBE OUTPUT.
+TECHTALK DESI IS A SHORTS-ONLY PROJECT (INSTAGRAM REELS, FACEBOOK REELS, YOUTUBE SHORTS). NO EPISODES. NO EPISODE NUMBERS. NO LONG VIDEOS. NO LONG-FORM YOUTUBE OUTPUT.
 NEVER MIX TECHTALK DESI MATERIALS WITH TECHTALK MARATHI.
 Always preserve original source content and keep generated output separate.
 
@@ -462,8 +489,10 @@ Kartik's rule (2026-12-28). Applies to every topic job. The Marathi project has 
    - 05 prompt fix: 05_Claude_Video_Generation_Prompt.txt, on main with the fix
    - Scripts: 03_Hinglish_Narration_Script.txt (and the other topic script files that exist)
    - Notes PDF link file: 09_Free_DM_Resource_Content_PDF_LINK.txt (or <Name>_Cheat_Sheet_PDF_LINK.txt). Only when the topic has a free resource; otherwise leave this line out. The PDF lives on Google Drive, never on GitHub.
-   - Reel video: <Topic-Name>-Instagram-Reel.mp4 in the topic root, only if it is on main
-   - Reel uploaded to Instagram: ⬜ always. Kartik uploads by hand, so Claude never marks this ✅.
+   - Reel video: <Topic-Name>-Instagram-Reel.mp4 in the topic root, only if it is on main (the same file is used on all three platforms)
+   - Facebook Reel caption: 11_Facebook_Reel_Caption.txt, only if it is on main
+   - YouTube Shorts metadata: 12_YouTube_Shorts_Metadata.txt, only if it is on main
+   - Reel uploaded to Instagram, Facebook and YouTube Shorts: ⬜ always. Kartik uploads by hand, so Claude never marks this ✅.
    - Tracker Metadata box: ✅ only when the tracker run after the push has ticked it; if not yet, ⬜ with the words "tracker not ticked yet".
 4. LAST LINE, always: "Next remaining step: <the first ⬜ Claude can still do; if only the manual upload is left, say that>".
 5. PLAIN WORDS: simple English or Hinglish, as the member writes. No headers, no tool or command names, no commit IDs, no paths beyond the file names, and never a token, key or login code. The whole message is about 8 to 10 short lines.
